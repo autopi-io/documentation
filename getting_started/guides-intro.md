@@ -262,6 +262,12 @@ After verifying connectivity, replace the default Wi-Fi hotspot password:
 
 Your phone or computer may disconnect from the hotspot after the password changes. Use the new password if you need to connect again.
 
+:::note
+If you are working with a completely new vehicle model and are unsure whether the requested data is passive or active, it is recommended to enable **listen-only mode** first to avoid unintentionally triggering vehicle alarms.
+
+To enable it, go to **Device** > **Advanced Settings** > **OBD** > **Advanced**, enable **Listen-only**, and save your changes.
+:::
+
 To avoid unnecessary cellular data usage, disconnect phones, tablets, and computers from the AutoPi hotspot after completing the setup.
 
 ### Setup Complete

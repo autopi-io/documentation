@@ -146,7 +146,7 @@ This file contains links to documentation sections following the llmstxt.org sta
 - [Cloud Jsonl](https://docs.autopi.io/core/returners/core-returners-cloud-jsonl.md): Ensure all open writers are closed.
 - [Event](https://docs.autopi.io/core/returners/core-returners-event.md): Publishes a job execution notification on the minion`s local event bus.
 - [Event Result](https://docs.autopi.io/core/returners/core-returners-event-result.md): Publishes an entire job result on the minion`s local event bus.
-- [Introduction](https://docs.autopi.io/core/core-returners-intro.md): This guide provides a comprehensive reference for returners, which are responsible for transferring command results, events, and other data from your device to specified systems and endpoints. Learn how to configure different returner types to route…
+- [Introduction](https://docs.autopi.io/core/core-returners-intro.md): Returners deliver command results, events, and other device data to a specified destination. Destinations can include AutoPi Cloud, external systems, event handlers, and MQTT brokers.
 - [Jsonl](https://docs.autopi.io/core/returners/core-returners-jsonl.md): Return a result to JSONL file.
 - [Mqtt](https://docs.autopi.io/core/returners/core-returners-mqtt.md): Return a result to MQTT.
 - [Acc Manager](https://docs.autopi.io/core/services/core-services-acc-manager.md): Adds device orientation (in degrees) which attempts to report back the exact orientation of the device to the ground.
