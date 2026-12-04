@@ -1,8 +1,6 @@
 # Introduction
 
-> :::caution
-The keyless entry solution described here only works with the [AutoPi](https://www.autopi.io) [TMU CM4](https://www.autopi.io/hardware/autopi-tmu-cm4) and newer editions
-:::
+> The keyless entry solution described here only works with the AutoPi TMU CM4 and newer editions This guide provides a general technical overview...
 
 :::caution
 The keyless entry solution described here only works with the [AutoPi](https://www.autopi.io) [TMU CM4](https://www.autopi.io/hardware/autopi-tmu-cm4) and newer editions

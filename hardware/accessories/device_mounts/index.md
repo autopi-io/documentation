@@ -1,7 +1,6 @@
 # Device Mounts
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide provides comprehensive information about the available mounting options for your AutoPi device. Choose the appropriate mount type...
 
 ---
 

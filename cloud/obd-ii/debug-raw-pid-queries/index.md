@@ -1,7 +1,6 @@
 # Debug Raw PID Queries
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> If you want to investigate the raw request and response messages of PID queries, keep reading. If you are unsure of what a PID is you can start...
 
 ---
 

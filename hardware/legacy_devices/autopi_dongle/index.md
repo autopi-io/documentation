@@ -1,7 +1,6 @@
 # Introduction
 
-> In this section, we will explore specifics about the generation 2 devices. On this page, you will
-find general information like the GPIO pinout and where to put the jumper if you need it.
+> In this section, we will explore specifics about the generation 2 devices. On this page, you will find general information like the GPIO pinout...
 
 In this section, we will explore specifics about the generation 2 devices. On this page, you will
 find general information like the GPIO pinout and where to put the jumper if you need it.

@@ -1,6 +1,6 @@
 # AutoPi Documentation
 
-> Welcome to the official documentation for the [AutoPi platform](https://autopi.io).
+> Welcome to the official documentation for the AutoPi platform. Build, deploy, and scale connected vehicle solutions with confidence.
 
 Welcome to the official documentation for the [AutoPi platform](https://autopi.io).
 
@@ -45,27 +45,27 @@ Learn more about the platform at [autopi.io](https://autopi.io) and access the c
 
 ## AutoPi Devices 
 
-[![](/img/hardware/autopi_mini/AutoPi_Mini_5_Top_right.png) **AutoPi Mini** Built for fleet scaling and easy installation. CAN bus ready with support for legacy protocols. Supports a wide range of OEM parameters. Comes with built-in connectivity. View pricing.](https://shop.autopi.io/products/autopi-mini)
+[![AutoPi Mini device](/img/hardware/autopi_mini/AutoPi_Mini_5_Top_right.png) **AutoPi Mini** Built for fleet scaling and easy installation. CAN bus ready with support for legacy protocols. Supports a wide range of OEM parameters. Comes with built-in connectivity. View pricing.](https://shop.autopi.io/products/autopi-mini)
 
-[![](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **AutoPi TMU CM4** Based on Raspberry Pi Compute Module 4. Best for custom solutions that require higher compute performance and expansion options. Comes with built-in connectivity. View pricing.](https://shop.autopi.io/products/autopi-telematics-unit-cm4-4g-lte-edition)
+[![AutoPi TMU CM4 device](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **AutoPi TMU CM4** Based on Raspberry Pi Compute Module 4. Best for custom solutions that require higher compute performance and expansion options. Comes with built-in connectivity. View pricing.](https://shop.autopi.io/products/autopi-telematics-unit-cm4-4g-lte-edition)
 
-[![](/img/hardware/autopi_canfd_pro/canfd_pro_trans.png) **AutoPi CAN-FD Pro** Based on Raspberry Pi Compute Module 4. Our most powerful device to date, designed for high-speed automotive data logging on dual CAN-FD channels. View pricing.](https://shop.autopi.io/products/autopi-can-fd-pro)
+[![AutoPi CAN-FD Pro device](/img/hardware/autopi_canfd_pro/canfd_pro_trans.png) **AutoPi CAN-FD Pro** Based on Raspberry Pi Compute Module 4. Our most powerful device to date, designed for high-speed automotive data logging on dual CAN-FD channels. View pricing.](https://shop.autopi.io/products/autopi-can-fd-pro)
 
-[![](/img/shared/autopi_devices_trans.png) **Comparison of all AutoPi devices** Compare our devices and find the best fit for your requirements.](https://www.autopi.io/hardware/compare/)
+[![AutoPi device lineup](/img/shared/autopi_devices_trans.png) **Comparison of all AutoPi devices** Compare our devices and find the best fit for your requirements.](https://www.autopi.io/hardware/compare/)
 
 ## Documentation
 
 Explore the documentation by area. Whether you are getting started or building advanced workflows, you can quickly navigate to the section that fits your use case.
 
-[![](/img/shared/favicon-194x194.png) **Core Documentation** Understand how the AutoPi Core works.](/core/index.md)
+[![AutoPi Core icon](/img/shared/favicon-194x194.png) **Core Documentation** Understand how the AutoPi Core works.](/core/index.md)
 
-[![](/img/shared/laptop_autopi_3_scaled.png) **Cloud Documentation** Learn how to make the most of your AutoPi Cloud Solution.](/cloud/index.md)
+[![AutoPi Cloud dashboard on laptop](/img/shared/laptop_autopi_3_scaled.png) **Cloud Documentation** Learn how to make the most of your AutoPi Cloud Solution.](/cloud/index.md)
 
-[![](/img/shared/guides_trans.png) **Guides** Get inspiration from our rich set of guides.](/getting_started/autopi_tmu_cm4/index.md)
+[![AutoPi Guides illustration](/img/shared/guides_trans.png) **Guides** Get inspiration from our rich set of guides.](/getting_started/autopi_tmu_cm4/index.md)
 
-[![](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **Hardware** View hardware specific documentation.](/hardware/index.md)
+[![AutoPi TMU CM4 hardware](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **Hardware** View hardware specific documentation.](/hardware/index.md)
 
-[![](/img/getting_started/api/api_intro/api_frontpage.jpg) **API** Explore our rich API.](https://api.autopi.io/)
+[![AutoPi REST API](/img/getting_started/api/api_intro/api_frontpage.jpg) **API** Explore our rich API.](https://api.autopi.io/)
 
 ## Most Used Guides
 
@@ -89,7 +89,7 @@ Use these quick links to jump into the guides most teams use first. We maintain 
 
 ### AutoPi Mini
 
-- [AutoPi Mini Getting Started](http://docs.autopi.io/getting_started/autopi_mini/): learn the core setup flow for AutoPi Mini devices.
+- [AutoPi Mini Getting Started](/getting_started/autopi_mini/): learn the core setup flow for AutoPi Mini devices.
 - [Create Mini Logger](https://docs.autopi.io/getting_started/autopi_mini/create-mini-loggers/): build your first logger for Mini-specific use cases.
 - [Data Troubleshooting](https://docs.autopi.io/getting_started/autopi_mini/mini-data-troubleshooting/): troubleshoot common data and configuration issues.
 
@@ -105,9 +105,9 @@ Use these quick links to jump into the guides most teams use first. We maintain 
 ## Developers
 Want to dig right into the source code? Get full access here:
 
-[![](/img/shared/github.png) **AutoPi Core Github** Get the open-source code for the AutoPi Core.](https://github.com/autopi-io/autopi-core)
+[![GitHub logo](/img/shared/github.png) **AutoPi Core Github** Get the open-source code for the AutoPi Core.](https://github.com/autopi-io/autopi-core)
 
-[![](/img/shared/github.png) **AutoPi Documentation Github** Participate in the documentation, it's open-source.](https://github.com/autopi-io/documentation)
+[![GitHub logo](/img/shared/github.png) **AutoPi Documentation Github** Participate in the documentation, it's open-source.](https://github.com/autopi-io/documentation)
 
 ### Developer Guides (Advanced)
 

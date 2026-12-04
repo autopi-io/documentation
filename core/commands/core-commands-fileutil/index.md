@@ -1,6 +1,6 @@
 # Fileutil
 
-> Match lines in a text file.
+> AutoPi Core Fileutil commands reference covering fileutil.grep, fileutil.linecount, fileutil.loadyaml, fileutil.removeall with parameters and usage...
 
 ## `fileutil.grep`
 

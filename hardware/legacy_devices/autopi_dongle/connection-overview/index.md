@@ -1,6 +1,6 @@
 # Connection Overview
 
-> This is a diagram shows the connection possibilities of the second generation [AutoPi](https://www.autopi.io).
+> This is a diagram shows the connection possibilities of the second generation AutoPi. Upstream USB connector to RPi GPIO Jumper to always force 5V...
 
 This is a diagram shows the connection possibilities of the second generation [AutoPi](https://www.autopi.io).
 

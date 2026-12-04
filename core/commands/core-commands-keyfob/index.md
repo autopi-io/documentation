@@ -1,6 +1,6 @@
 # Keyfob
 
-> Performs a key fob button action.
+> AutoPi Core Keyfob commands reference covering keyfob.action, keyfob.context, keyfob.help, keyfob.manage with parameters and usage examples...
 
 ## `keyfob.action`
 

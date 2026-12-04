@@ -1,7 +1,6 @@
 # Local Development Workflow
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through establishing an efficient local development workflow for building and debugging AutoPi modules.
 
 ---
 

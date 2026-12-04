@@ -1,7 +1,6 @@
 # Introduction
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> The Trips section provides comprehensive information about vehicle trips. Trips are automatically detected based on events sent from your device.
 
 ---
 

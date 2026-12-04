@@ -1,6 +1,6 @@
 # Minionutil
 
-> Change to different master host.
+> AutoPi Core Minionutil commands reference covering minionutil.changemaster, minionutil.help, minionutil.lasterrors, minionutil.lastlogs with parameters...
 
 ## `minionutil.change_master`
 

@@ -1,6 +1,6 @@
 # Mounting Options
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
+> Do you need more flexibility when installing your AutoPi CAN-FD Pro with the IP67 casing? No worries, there are several practical options to make...
 
 ---
 

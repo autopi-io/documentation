@@ -1,7 +1,6 @@
 # Geofences
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> > Note: This functionality is only available for devices that had Device Geofences set up in the past. > For new setups.
 
 ---
 

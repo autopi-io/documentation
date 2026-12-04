@@ -1,7 +1,6 @@
 # Usbutil
 
-> Triggers `system/usb/<vendor>/<product>/not_connected` events when specified (must be present) devices
-are missing, i.e. not seen for whatever reason when running the `usbutil.devices` command.
+> AutoPi Core Usbutil commands reference covering usbutil.checkexpecteddevices, usbutil.devices, usbutil.deviceschangedtrigger.
 
 ## `usbutil.check_expected_devices`
 

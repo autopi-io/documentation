@@ -1,6 +1,6 @@
 # Custom Code
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
+> Extend your AutoPi device with custom Python modules to process vehicle data, call AutoPi Core functions, and run custom background services.
 
 Custom Code lets you extend your AutoPi device by writing Python modules that run directly on the device. You can use these modules to process vehicle data, call AutoPi Core functions, react to events, integrate with external systems, and run background services.
 

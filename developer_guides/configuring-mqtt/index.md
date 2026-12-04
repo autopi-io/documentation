@@ -1,7 +1,6 @@
 # Configuring MQTT
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through setting up complete MQTT connectivity between your AutoPi device and a Mosquitto broker.
 
 ---
 

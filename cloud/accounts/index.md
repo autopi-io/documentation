@@ -1,7 +1,6 @@
 # Accounts
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Welcome to the Account Management guide. This section explains how to set up and manage your AutoPi cloud environment, including accounts, customers.
 
 ---
 

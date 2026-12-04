@@ -1,6 +1,6 @@
 # Loggers
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
+> Configure device and vehicle data loggers in AutoPi Cloud to capture OBD-II, CAN, and telemetry signals for dashboards, triggers, and alerts.
 
 Loggers are the foundation for collecting reliable device and vehicle data in AutoPi Cloud. They define what data should be captured, when it should be recorded, and how it becomes available for analysis, dashboards, triggers and alerts.
 

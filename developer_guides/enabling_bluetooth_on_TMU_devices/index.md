@@ -1,8 +1,6 @@
-# Enabling Bluetooth on Legacy Devices With STN Chips
+# Enabling Bluetooth on Legacy STN Devices
 
-> :::note
-This guide is for legacy AutoPi devices using STN/ELM-based chips for automotive interface. Devices sold after February 2021 do not contain the STN chip. For newer devices (TMU CM4, CAN-FD Pro), see the [Bluetooth guide for modern devices](./how_to_use_bluepy.md).
-:::
+> Learn how to enable and configure Bluetooth on legacy AutoPi TMU devices equipped with STN/ELM-based automotive interface chips.
 
 :::note
 This guide is for legacy AutoPi devices using STN/ELM-based chips for automotive interface. Devices sold after February 2021 do not contain the STN chip. For newer devices (TMU CM4, CAN-FD Pro), see the [Bluetooth guide for modern devices](./how_to_use_bluepy.md).

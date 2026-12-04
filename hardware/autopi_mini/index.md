@@ -1,6 +1,6 @@
 # Introduction
 
-> This section has a few guides written out that are specifically for the [AutoPi](https://www.autopi.io) [Mini](https://www.autopi.io/hardware/autopi-mini) devices.
+> This section has a few guides written out that are specifically for the AutoPi Mini devices. Getting Started | Device Specifications | Create Loggers |...
 
 This section has a few guides written out that are specifically for the [AutoPi](https://www.autopi.io) [Mini](https://www.autopi.io/hardware/autopi-mini) devices. 
 

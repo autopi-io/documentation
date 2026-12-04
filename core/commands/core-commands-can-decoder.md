@@ -1,6 +1,6 @@
 # Can Decoder
 
-> Handler for decoding files containing raw CAN data.
+> AutoPi Core Can Decoder commands reference covering candecoder.decodehandler with parameters and usage examples for managing your AutoPi device.
 
 ## `can_decoder.decode_handler`
 

@@ -1,7 +1,6 @@
 # RFID Reader Integration
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through integrating a USB RFID reader with your AutoPi device and configuring RFID-based access tracking in AutoPi Cloud.
 
 ---
 

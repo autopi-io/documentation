@@ -1,6 +1,6 @@
 # Can
 
-> Attempts to autodetect the protocol.
+> AutoPi Core Can commands reference covering can.autodetect, can.connection, can.dump, can.filter with parameters and usage examples for managing...
 
 ## `can.autodetect`
 

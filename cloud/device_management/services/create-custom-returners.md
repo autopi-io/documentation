@@ -1,7 +1,6 @@
 # Create Custom Returners
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide demonstrates how to redirect accelerometer data to a file on disk using a custom returner. The same approach applies to any data type.
 
 ---
 

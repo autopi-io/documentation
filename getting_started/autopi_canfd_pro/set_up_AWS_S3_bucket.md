@@ -1,8 +1,6 @@
 # Amazon Web Services (AWS) S3 Bucket Creation
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
-This guide will walk you through creating an Amazon Web Services (AWS) S3 bucket and configuring your AutoPi CAN-FD Pro device to upload data to it. To enable cloud data storage, you will need to create an AWS account, set up an S3 bucket, generate secure access credentials, and configure the output settings in AutoPi cloud.
+> This guide will walk you through creating an Amazon Web Services (AWS) S3 bucket and configuring your AutoPi CAN-FD Pro device to upload data to it.
 
 ---
 This guide will walk you through creating an Amazon Web Services (AWS) S3 bucket and configuring your AutoPi CAN-FD Pro device to upload data to it. To enable cloud data storage, you will need to create an AWS account, set up an S3 bucket, generate secure access credentials, and configure the output settings in AutoPi cloud.

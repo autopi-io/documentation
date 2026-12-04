@@ -1,6 +1,6 @@
 # Qmi
 
-> Get cell location info.
+> AutoPi Core Qmi commands reference covering qmi.cellinfo, qmi.connectionstats, qmi.connectionstatus, qmi.help with parameters and usage examples...
 
 ## `qmi.cell_info`
 

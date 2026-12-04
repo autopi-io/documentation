@@ -1,7 +1,6 @@
 # Locations
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through creating and managing operational locations for your fleet. Organize your vehicles by geographic areas or operational...
 
 ---
 

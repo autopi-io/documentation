@@ -1,7 +1,6 @@
 # Getting Started
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide walks you through setting up an AutoPi Mini, from creating an account to verifying cloud connectivity and configuring the device...
 
 ---
 

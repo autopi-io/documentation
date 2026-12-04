@@ -1,7 +1,6 @@
 # Utilization report
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> The Utilization Report provides insights into how your vehicles or fleet are being used over a selected period. It helps you understand activity levels.
 
 ---
 

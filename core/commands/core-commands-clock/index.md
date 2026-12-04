@@ -1,6 +1,6 @@
 # Clock
 
-> Shows this help information.
+> AutoPi Core Clock commands reference covering clock.help, clock.ntp, clock.set, clock.status with parameters and usage examples for managing...
 
 ## `clock.help`
 

@@ -1,7 +1,6 @@
-# Caterpillar 14 PIN J1939 to OBD-II Adapter Cable
+# Caterpillar 14-Pin J1939 to OBD-II Cable
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Do you need to connect your AutoPi device to a Caterpillar heavy-duty vehicle for J1939 diagnostics or data logging? The Caterpillar 14 PIN J1939 to 16...
 
 ---
 

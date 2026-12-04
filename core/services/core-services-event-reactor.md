@@ -1,7 +1,6 @@
 # Event Reactor
 
-> Ensures a worker thread is scheduled for events with a detain period specified.
-Only one scheduled worker thread can exist at a time.
+> AutoPi Core Event Reactor service reference documentation detailing detainedcompositeevent, alternatingcacheevent, cache.
 
 ## Converters
 ### `detained_composite_event`

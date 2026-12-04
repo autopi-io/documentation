@@ -1,7 +1,6 @@
 # Geofences
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through creating and managing geofences for your AutoPi fleet. Geofences are virtual boundaries that enable real-time vehicle...
 
 ---
 

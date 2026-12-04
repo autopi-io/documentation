@@ -1,7 +1,6 @@
 # Templates
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Templates let you define a reusable device configuration and apply it to many devices at once. Instead of repeating setup on each device.
 
 ---
 
@@ -141,11 +140,11 @@ Logging setup is device-specific. Use the correct flow for your device type.
   * Before creating template loggers, prepare CAN Messages, CAN Signals, or PIDs in OBD Library/My Library. 
 * **AutoPi Mini**:
   * Mini uses a different logger layout as the device above, focused on predefined parameters and trigger modes.
-  * Follow the Mini logger flow in [Loggers](https://docs.autopi.io/cloud/device_management/loggers/).
+  * Follow the Mini logger flow in [Loggers](/cloud/device_management/device-loggers/).
 * **AutoPi CAN-FD Pro**:
   * CAN-FD Pro uses a separate **CAN Logging** tab, not the standard logger flow.
   * Configure channels, filters, decoders, and outputs in the CAN Logging workflow.
-  * See [Loggers](https://docs.autopi.io/cloud/device_management/loggers/) for the device-specific overview or [User Guide for Pro device](https://docs.autopi.io/getting_started/autopi_canfd_pro/pro-user-guide/). 
+  * See [Loggers](/cloud/device_management/device-loggers/) for the device-specific overview or [User Guide for Pro device](/getting_started/autopi_canfd_pro/pro-user-guide/). 
 
 If you want to learn more about about different device types flows and their comparison, check out this guide: [Loggers](https://docs.autopi.io/cloud/device_management/device-loggers/).
 

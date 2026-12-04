@@ -1,7 +1,6 @@
 # Screw terminal pinouts for IP67
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> The AutoPi CAN-FD Pro device is packed into a durable, IP67-rated aluminum casing — built to withstand dust, dirt, and water.
 
 ---
 

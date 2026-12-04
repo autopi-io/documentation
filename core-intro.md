@@ -1,6 +1,6 @@
 # Introduction
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
+> Explore AutoPi Core, the open-source Salt-based software running on AutoPi devices for managing services, commands, returners, and power.
 
 AutoPi Core is the open-source software that runs on AutoPi devices. Built on [Salt](https://saltproject.io/), it provides the services and commands used to configure the device, communicate with connected hardware, and collect vehicle data.
 
@@ -27,8 +27,8 @@ AutoPi Mini does not run AutoPi Core and is not covered by this section.
 
   
 
-[![](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **AutoPi TMU CM4** Based on the Raspberry Pi Compute Module 4. Designed for custom solutions that require greater processing power and expansion options. Includes built-in connectivity. View pricing.](https://shop.autopi.io/products/autopi-telematics-unit-cm4-4g-lte-edition)
+[![AutoPi TMU CM4 device](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **AutoPi TMU CM4** Based on the Raspberry Pi Compute Module 4. Designed for custom solutions that require greater processing power and expansion options. Includes built-in connectivity. View pricing.](https://shop.autopi.io/products/autopi-telematics-unit-cm4-4g-lte-edition)
 
-[![](/img/hardware/autopi_canfd_pro/canfd_pro_trans.png) **AutoPi CAN-FD Pro** Based on the Raspberry Pi Compute Module 4. Designed for full-speed automotive data logging across two CAN-FD channels. View pricing.](https://shop.autopi.io/products/autopi-can-fd-pro)
+[![AutoPi CAN-FD Pro device](/img/hardware/autopi_canfd_pro/canfd_pro_trans.png) **AutoPi CAN-FD Pro** Based on the Raspberry Pi Compute Module 4. Designed for full-speed automotive data logging across two CAN-FD channels. View pricing.](https://shop.autopi.io/products/autopi-can-fd-pro)
 
-[![](/img/shared/autopi_devices_trans.png) **Comparison of all AutoPi devices** Compare our devices and find the best fit for your requirements.](https://www.autopi.io/hardware/compare/)
+[![AutoPi device lineup](/img/shared/autopi_devices_trans.png) **Comparison of all AutoPi devices** Compare our devices and find the best fit for your requirements.](https://www.autopi.io/hardware/compare/)

@@ -1,7 +1,6 @@
 # Jumpers
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through understanding and using the FORCE 5V jumper on your AutoPi device. You'll learn what jumpers are.
 
 ---
 

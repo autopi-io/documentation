@@ -1,7 +1,6 @@
 # LED and Button States
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> The AutoPi CAN-FD Pro comes with an advanced smart power management (SPM) system, which will handle the lifecycle of the device.
 
 ---
 

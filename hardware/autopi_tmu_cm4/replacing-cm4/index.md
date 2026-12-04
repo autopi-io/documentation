@@ -1,7 +1,6 @@
 # Replacing the CM4
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Please read the whole guide in order to have a good understanding of how all the components fit together. You need to be careful not to tear or damange...
 
 ---
 

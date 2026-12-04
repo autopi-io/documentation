@@ -1,6 +1,6 @@
 # Audio
 
-> Play a given audio file using the `aplay` command.
+> AutoPi Core Audio commands reference covering audio.aplay, audio.espeak, audio.help, audio.manage with parameters and usage examples for managing...
 
 ## `audio.aplay`
 

@@ -1,6 +1,6 @@
 # Hooklib
 
-> Filter that only returns alternating/changed results.
+> AutoPi Core Hooklib commands reference covering hooklib.alternatingreadoutfilter, hooklib.batteryconverter, hooklib.batteryeventtrigger.
 
 ## `hooklib.alternating_readout_filter`
 

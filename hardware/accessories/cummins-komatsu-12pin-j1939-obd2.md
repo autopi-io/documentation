@@ -1,7 +1,6 @@
-# Cummins-Komatsu Truck 12 PIN J1939 to OBD-II Adapter Cable
+# Cummins-Komatsu 12-Pin J1939 Cable
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Do you need to connect your AutoPi device to a Cummins or Komatsu truck for J1939 diagnostics and data logging? The Cummins-Komatsu Truck 12 PIN J1939...
 
 ---
 

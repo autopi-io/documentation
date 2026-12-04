@@ -1,6 +1,6 @@
 # Introduction
 
-> ---
+> This guide provides detailed instructions for configuring advanced settings on your AutoPi Mini device. You will learn how to optimize communication...
 
 ---
 

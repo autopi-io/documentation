@@ -1,7 +1,6 @@
 # Docker
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> AutoPi devices and the AutoPi Cloud natively support running Docker containers directly on the device. This enables you to package applications, scripts.
 
 ---
 

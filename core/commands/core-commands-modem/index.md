@@ -1,6 +1,6 @@
 # Modem
 
-> Queries a given connection class command.
+> AutoPi Core Modem commands reference covering modem.connection, modem.help, modem.manage, modem.readsms with parameters and usage examples for managing...
 
 ## `modem.connection`
 

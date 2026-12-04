@@ -1,9 +1,8 @@
-# Introduction
+# Releases
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
+> Welcome to our monthly releases. Here you'll find curated summaries of the most important updates to the AutoPi platform, organized by month.
 
 ---
-# Releases
 
 Welcome to our monthly releases. Here you'll find curated summaries of the most important updates to the AutoPi platform, organized by month.
 

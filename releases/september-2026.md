@@ -1,7 +1,6 @@
 # September 2026
 
-> ---
-New Features
+> AutoPi September 2026 release notes highlighting key new features, UI improvements, bug fixes, and platform updates across Cloud and Core.
 
 ---
 ## New Features

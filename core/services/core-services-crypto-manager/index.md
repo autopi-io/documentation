@@ -1,6 +1,6 @@
 # Crypto Manager
 
-> Queries a given command.
+> AutoPi Core Crypto Manager service reference documentation detailing query and background service configuration on AutoPi devices.
 
 ## Handlers
 ### `query`

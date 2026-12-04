@@ -1,7 +1,6 @@
 # Using the AutoPi With an External Power Supply
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through safely powering your AutoPi device using an external power supply through the OBD connector.
 
 ---
 

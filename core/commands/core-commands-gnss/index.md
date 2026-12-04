@@ -1,6 +1,6 @@
 # Gnss
 
-> Query the connection class.
+> AutoPi Core Gnss commands reference covering gnss.connection, gnss.help, gnss.loadgeofences, gnss.manage with parameters and usage examples...
 
 ## `gnss.connection`
 

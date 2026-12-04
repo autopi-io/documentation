@@ -1,7 +1,6 @@
 # Sleep Timers
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Sleep timers are a functionality built into the AutoPi who's purpose is to protect the battery of your vehicle by limiting the amount of power required...
 
 ---
 

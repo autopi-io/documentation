@@ -1,7 +1,6 @@
 # Overview
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through the Device Management Overview section in AutoPi Cloud, providing centralized visibility into your entire device fleet.
 
 ---
 

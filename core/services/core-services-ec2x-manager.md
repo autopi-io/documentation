@@ -1,6 +1,6 @@
 # Ec2X Manager
 
-> Manages current connection.
+> AutoPi Core Ec2X Manager service reference documentation detailing connection, deletesms, download, exec and background service configuration on AutoPi...
 
 ## Handlers
 ### `connection`

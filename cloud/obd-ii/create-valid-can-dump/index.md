@@ -1,7 +1,6 @@
 # Create a Valid Can Dump
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> The following is a guide to obtain a Valid CAN (Controller Area Network) dump. The first step involves capturing a valid CAN dump from the vehicle you...
 
 ---
 

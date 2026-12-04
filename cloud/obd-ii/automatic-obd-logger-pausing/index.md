@@ -1,7 +1,6 @@
 # Automatic OBD Logger Pausing
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Automatic OBD Logger Pausing is a feature that enables the AutoPi device to automatically pause any OBD loggers when it detects that the vehicle has...
 
 ---
 

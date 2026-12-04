@@ -1,6 +1,6 @@
 # Device Dimensions
 
-> ![Device dimensions](/img/hardware/autopi_tmu_socketcan/device_dimensions/device_dimensions_4.png)
+> Learn how to configure and use Device Dimensions with AutoPi devices and AutoPi Cloud in the official AutoPi hardware, Cloud, and Core documentation.
 
 ![Device dimensions](/img/hardware/autopi_tmu_socketcan/device_dimensions/device_dimensions_4.png)
 

@@ -1,7 +1,6 @@
 # Asset Types
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Asset Types are customizable categories that allow you to organize your fleet by vehicle classification and tailor how vehicle information is displayed...
 
 ---
 

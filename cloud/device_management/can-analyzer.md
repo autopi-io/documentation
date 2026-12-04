@@ -1,8 +1,6 @@
 # CAN Analyzer
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
-The **CAN Analyzer** in the AutoPi Cloud is an interactive tool for **discovering, testing, and validating CAN bus communication** on a connected vehicle or machine. It provides a UI-based interface for running low-level CAN/OBD commands, monitoring raw traffic, and validating protocol configurations before deploying loggers or integrations.
+> The CAN Analyzer in the AutoPi Cloud is an interactive tool for discovering, testing, and validating CAN bus communication on a connected vehicle...
 
 ---
 The **CAN Analyzer** in the AutoPi Cloud is an interactive tool for **discovering, testing, and validating CAN bus communication** on a connected vehicle or machine. It provides a UI-based interface for running low-level CAN/OBD commands, monitoring raw traffic, and validating protocol configurations before deploying loggers or integrations.

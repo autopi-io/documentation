@@ -1,6 +1,6 @@
 # Upgrade/Replace Your Raspberry Pi Computer
 
-> This guide will walk you through safely disassembling your AutoPi device, removing and replacing the Raspberry Pi computer, and reassembling everything with proper cable connections. The guide includes detailed step-by-step instructions with visual references for both disassembly and assembly, plus essential post-upgrade steps for registering your new device in AutoPi Cloud.
+> Step-by-step guide to disassembling your AutoPi device, replacing or upgrading the Raspberry Pi computer, and re-registering in AutoPi Cloud.
 
 This guide will walk you through safely disassembling your AutoPi device, removing and replacing the Raspberry Pi computer, and reassembling everything with proper cable connections. The guide includes detailed step-by-step instructions with visual references for both disassembly and assembly, plus essential post-upgrade steps for registering your new device in AutoPi Cloud.
 

@@ -1,7 +1,6 @@
 # Create Custom Reactors
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Reactors allow AutoPi TMU CM4 and CAN-FD Pro devices to respond automatically to events. A reactor listens for event names that match a regular...
 
 ---
 

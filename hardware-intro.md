@@ -1,8 +1,6 @@
 # Introduction
 
-> This section contains hardware documentation for current and legacy AutoPi devices, along with supported accessories and
-adapter cables. Use it to identify connectors, review technical specifications, plan an installation, or find information
-specific to your device model.
+> This section contains hardware documentation for current and legacy AutoPi devices, along with supported accessories and adapter cables.
 
 This section contains hardware documentation for current and legacy AutoPi devices, along with supported accessories and
 adapter cables. Use it to identify connectors, review technical specifications, plan an installation, or find information
@@ -30,13 +28,13 @@ Select your device model to find the relevant hardware documentation.
 
   
 
-[![](/img/hardware/autopi_mini/AutoPi_Mini_5_Top_right.png) **AutoPi Mini** View specifications and the OBD-II connector pinout for the compact, plug-and-play fleet device.](/hardware/autopi_mini/)
+[![AutoPi Mini device](/img/hardware/autopi_mini/AutoPi_Mini_5_Top_right.png) **AutoPi Mini** View specifications and the OBD-II connector pinout for the compact, plug-and-play fleet device.](/hardware/autopi_mini/)
 
-[![](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **AutoPi TMU CM4** Find dimensions, specifications, connector details, mounting information, and hardware expansion guides.](/hardware/autopi_tmu_cm4/)
+[![AutoPi TMU CM4 device](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **AutoPi TMU CM4** Find dimensions, specifications, connector details, mounting information, and hardware expansion guides.](/hardware/autopi_tmu_cm4/)
 
-[![](/img/hardware/autopi_canfd_pro/canfd_pro_trans.png) **AutoPi CAN-FD Pro** Review specifications, dimensions, mounting options, indicators, and connector pinouts.](/hardware/autopi_canfd_pro/)
+[![AutoPi CAN-FD Pro device](/img/hardware/autopi_canfd_pro/canfd_pro_trans.png) **AutoPi CAN-FD Pro** Review specifications, dimensions, mounting options, indicators, and connector pinouts.](/hardware/autopi_canfd_pro/)
 
-[![](/img/shared/autopi_devices_trans.png) **AutoPi CAN-FD Pro with IP67 casing** Find mounting instructions and pinouts for the protected CAN-FD Pro enclosure.](/hardware/autopi_canfd_pro_casing/)
+[![AutoPi CAN-FD Pro with IP67 casing](/img/shared/autopi_devices_trans.png) **AutoPi CAN-FD Pro with IP67 casing** Find mounting instructions and pinouts for the protected CAN-FD Pro enclosure.](/hardware/autopi_canfd_pro_casing/)
 
 Looking for an earlier model? See the **Legacy Devices** category in the sidebar. For cables, mounts, antennas, and other
 supported hardware, see [Accessories](/hardware/accessories/).

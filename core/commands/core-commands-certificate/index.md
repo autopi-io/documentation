@@ -1,6 +1,6 @@
 # Certificate
 
-> Internal certificate generation helper.
+> AutoPi Core Certificate commands reference covering certificate. with parameters and usage examples for managing your AutoPi device.
 
 ## `certificate.`
 

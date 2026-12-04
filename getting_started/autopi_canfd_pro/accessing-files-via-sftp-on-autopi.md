@@ -1,7 +1,6 @@
 # Accessing files via SFTP/SCP on AutoPi
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through accessing files stored on your AutoPi device using SFTP (SSH File Transfer Protocol) or SCP (Secure Copy Protocol).
 
 ---
 

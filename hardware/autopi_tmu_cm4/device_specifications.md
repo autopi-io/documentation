@@ -1,7 +1,6 @@
 # Technical Specifications
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide contains everything you need to know about the AutoPi TMU CM4 device's technical specifications. You can also read more on how to Get...
 
 ---
 

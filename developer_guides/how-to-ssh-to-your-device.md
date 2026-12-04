@@ -1,7 +1,6 @@
 # How to SSH to Your Device
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through accessing your AutoPi device remotely using SSH (Secure Shell). You'll learn how to connect through multiple methods...
 
 ---
 

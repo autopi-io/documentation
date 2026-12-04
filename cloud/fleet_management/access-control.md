@@ -1,7 +1,6 @@
 # Access Control
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Access Control uses RFID authentication to identify drivers and record vehicle access attempts. It provides a centralized history of who attempted...
 
 ---
 

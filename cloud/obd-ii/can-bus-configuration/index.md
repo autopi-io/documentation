@@ -1,7 +1,6 @@
 # CAN Bus Configuration
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This page describes what to do if you've tried autodetecting the CAN bus, and this has not worked. To be more exact, we'll reiterate on how to use...
 
 ---
 

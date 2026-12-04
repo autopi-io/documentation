@@ -1,7 +1,6 @@
 # Devices
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through managing your AutoPi devices in the cloud platform. Access your complete device inventory.
 
 ---
 

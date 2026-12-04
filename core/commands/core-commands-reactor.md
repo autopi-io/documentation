@@ -1,6 +1,6 @@
 # Reactor
 
-> Queries or manipulates cache of event reactor.
+> AutoPi Core Reactor commands reference covering reactor.cache, reactor.context, reactor.help, reactor.manage with parameters and usage examples...
 
 ## `reactor.cache`
 

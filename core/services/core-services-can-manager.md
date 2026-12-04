@@ -1,7 +1,6 @@
 # Can Manager
 
-> Converts raw CAN data using the CAN database available for the current protocol.
-The CAN database file (.dbc) is found on the local file system by the following path expression:
+> AutoPi Core Can Manager service reference documentation detailing can, autodetect, connection, dump and background service configuration on AutoPi devices.
 
 ## Converters
 ### `can`

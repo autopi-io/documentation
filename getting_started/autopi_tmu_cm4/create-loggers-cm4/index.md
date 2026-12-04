@@ -1,7 +1,6 @@
 # Create Loggers
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Logging data is one of the core features of the AutoPi TMU CM4, allowing you to automatically record key data from your device for analysis, monitoring.
 
 ---
 

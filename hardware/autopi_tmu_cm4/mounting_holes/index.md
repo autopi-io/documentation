@@ -1,7 +1,6 @@
 # Mounting Holes
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide explains how to utilize the mounting holes on your AutoPi TMU CM4 device to create custom installation solutions.
 
 ---
 

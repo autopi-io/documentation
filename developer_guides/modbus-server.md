@@ -1,7 +1,6 @@
 # Modbus Server
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> The AutoPi device can function as a Modbus server (slave), exposing vehicle data — including OBD-II readings, Diagnostic Trouble Codes (DTCs).
 
 ---
 

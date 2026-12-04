@@ -1,7 +1,6 @@
 # Power Cycles
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> By default, an AutoPi device uses engine RPM events to determine whether a vehicle is running. When the engine stops, the device starts a sleep timer...
 
 ---
 

@@ -1,6 +1,6 @@
 # Cryptoauth
 
-> Shows this help information.
+> AutoPi Core Cryptoauth commands reference covering cryptoauth.help, cryptoauth.query with parameters and usage examples for managing your AutoPi device.
 
 ## `cryptoauth.help`
 

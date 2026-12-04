@@ -1,8 +1,6 @@
 # Rfid Manager
 
-> If there are any authorized_tokens saved in context, this handler will attempt to authenticate
-an RFID against those tokens. Triggers `system/rfid/<rfid>/rejected` and
-`system/rfid/<rfid>/authenticated` events.
+> AutoPi Core Rfid Manager service reference documentation detailing authenticaterfid, loadsettings, reader, rfidread and background service...
 
 ## Handlers
 ### `authenticate_rfid`

@@ -1,7 +1,6 @@
 # Vehicle Details
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide shows you how to access and use the Vehicle Details section in AutoPi Cloud. The Vehicle Details page is your central hub for managing...
 
 ---
 

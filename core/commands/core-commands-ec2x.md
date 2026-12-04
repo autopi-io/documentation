@@ -1,6 +1,6 @@
 # Ec2X
 
-> :::note Important The EC2X commands listed in this documentation are only compatible with the EC2X series of modems and require a board version of 6.0 or below. Ensure that your hardware meets these requirements before attempting to use these commands. ::
+> AutoPi Core Ec2X commands reference covering ec2x., ec2x.celllocation, ec2x.cellsignal, ec2x.connection with parameters and usage examples for managing...
 
 ## `ec2x.`
 

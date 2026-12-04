@@ -1,6 +1,6 @@
 # Cloud Jsonl
 
-> Ensure all open writers are closed.
+> AutoPi Core Cloud Jsonl returner documentation. Ensure all open writers are closed. Check if this returner has expired. Return a result to Cloud jsonl...
 
 ## `cloud_jsonl.close_writers`
 

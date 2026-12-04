@@ -1,7 +1,6 @@
 # Acc Manager
 
-> Adds device orientation (in degrees) which attempts to report back the exact orientation of the
-device to the ground.
+> AutoPi Core Acc Manager service reference documentation detailing orientation, rollpitch, alternatingreadout, connection and background service...
 
 ## Enrichers
 ### `orientation`

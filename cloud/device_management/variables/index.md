@@ -1,7 +1,6 @@
 # Variables
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> The Global Variables feature allows Account Administrators to define custom key-value pairs that can be reused across templates.
 
 ---
 

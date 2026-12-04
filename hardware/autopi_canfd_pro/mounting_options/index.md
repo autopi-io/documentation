@@ -1,7 +1,6 @@
 # Mounting Options
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide explores all available mounting options for your AutoPi CAN-FD Pro device, from permanent custom installations using built-in mounting holes...
 
 ---
 

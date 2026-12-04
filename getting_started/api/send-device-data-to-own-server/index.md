@@ -1,7 +1,6 @@
 # Send Device Data to Own Server
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through setting up your own server to receive and process telemetry data from your AutoPi device.
 
 ---
 

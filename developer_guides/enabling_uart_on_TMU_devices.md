@@ -1,7 +1,6 @@
 # Enabling an External UART
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through enabling and configuring UART 2 on your AutoPi TMU CM4 device to support external serial communication.
 
 ---
 

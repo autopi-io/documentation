@@ -1,7 +1,6 @@
 # Command Webhook Callbacks
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through implementing webhook callbacks for command execution on your AutoPi device. Webhook callbacks allow you to receive...
 
 ---
 

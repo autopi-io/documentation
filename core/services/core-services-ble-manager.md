@@ -1,6 +1,6 @@
 # Ble Manager
 
-> Flashes new firmware to the BlueNRG device.
+> AutoPi Core Ble Manager service reference documentation detailing flashfirmware, interface, mode, query and background service configuration on AutoPi...
 
 ## Handlers
 ### `flash_firmware`

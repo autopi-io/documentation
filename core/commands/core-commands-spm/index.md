@@ -1,6 +1,6 @@
 # Spm
 
-> Gets current battery voltage
+> AutoPi Core Spm commands reference covering spm.battery, spm.flashfirmware, spm.fuse, spm.help with parameters and usage examples for managing...
 
 ## `spm.battery`
 

@@ -1,7 +1,6 @@
 # Geofence Summary Report
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> The Geofence Report provides insights into vehicle activity within predefined geographic areas. It helps fleet managers: Track entries and exits...
 
 ---
 

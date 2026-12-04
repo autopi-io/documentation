@@ -1,6 +1,6 @@
 # File Sync
 
-> Shows this help information.
+> AutoPi Core File Sync commands reference covering filesync.help, filesync.processjobsasync, filesync.s3sync with parameters and usage examples...
 
 ## `file_sync.help`
 

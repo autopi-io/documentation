@@ -1,7 +1,6 @@
 # Audio on Your AutoPi Device
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide explains how to use the built-in audio capabilities of your AutoPi device and how to disable audio alerts when they are not needed...
 
 ---
 

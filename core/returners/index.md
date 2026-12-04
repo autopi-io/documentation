@@ -1,7 +1,6 @@
 # Introduction
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide provides a comprehensive reference for returners, which are responsible for transferring command results, events.
 
 ---
 

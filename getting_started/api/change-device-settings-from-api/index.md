@@ -1,7 +1,6 @@
 # Change Device Settings from the REST API
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through changing your device's settings directly through the AutoPi REST API. You'll learn how to retrieve available...
 
 ---
 

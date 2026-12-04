@@ -1,8 +1,6 @@
 # Cloud Storage
 
-> | Name | Description | Type | Default | Unit |
-| ------ | ------ | ------ | ------ | ------ |
-| DEFAULT RETURNER | Which cloud returner should be used as default? Only change this value if you know what you are doing. | str | cloud | - |
+> Configure AutoPi TMU CM4 Cloud Storage advanced settings in AutoPi Cloud, including Https, Jsonl Returner, Jsonl Shipper parameters, data types.
 
 | Name | Description | Type | Default | Unit |
 | ------ | ------ | ------ | ------ | ------ |

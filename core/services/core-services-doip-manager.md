@@ -1,6 +1,6 @@
 # Doip Manager
 
-> Gets current context.
+> AutoPi Core Doip Manager service reference documentation detailing context, interface, uds and background service configuration on AutoPi devices.
 
 ## Handlers
 ### `context`

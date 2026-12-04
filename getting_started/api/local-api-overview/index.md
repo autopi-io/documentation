@@ -1,7 +1,6 @@
 # AutoPi Local API Overview
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through using the AutoPi Local API to interact with your device directly over the local network.
 
 ---
 

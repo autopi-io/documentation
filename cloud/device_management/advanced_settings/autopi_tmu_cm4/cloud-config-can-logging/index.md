@@ -1,13 +1,6 @@
 # Can Logging
 
-> | Name | Description | Type | Default | Unit |
-| ------ | ------ | ------ | ------ | ------ |
-| ENABLED | Enable automatic disk cleanup to prevent the disk from running full? The oldest files will be deleted first. | bool | True | - |
-| USE TARGET | Disk usage percentage which is the target to reach when deleting files. | int | 85 | % |
-| USE LIMIT | Disk usage percentage which is the limit for when file deletion should begin. | int | 90 | % |
-| CRITICAL USE LIMIT | Disk usage percentage that is considered critical and which causes an event to be triggered. | int | 95 | % |
-| WORKER DELAY | Delay after startup before performing the first check for files to cleanup. | int | 60 | s |
-| WORKER INTERVAL | Time period between each check for files to cleanup. | int | 60 | s |
+> Configure AutoPi TMU CM4 Can Logging advanced settings in AutoPi Cloud, including Disk Housekeeper, Frame Listener, Output Handler parameters, data types.
 
 ## Disk Housekeeper
 

@@ -1,7 +1,6 @@
 # Data Troubleshooting
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> If you've completed the Getting Started Guide and tested your AutoPi TMU CM4 device during a drive but aren't seeing data on the AutoPi Cloud Dashboard.
 
 ---
 

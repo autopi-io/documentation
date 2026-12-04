@@ -1,7 +1,6 @@
 # Remotely Waking up Your Device
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> When a vehicle is parked and the ignition is turned off, the AutoPi device will automatically go to sleep to reduce power consumption and protect...
 
 ---
 

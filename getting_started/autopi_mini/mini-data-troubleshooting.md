@@ -1,7 +1,6 @@
 # Data Troubleshooting
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will help you identify and resolve common data logging issues with your AutoPi Mini device. It provides systematic troubleshooting...
 
 ---
 

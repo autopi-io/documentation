@@ -1,8 +1,6 @@
 # Power
 
-> | Name | Description | Type | Default | Unit |
-| ------ | ------ | ------ | ------ | ------ |
-| READ INTERVAL | How often should the battery voltage be read out and checked? Disabled if set to zero. | int | 5 | s |
+> Configure AutoPi TMU CM4 Power advanced settings in AutoPi Cloud, including Battery, Firmware, Modem parameters, data types, and default values.
 
 ## Battery
 

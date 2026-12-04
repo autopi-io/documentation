@@ -1,6 +1,6 @@
 # Tracking Manager
 
-> Converts a GNSS location result into position type.
+> AutoPi Core Tracking Manager service reference documentation detailing gnsslocationtoposition, nmea0183readouttoposition, significantposition.
 
 ## Converters
 ### `gnss_location_to_position`

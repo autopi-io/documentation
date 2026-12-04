@@ -1,7 +1,6 @@
 # Specifications
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Download the official datasheet here: Autopi Mini Datasheet | Physical specifications | Weight: 63 g Dimensions: 67,2 x 49,6 x 25 mm (L x W x H) | |...
 
 ---
 

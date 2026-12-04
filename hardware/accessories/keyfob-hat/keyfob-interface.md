@@ -1,8 +1,6 @@
 # Keyless Interface Specification
 
-> :::warning
-This solution has been discontinued and is no longer supported by the platform. 
-:::
+> This solution has been discontinued and is no longer supported by the platform. The keyless entry solution described here only works with the AutoPi...
 
 :::warning
 This solution has been discontinued and is no longer supported by the platform. 

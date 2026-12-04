@@ -1,6 +1,6 @@
 # Connection Overview
 
-> This diagram shows the 3.5 CAN-FD generation frontside connections possibilities
+> This diagram shows the 3.5 CAN-FD generation frontside connections possibilities Sim card slot USER EXT 1 ETH CONN GPIO pins for RPi and external...
 
 ## Connectivity
 

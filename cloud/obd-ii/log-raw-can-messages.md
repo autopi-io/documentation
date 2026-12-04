@@ -1,7 +1,6 @@
 # Log Raw CAN Messages
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> It is possible to listen for raw CAN data on the OBD port. There are a couple of ways that this can be accomplished - a slower python implementation...
 
 ---
 

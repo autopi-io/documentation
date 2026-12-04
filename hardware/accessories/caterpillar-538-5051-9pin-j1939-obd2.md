@@ -1,7 +1,6 @@
-# Caterpillar (538-5051) Truck 9 PIN J1939 to OBD-II Adapter Cable
+# Caterpillar 9-Pin J1939 to OBD-II Cable
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Do you need to connect your AutoPi device to a Caterpillar truck for J1939 diagnostics and data logging? The Caterpillar (538-5051) Truck 9 PIN J1939...
 
 ---
 

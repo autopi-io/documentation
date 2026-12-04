@@ -1,6 +1,6 @@
 # Key Fob Manager
 
-> Performs a key fob button action.
+> AutoPi Core Key Fob Manager service reference documentation detailing action, power, toggleaction and background service configuration on AutoPi devices.
 
 ## Handlers
 ### `action`

@@ -1,8 +1,6 @@
 # Vehicle
 
-> | Name | Description | Type | Default | Unit |
-| ------ | ------ | ------ | ------ | ------ |
-| SOURCES | Which sources should be the basis for triggering ignition events? | str | ['bat_charging'] | - |
+> Configure AutoPi TMU CM4 Vehicle advanced settings in AutoPi Cloud, including Ignition Event, Trip Event parameters, data types, and default values.
 
 ## Ignition Event
 

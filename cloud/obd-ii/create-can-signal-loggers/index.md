@@ -1,7 +1,6 @@
 # Create CAN Signal Loggers
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Use a CAN signal logger to passively capture specific raw CAN messages and send them to the AutoPi Cloud. Unlike a PID logger.
 
 ---
 

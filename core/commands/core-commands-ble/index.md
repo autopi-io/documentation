@@ -1,10 +1,6 @@
 # Ble
 
-> :::warning
-**DEPRECATED**
-Use 'manage context' instead.
-:::
-Gets current context.
+> AutoPi Core Ble commands reference covering ble.context, ble.flashfirmware, ble.help, ble.interface with parameters and usage examples for managing...
 
 ## `ble.context`
 

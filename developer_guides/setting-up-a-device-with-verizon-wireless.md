@@ -1,7 +1,6 @@
 # Setting Up a Device with Verizon Wireless
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through setting up your AutoPi device with Verizon Wireless. Verizon requires IMEI number registration for SIM activation.
 
 ---
 

@@ -1,7 +1,6 @@
-# How to connect to Tailscale on your Autopi device
+# Connect to Tailscale on AutoPi
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Tailscale enables secure, software-defined networking that connects users, services, and devices over a private network.
 
 ---
 

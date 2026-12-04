@@ -1,6 +1,6 @@
 # Installing External Antennas
 
-> This is a step-by-step guide on how to install external 4G and GPS antennas on your [AutoPi](https://www.autopi.io).
+> This is a step-by-step guide on how to install external 4G and GPS antennas on your AutoPi. This guide will require a medium level of DIY...
 
 This is a step-by-step guide on how to install external 4G and GPS antennas on your [AutoPi](https://www.autopi.io).
 

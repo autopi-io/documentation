@@ -1,7 +1,6 @@
 # Create Loggers
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through creating and configuring loggers for your AutoPi Mini device. Logging is a core feature that allows you...
 
 ---
 

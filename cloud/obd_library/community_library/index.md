@@ -1,7 +1,6 @@
 # Community Library
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through accessing the community OBD library to discover supported PIDs for your vehicle. Learn how devices automatically...
 
 ---
 

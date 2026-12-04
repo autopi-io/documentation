@@ -1,7 +1,6 @@
 # Vehicles List
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide shows you how to manage and view your fleet vehicles using the Vehicles List tab. The Vehicles List provides a centralized view of all...
 
 ---
 
@@ -26,7 +25,7 @@ The filter panel, located between the world map and the vehicle list, helps you 
 - **[Fleet State](https://docs.autopi.io/cloud/fleet_management/configurations/vehicle-states/)** — show vehicles filtered by their fleet assignment state. 
 - **[Vehicle State](https://docs.autopi.io/cloud/fleet_management/configurations/vehicle-states/)** — filter by operational status (active, inactive, maintenance, etc.). 
 - **[Location](https://docs.autopi.io/cloud/fleet_management/locations/)** — filter vehicles by assigned location. 
-- **[Groups](http://docs.autopi.io/cloud/fleet_management/vehicles/fleet-groups/)** — display vehicles belonging to specific groups. 
+- **[Groups](/cloud/fleet_management/vehicles/fleet-groups/)** — display vehicles belonging to specific groups. 
 - **Connections** — filter by device connection name. 
 - **Assigned Drivers** — show vehicles filtered by assigned driver. 
 - **Asset Type** — filter by the type of asset (device model, hardware type, etc.).

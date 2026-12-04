@@ -1,7 +1,6 @@
 # Jobs
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> The Jobs feature in the AutoPi Cloud is used to schedule and execute commands on a device automatically. It allows you to run tasks at defined...
 
 ---
 

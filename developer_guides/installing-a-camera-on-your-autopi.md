@@ -1,7 +1,6 @@
 # Installing a Camera on Your AutoPi
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through attaching an external USB camera to your AutoPi device and configuring it for video streaming and recording.
 
 ---
 

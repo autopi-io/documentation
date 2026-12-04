@@ -1,6 +1,6 @@
 # Modem Manager
 
-> Queries a given connection class command.
+> AutoPi Core Modem Manager service reference documentation detailing connection, readsms, reset and background service configuration on AutoPi devices.
 
 ## Handlers
 ### `connection`

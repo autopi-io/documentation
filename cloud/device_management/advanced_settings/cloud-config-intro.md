@@ -1,7 +1,6 @@
 # Introduction
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Changing advanced settings can significantly affect your device's performance, battery life, data consumption, and overall stability.
 
 ---
 

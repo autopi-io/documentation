@@ -1,6 +1,6 @@
 # Introduction
 
-> This guide will walk you through accessing and managing device events in AutoPi Cloud. View the complete history of system and vehicle events, filter events by time, type, and custom tags, and use events as the foundation for triggers, alerts, automation, and troubleshooting. Learn how to configure trip detection using events and create custom events for advanced workflows.
+> View, filter, and manage system and vehicle events in AutoPi Cloud to power triggers, alerts, trip detection, and automated workflows.
 
 This guide will walk you through accessing and managing device events in AutoPi Cloud. View the complete history of system and vehicle events, filter events by time, type, and custom tags, and use events as the foundation for triggers, alerts, automation, and troubleshooting. Learn how to configure trip detection using events and create custom events for advanced workflows.
 

@@ -1,15 +1,13 @@
 # Dashboards
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
-Shared Dashboards allow you to create and manage dashboards that are automatically applied to multiple vehicles based on defined rules. This makes it easy to standardize data visualization across fleets without configuring dashboards individually for each vehicle.
+> Shared Dashboards allow you to create and manage dashboards that are automatically applied to multiple vehicles based on defined rules.
 
 ---
 Shared Dashboards allow you to create and manage dashboards that are automatically applied to multiple vehicles based on defined rules. This makes it easy to standardize data visualization across fleets without configuring dashboards individually for each vehicle.
 
 In addition to Shared Dashboards, AutoPi also provides:
 * [Vehicle Dashboard](https://docs.autopi.io/cloud/fleet_management/vehicles/vehicle-details/#dashboard).
-* [Device Dashboard](https://docs.autopi.io/cloud/device_management/dashboard/).
+* [Device Dashboard](/cloud/device_management/dashboard-device/).
 
 ---
 

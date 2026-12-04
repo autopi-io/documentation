@@ -1,6 +1,6 @@
 # Cloud
 
-> Queries/calls a given cache function.
+> AutoPi Core Cloud commands reference covering cloud.cache, cloud.help, cloud.manage, cloud.status with parameters and usage examples for managing...
 
 ## `cloud.cache`
 

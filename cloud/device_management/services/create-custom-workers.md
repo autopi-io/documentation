@@ -1,7 +1,6 @@
 # Create Custom Workers
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide covers how to create workers for any available service — whether it is a default service such as the OBD manager.
 
 ---
 

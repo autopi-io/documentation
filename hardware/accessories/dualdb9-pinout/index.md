@@ -1,7 +1,6 @@
 # OBD-II to dual DB9 pinout
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide provides detailed pinout information for the OBD-II to dual DB9 adapter cable. Use this reference to understand the pin assignments.
 
 ---
 

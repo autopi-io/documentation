@@ -1,9 +1,6 @@
 # Accelerometer
 
-> | Name | Description | Type | Default | Unit |
-| ------ | ------ | ------ | ------ | ------ |
-| SAMPLING RATE | How many samples per second? Increasing this will affect system performance negatively. Only change this value if you know what you are doing. | float | 12.5 | Hz |
-| RANGE | Maximum number of g-forces being measured. | int | 8 | g |
+> Configure AutoPi TMU CM4 Accelerometer advanced settings in AutoPi Cloud, including Gyroscope, Logger, Motion Events parameters, data types.
 
 | Name | Description | Type | Default | Unit |
 | ------ | ------ | ------ | ------ | ------ |

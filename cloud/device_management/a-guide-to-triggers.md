@@ -1,7 +1,6 @@
 # Triggers
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide introduces Triggers and explains how to create and edit them on your AutoPi device. Triggers allow you to receive notifications when...
 
 ---
 

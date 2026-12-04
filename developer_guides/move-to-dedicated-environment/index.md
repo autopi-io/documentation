@@ -1,7 +1,6 @@
 # Move Device to a Dedicated Environment
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> In this short guide we will talk about how you can move your device from the default production environment to your dedicated environment provided...
 
 ---
 

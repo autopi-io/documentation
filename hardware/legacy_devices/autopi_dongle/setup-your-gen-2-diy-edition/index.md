@@ -1,8 +1,6 @@
 # Setup Your Gen 2 DiY Edition
 
-> Congratulations on your [AutoPi](https://www.autopi.io) Device, DiY Edition! We're sure that you have some great plans on how to use
-the device to your liking, but of course, first, you need to set it up. This is a guide that shows the
-steps that need to be taken to get the device in running condition.
+> Congratulations on your AutoPi Device, DiY Edition! We're sure that you have some great plans on how to use the device to your liking, but of course.
 
 Congratulations on your [AutoPi](https://www.autopi.io) Device, DiY Edition! We're sure that you have some great plans on how to use
 the device to your liking, but of course, first, you need to set it up. This is a guide that shows the

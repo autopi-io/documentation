@@ -1,6 +1,6 @@
 # Audio Manager
 
-> Play a given audio file using the `aplay` command.
+> AutoPi Core Audio Manager service reference documentation detailing aplay, espeak, play, queue and background service configuration on AutoPi devices.
 
 ## Handlers
 ### `aplay`

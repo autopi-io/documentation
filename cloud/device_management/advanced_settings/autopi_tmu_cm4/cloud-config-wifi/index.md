@@ -1,8 +1,6 @@
 # Wifi
 
-> | Name | Description | Type | Default | Unit |
-| ------ | ------ | ------ | ------ | ------ |
-| EXTERNAL | Enable external antenna for WiFi and Bluetooth? | bool | True | - |
+> Configure AutoPi TMU CM4 Wifi advanced settings in AutoPi Cloud, including Antenna, Client, Hotspot parameters, data types, and default values.
 
 ## Antenna
 

@@ -1,7 +1,6 @@
 # User guide
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> The AutoPi CAN-FD Pro is engineered with advanced CAN logging capabilities not available on other AutoPi devices. This comprehensive guide walks you...
 
 ---
 
@@ -269,7 +268,7 @@ AutoPi CAN-FD Pro supports **2 types** of decoders:
 ##### Step 4: Outputs
 This step represent the settings for the output of your data. You can choose where do you want the data to be transferred to, and adjust the settings. At the moment we support upload to AWS S3 bucket but data are also stored locally on a device. 
 
-Read more here: **[How to set up AWS S3 bucket](https://docs.autopi.io/getting_started/autopi_canfd_pro/set_up_AWS_S3_bucket).**
+Read more here: **[How to set up AWS S3 bucket](/getting_started/autopi_canfd_pro/set_up_AWS_S3_bucket/).**
 
 At the moment [AutoPi CAN-FD Pro](https://shop.autopi.io/products/autopi-can-fd-pro) is capable of getting data in 2 formats: Raw data - everything is logged; and Decoded data - data is translated before being transferred. Within both of these formats, data are logged and accessible locally on a device or could be set up to be transfered to a S3 bucket (read more below). 
 

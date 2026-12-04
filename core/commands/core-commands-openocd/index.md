@@ -1,6 +1,6 @@
 # Openocd
 
-> Shows this help information.
+> AutoPi Core Openocd commands reference covering openocd.help, openocd.program with parameters and usage examples for managing your AutoPi device.
 
 ## `openocd.help`
 

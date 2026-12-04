@@ -1,7 +1,6 @@
 # Custom Event for Your Custom Logger
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through creating a custom event for your own logger script. Custom events enable your AutoPi device to autonomously react...
 
 ---
 

@@ -1,6 +1,6 @@
 # Jsonl
 
-> Return a result to JSONL file.
+> AutoPi Core Jsonl returner documentation. Return a result to JSONL file. EXAMPLE salt test.ping --return jsonl --returnkwargs {'dir': '/opt/'.
 
 ## `jsonl.returner`
 

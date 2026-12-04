@@ -1,6 +1,6 @@
 # Introduction
 
-> This section contains comprehensive documentation for the [AutoPi TMU CM4](https://www.autopi.io/hardware/autopi-tmu-cm4) device. While the content is tailored specifically for this device, many concepts may apply to earlier generation models.
+> Hardware documentation for the AutoPi TMU CM4, covering dimensions, technical specifications, OBD-II pinouts, antennas, and expansion options.
 
 This section contains comprehensive documentation for the [AutoPi TMU CM4](https://www.autopi.io/hardware/autopi-tmu-cm4) device. While the content is tailored specifically for this device, many concepts may apply to earlier generation models.
 

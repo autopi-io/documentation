@@ -1,6 +1,6 @@
 # Device Dashboard
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
+> This guide will walk you through creating and managing device dashboards for real-time vehicle and device data visualization.
 
 ---
 

@@ -1,6 +1,6 @@
 # 4G Internet Setup Troubleshooting
 
-> Facing issues connecting to the internet?
+> If your AutoPi device is unable to connect to the internet, this guide provides a systematic troubleshooting approach to diagnose and resolve common 4G...
 
 ---
 
@@ -50,7 +50,7 @@ Always verify orientation before insertion.
 
 ## Check Modem Detection (Hardware)
 
-* Connect to the device hotspot and open [AutoPi Local](http://local.autopi.io). 
+* Connect to the device hotspot and open AutoPi Local (`http://local.autopi.io`). 
 * Open the terminal and run:
 
     ```python

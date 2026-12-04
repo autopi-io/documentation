@@ -1,7 +1,6 @@
 # Create PID Loggers
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> As explained in the introduction, PIDs are used to request and receive data from the vehicle. It can be real-time data, such as RPM, Speed.
 
 ---
 

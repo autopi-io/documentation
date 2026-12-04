@@ -1,7 +1,6 @@
 # Introduction
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide provides a comprehensive reference for the services running on your AutoPi device. Understand how services are structured and configured.
 
 ---
 

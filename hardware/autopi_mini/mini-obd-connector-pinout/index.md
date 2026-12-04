@@ -1,6 +1,6 @@
 # OBD Connector Pinout
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
+> The OBD-II (On-Board Diagnostics, revision 2) connector is the standard diagnostic port used in all modern vehicles. The AutoPi Mini connects...
 
 ## Overview
 

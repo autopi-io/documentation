@@ -1,7 +1,6 @@
 # Using the HAT
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> The AutoPi TMU CM4 comes with an integrated 40 pin header (1.27mm pitch). It is possible to use the header to design HAT (Hardware Attached on Top)...
 
 ---
 

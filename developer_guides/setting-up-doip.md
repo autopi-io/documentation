@@ -1,7 +1,6 @@
 # Setting up DoIP
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> The DoIP solution described here only works with the AutoPi TMU CM4. When installed, the Ethernet port on the AutoPi device will internally be used...
 
 ---
 

@@ -1,7 +1,6 @@
 # Reflashing Your Device
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through reflashing your AutoPi device with a fresh AutoPi OS image. You'll learn how to download the correct image...
 
 ---
 

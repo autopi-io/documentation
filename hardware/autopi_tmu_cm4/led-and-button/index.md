@@ -1,7 +1,6 @@
 # LED and Button States
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> The AutoPi TMU CM4 comes with an advanced smart power management (SPM) system, which will handle the lifecycle of the device.
 
 ---
 

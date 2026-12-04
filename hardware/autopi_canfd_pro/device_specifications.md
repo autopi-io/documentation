@@ -1,7 +1,6 @@
 # Technical Specifications
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Ready to dive into what makes the AutoPi CAN-FD Pro such a powerful tool, designed for full speed automotive datalogging of dual CAN-FD channels?
 
 ---
 

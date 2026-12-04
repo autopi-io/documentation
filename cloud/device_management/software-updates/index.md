@@ -1,8 +1,6 @@
 # Software Updates
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
-Keeping your AutoPi device up to date ensures you have access to the latest features, improvements, and bug fixes. This guide explains how to update your device and how to monitor update activity.
+> Keeping your AutoPi device up to date ensures you have access to the latest features, improvements, and bug fixes. This guide explains how to update...
 
 ---
 Keeping your AutoPi device up to date ensures you have access to the latest features, improvements, and bug fixes. This guide explains how to update your device and how to monitor update activity.

@@ -1,6 +1,6 @@
 # October 2026
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
+> AutoPi October 2026 release notes highlighting key new features, UI improvements, bug fixes, and platform updates across Cloud and Core.
 
 ---
 

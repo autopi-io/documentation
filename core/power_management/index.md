@@ -1,7 +1,6 @@
 # Introduction
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> AutoPi power management controls when the device is awake, sleeping, or hibernating. These states allow the device to collect and upload data while...
 
 ---
 

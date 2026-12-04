@@ -1,8 +1,6 @@
 # High-level
 
-> :::note
-It is recommended to have an understanding of the [low-level](/core/power_management/low_level.md) power cycle before continuing.
-:::
+> It is recommended to have an understanding of the low-level power cycle before continuing. See all the available power commands here.
 
 :::note
 It is recommended to have an understanding of the [low-level](/core/power_management/low_level.md) power cycle before continuing.

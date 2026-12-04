@@ -1,8 +1,6 @@
 # Charging Session
 
-> | Name | Description | Type | Default | Unit |
-| ------ | ------ | ------ | ------ | ------ |
-| REOPEN LIMIT | For how long time can an ended charging session be reopened? | int | 600 | s |
+> Configure AutoPi TMU CM4 Charging Session advanced settings in AutoPi Cloud, including Event parameters, data types, and default values.
 
 | Name | Description | Type | Default | Unit |
 | ------ | ------ | ------ | ------ | ------ |

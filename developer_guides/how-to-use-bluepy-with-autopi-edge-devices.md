@@ -1,7 +1,6 @@
 # Enabling Bluetooth on AutoPi
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through enabling and using Bluetooth functionality on AutoPi devices. You'll learn how to enable Bluetooth in your device...
 
 ---
 

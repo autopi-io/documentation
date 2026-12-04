@@ -1,6 +1,6 @@
 # Cloud Manager
 
-> Queries/calls a given cache function.
+> AutoPi Core Cloud Manager service reference documentation detailing cache, status, upload and background service configuration on AutoPi devices.
 
 ## Handlers
 ### `cache`

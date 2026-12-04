@@ -1,7 +1,6 @@
 # Introduction
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> The Reports feature in the AutoPi Cloud platform empowers fleet managers with actionable insights into fleet performance and driver behavior.
 
 ---
 

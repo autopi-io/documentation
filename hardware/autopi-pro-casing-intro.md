@@ -1,6 +1,6 @@
 # Introduction
 
-> The [AutoPi CAN-FD Pro + IP67 Casing](https://shop.autopi.io/products/autopi-can-fd-pro-ip67-casing) is our most powerful automotive data logging device, engineered for full-speed dual CAN-FD channel capture. Built on the Raspberry Pi Compute Module, it features 32 GB of onboard storage (expandable via flash drive) and an integrated 4G/LTE modem for secure, real-time data delivery to your cloud environment.
+> Hardware documentation for the AutoPi CAN-FD Pro with IP67 casing, covering rugged enclosure mounting, antenna wiring, and dual CAN-FD specs.
 
 The [AutoPi CAN-FD Pro + IP67 Casing](https://shop.autopi.io/products/autopi-can-fd-pro-ip67-casing) is our most powerful automotive data logging device, engineered for full-speed dual CAN-FD channel capture. Built on the Raspberry Pi Compute Module, it features 32 GB of onboard storage (expandable via flash drive) and an integrated 4G/LTE modem for secure, real-time data delivery to your cloud environment.
 

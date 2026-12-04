@@ -1,6 +1,6 @@
 # Acc
 
-> Manages current connection.
+> AutoPi Core Acc commands reference covering acc.connection, acc.context, acc.dump, acc.help with parameters and usage examples for managing your AutoPi...
 
 ## `acc.connection`
 

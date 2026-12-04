@@ -1,10 +1,8 @@
 # September 2026
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
+> AutoPi September 2026 technical changelog detailing Backend, Frontend, and Core platform updates, new features, bug fixes, and improvements.
 
 ---
-
-# September 2026 Changelog
 
 **Generated:** 2026-09-18
 

@@ -1,7 +1,6 @@
 # Accessing Raw GPS Data (10 Hz)
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through enabling and streaming raw GPS (NMEA) data at 10 Hz from your AutoPi device. By disabling the default GNSS Manager...
 
 ---
 

@@ -1,6 +1,6 @@
 # Process Manager
 
-> Starts a new process if it`s not already started.
+> AutoPi Core Process Manager service reference documentation detailing manageprocess and background service configuration on AutoPi devices.
 
 ## Handlers
 ### `manage_process`

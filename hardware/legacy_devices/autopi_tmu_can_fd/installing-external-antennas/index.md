@@ -1,7 +1,6 @@
 # Install External Antennas
 
-> :::caution Before proceeding with the upgrade
-Please read the **whole guide** in order to have a good understanding of how all the components fit together.
+> Please read the whole guide in order to have a good understanding of how all the components fit together. You need to be careful not to tear or damange...
 
 :::caution Before proceeding with the upgrade
 Please read the **whole guide** in order to have a good understanding of how all the components fit together.

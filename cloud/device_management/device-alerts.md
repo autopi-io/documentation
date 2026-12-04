@@ -1,7 +1,6 @@
 # Device Alerts
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> The Device Alerts page is a centralized view for monitoring all active alerts related to a specific device. It helps you quickly identify issues.
 
 ---
 

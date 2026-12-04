@@ -1,7 +1,6 @@
 # IVECO 30 PIN J1939 to OBD-II Adapter Cable
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Do you need to connect your AutoPi device to an IVECO truck for J1939 diagnostics and data logging? The IVECO 30 PIN J1939 to 16 PIN OBD-II Adapter...
 
 ---
 

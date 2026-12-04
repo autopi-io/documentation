@@ -1,6 +1,6 @@
 # Stn
 
-> External sleep trigger configuration.
+> AutoPi Core Stn commands reference covering stn.extsleep, stn.extwake, stn.help, stn.powerconfig with parameters and usage examples for managing...
 
 ## `stn.ext_sleep`
 

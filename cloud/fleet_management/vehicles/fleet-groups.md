@@ -1,7 +1,6 @@
 # Groups
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through creating and managing vehicle groups to organize your fleet into reusable, logical segments.
 
 ---
 

@@ -1,7 +1,6 @@
 # Device dimensions
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Wondering if the AutoPi CAN-FD Pro will fit in your vehicle? Don’t worry — we’ve got you covered. This guide provides all the essential dimensions...
 
 ---
 

@@ -1,7 +1,6 @@
 # Change History
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through accessing and interpreting your device's complete change history. View all configuration and state changes applied...
 
 ---
 

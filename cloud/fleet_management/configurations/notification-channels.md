@@ -1,7 +1,6 @@
 # Notification Channels
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Under configurations you can find Notification Channels. Here you can create a notification channel, that you can later apply in different parts...
 
 ---
 
@@ -36,7 +35,7 @@ You can edit the default channels or create new ones to match your workflow.
     
 
 After a channel is created, it becomes available as a reusable notification option in:
-- [Fleet Geofences](https://docs.autopi.io/cloud/fleet_management/vehicles/geofence/)
+- [Fleet Geofences](/cloud/fleet_management/vehicles/fleet-geofences/)
 - [Locations](https://docs.autopi.io/cloud/fleet_management/locations/)
 - [Fault Codes](https://docs.autopi.io/cloud/fleet_management/configurations/fault-codes/)
 

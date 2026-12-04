@@ -1,8 +1,6 @@
 # Mqtt
 
-> | Name | Description | Type | Default | Unit |
-| ------ | ------ | ------ | ------ | ------ |
-| INSTALL | Run a local broker/server on the device? | str | none | - |
+> Configure AutoPi TMU CM4 Mqtt advanced settings in AutoPi Cloud, including Broker, Returner parameters, data types, and default values.
 
 ## Broker
 

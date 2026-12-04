@@ -1,9 +1,6 @@
 # Key Fob
 
-> | Name | Description | Type | Default | Unit |
-| ------ | ------ | ------ | ------ | ------ |
-| EXTENSION PORT | Which user extension port on the [AutoPi](https://www.autopi.io) main board is the key fob connected to? | int | 2 | - |
-| ENABLED | Enable control of a key fob connected to the [AutoPi](https://www.autopi.io) main board. | bool | False | - |
+> Configure AutoPi TMU CM4 Key Fob advanced settings in AutoPi Cloud, including Button, Pins parameters, data types, and default values.
 
 | Name | Description | Type | Default | Unit |
 | ------ | ------ | ------ | ------ | ------ |

@@ -1,7 +1,6 @@
 # Tesla OBD-II Adapter Cable for Model 3 and Y
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Do you need to connect your AutoPi device to a Tesla Model 3 or Model Y for diagnostics and data logging? The Tesla OBD-II Adapter Cable for Model 3...
 
 ---
 

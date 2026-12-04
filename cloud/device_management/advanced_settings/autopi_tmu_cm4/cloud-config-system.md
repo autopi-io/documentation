@@ -1,8 +1,6 @@
 # System
 
-> | Name | Description | Type | Default | Unit |
-| ------ | ------ | ------ | ------ | ------ |
-| ENABLED | If unused, disable HDMI display to conserve power. | bool | True | - |
+> Configure AutoPi TMU CM4 System advanced settings in AutoPi Cloud, including Display, Filesystem, Locale parameters, data types, and default values.
 
 ## Display
 

@@ -1,6 +1,6 @@
 # Vehicle
 
-> These events are calculated from the voltage level measured via the OBD-II connector and are fired by the trigger [`battery_event`](/core/services/core-services-obd-manager/#battery_event) in the [Obd Manager](/core/services/core-services-obd-manager/).
+> These events are calculated from the voltage level measured via the OBD-II connector and are fired by the trigger batteryevent in the Obd Manager.
 
 ## Battery Events
 

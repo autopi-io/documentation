@@ -1,10 +1,8 @@
-# Introduction
+# Changelog
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
+> Welcome to our monthly changelogs. Each month, we organize and document all changes to the AutoPi platform across our Frontend, Backend, and Core systems.
 
 ---
-
-# Changelog
 
 Welcome to our monthly changelogs. Each month, we organize and document all changes to the AutoPi platform across our **Frontend**, **Backend**, and **Core** systems.
 

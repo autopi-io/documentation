@@ -1,7 +1,6 @@
 # Vehicle States
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Vehicle States and Fleet States give you a structured way to reflect the real-world status of every vehicle in your fleet.
 
 ---
 

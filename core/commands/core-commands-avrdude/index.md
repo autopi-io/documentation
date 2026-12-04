@@ -1,6 +1,6 @@
 # Avrdude
 
-> Flash hex file to MCU.
+> AutoPi Core Avrdude commands reference covering avrdude.flash, avrdude.fuse, avrdude.help with parameters and usage examples for managing your AutoPi...
 
 ## `avrdude.flash`
 

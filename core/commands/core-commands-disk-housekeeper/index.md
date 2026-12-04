@@ -1,6 +1,6 @@
 # Disk Housekeeper
 
-> Handler for deleting old files when disk is running full.
+> AutoPi Core Disk Housekeeper commands reference covering diskhousekeeper.diskcleanhandler with parameters and usage examples for managing your AutoPi...
 
 ## `disk_housekeeper.disk_clean_handler`
 

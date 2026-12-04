@@ -1,7 +1,6 @@
 # Diagnostics
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> The Fleet Diagnostics page provides a centralized overview of all diagnostic error codes currently reported across your entire fleet.
 
 ---
 

@@ -1,8 +1,6 @@
 # Bluetooth
 
-> | Name | Description | Type | Default | Unit |
-| ------ | ------ | ------ | ------ | ------ |
-| MODE | Setup bluetooth mode for the built-in device. Changes require a system reboot to take effect. | str | disable | - |
+> Configure AutoPi TMU CM4 Bluetooth advanced settings in AutoPi Cloud, including Expansion parameters, data types, and default values.
 
 | Name | Description | Type | Default | Unit |
 | ------ | ------ | ------ | ------ | ------ |

@@ -1,9 +1,6 @@
 # Wireguard
 
-> | Name | Description | Type | Default | Unit |
-| ------ | ------ | ------ | ------ | ------ |
-| ENABLED | Enable WireGuard VPN? | bool | False | - |
-| ALLOW SSH | Allow incoming SSH connections on port 22 from the WireGuard network? | bool | True | - |
+> Configure AutoPi TMU CM4 Wireguard advanced settings in AutoPi Cloud, including Interface, Peer parameters, data types, and default values.
 
 | Name | Description | Type | Default | Unit |
 | ------ | ------ | ------ | ------ | ------ |

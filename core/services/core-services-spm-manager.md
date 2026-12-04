@@ -1,6 +1,6 @@
 # Spm Manager
 
-> Flashes new SPM firmware to the MCU.
+> AutoPi Core Spm Manager service reference documentation detailing flashfirmware, fuse, heartbeat, ledpwm and background service configuration on AutoPi...
 
 ## Handlers
 ### `flash_firmware`

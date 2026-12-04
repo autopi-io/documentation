@@ -4,11 +4,9 @@
 
 This file contains all documentation content in a single document following the llmstxt.org standard.
 
-## Introduction
+## Changelog
 
 ---
-
-# Changelog
 
 Welcome to our monthly changelogs. Each month, we organize and document all changes to the AutoPi platform across our **Frontend**, **Backend**, and **Core** systems.
 
@@ -178,8 +176,6 @@ We recommend starting with the Releases page for a better overview, then referri
 ## September 2026
 
 ---
-
-# September 2026 Changelog
 
 **Generated:** 2026-09-18
 
@@ -811,7 +807,7 @@ If you need to apply this change across multiple devices, use the **Templates** 
 
 ---
 
-## Introduction(Advanced_settings)
+## Introduction
 
 ---
 
@@ -1188,7 +1184,7 @@ Devices with a hardware version of **5.2** and above **don't** support wake on m
 
 ---
 
-## Introduction(3)
+## Introduction(Advanced_settings)
 
 ---
 
@@ -5220,11 +5216,11 @@ Logging setup is device-specific. Use the correct flow for your device type.
   * Before creating template loggers, prepare CAN Messages, CAN Signals, or PIDs in OBD Library/My Library. 
 * **AutoPi Mini**:
   * Mini uses a different logger layout as the device above, focused on predefined parameters and trigger modes.
-  * Follow the Mini logger flow in [Loggers](https://docs.autopi.io/cloud/device_management/loggers/).
+  * Follow the Mini logger flow in [Loggers](/cloud/device_management/device-loggers/).
 * **AutoPi CAN-FD Pro**:
   * CAN-FD Pro uses a separate **CAN Logging** tab, not the standard logger flow.
   * Configure channels, filters, decoders, and outputs in the CAN Logging workflow.
-  * See [Loggers](https://docs.autopi.io/cloud/device_management/loggers/) for the device-specific overview or [User Guide for Pro device](https://docs.autopi.io/getting_started/autopi_canfd_pro/pro-user-guide/). 
+  * See [Loggers](/cloud/device_management/device-loggers/) for the device-specific overview or [User Guide for Pro device](/getting_started/autopi_canfd_pro/pro-user-guide/). 
 
 If you want to learn more about about different device types flows and their comparison, check out this guide: [Loggers](https://docs.autopi.io/cloud/device_management/device-loggers/).
 
@@ -6306,7 +6302,7 @@ Shared Dashboards allow you to create and manage dashboards that are automatical
 
 In addition to Shared Dashboards, AutoPi also provides:
 * [Vehicle Dashboard](https://docs.autopi.io/cloud/fleet_management/vehicles/vehicle-details/#dashboard).
-* [Device Dashboard](https://docs.autopi.io/cloud/device_management/dashboard/).
+* [Device Dashboard](/cloud/device_management/dashboard-device/).
 
 ---
 
@@ -6563,7 +6559,7 @@ You can edit the default channels or create new ones to match your workflow.
     
 
 After a channel is created, it becomes available as a reusable notification option in:
-- [Fleet Geofences](https://docs.autopi.io/cloud/fleet_management/vehicles/geofence/)
+- [Fleet Geofences](/cloud/fleet_management/vehicles/fleet-geofences/)
 - [Locations](https://docs.autopi.io/cloud/fleet_management/locations/)
 - [Fault Codes](https://docs.autopi.io/cloud/fleet_management/configurations/fault-codes/)
 
@@ -6770,13 +6766,13 @@ Its various features are designed to make it easier to:
 
 ## Get Your Device Today and Get Started!
 
-[![](/img/hardware/autopi_mini/AutoPi_Mini_5_Top_right.png) **AutoPi Mini** Build for fleet volume scaling and ease of install. CAN bus ready with support for legacy protocols. Support wide range of OEM Parameters. Comes with connectivity built-in. See price.](https://shop.autopi.io/products/autopi-mini)
+[![AutoPi Mini device](/img/hardware/autopi_mini/AutoPi_Mini_5_Top_right.png) **AutoPi Mini** Build for fleet volume scaling and ease of install. CAN bus ready with support for legacy protocols. Support wide range of OEM Parameters. Comes with connectivity built-in. See price.](https://shop.autopi.io/products/autopi-mini)
 
-[![](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **AutoPi TMU CM4** Based on Raspberry Pi Compute Module 4. Best for custom solutions requiring large computation power and expansion options. Comes with connectivity built-in. See price.](https://shop.autopi.io/products/autopi-telematics-unit-cm4-4g-lte-edition)
+[![AutoPi TMU CM4 device](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **AutoPi TMU CM4** Based on Raspberry Pi Compute Module 4. Best for custom solutions requiring large computation power and expansion options. Comes with connectivity built-in. See price.](https://shop.autopi.io/products/autopi-telematics-unit-cm4-4g-lte-edition)
 
-[![](/img/hardware/autopi_canfd_pro/canfd_pro_trans.png) **AutoPi CAN-FD Pro** Based on Raspberry Pi Compute Module 4. Our most powerful device to date, designed for full speed automotive datalogging of dual CAN-FD channels. See price.](https://shop.autopi.io/products/autopi-can-fd-pro)
+[![AutoPi CAN-FD Pro device](/img/hardware/autopi_canfd_pro/canfd_pro_trans.png) **AutoPi CAN-FD Pro** Based on Raspberry Pi Compute Module 4. Our most powerful device to date, designed for full speed automotive datalogging of dual CAN-FD channels. See price.](https://shop.autopi.io/products/autopi-can-fd-pro)
 
-[![](/img/shared/autopi_devices_trans.png) **Comparison of all AutoPi devices** Compare our devices and find the best fit for your requirements.](https://www.autopi.io/hardware/compare/)
+[![AutoPi device lineup](/img/shared/autopi_devices_trans.png) **Comparison of all AutoPi devices** Compare our devices and find the best fit for your requirements.](https://www.autopi.io/hardware/compare/)
 
 ---
 
@@ -7588,7 +7584,7 @@ The filter panel, located between the world map and the vehicle list, helps you 
 - **[Fleet State](https://docs.autopi.io/cloud/fleet_management/configurations/vehicle-states/)** — show vehicles filtered by their fleet assignment state. 
 - **[Vehicle State](https://docs.autopi.io/cloud/fleet_management/configurations/vehicle-states/)** — filter by operational status (active, inactive, maintenance, etc.). 
 - **[Location](https://docs.autopi.io/cloud/fleet_management/locations/)** — filter vehicles by assigned location. 
-- **[Groups](http://docs.autopi.io/cloud/fleet_management/vehicles/fleet-groups/)** — display vehicles belonging to specific groups. 
+- **[Groups](/cloud/fleet_management/vehicles/fleet-groups/)** — display vehicles belonging to specific groups. 
 - **Connections** — filter by device connection name. 
 - **Assigned Drivers** — show vehicles filtered by assigned driver. 
 - **Asset Type** — filter by the type of asset (device model, hardware type, etc.).
@@ -8208,7 +8204,7 @@ Start with the [Device Management overview](/cloud/device_management/).
 
 Use **Fleet Management** to turn data from your devices into an operational view of your vehicles. You can:
 
-- View vehicle [locations](https://docs.autopi.io/cloud/fleet_management/locations), status, telemetry, and [trips](/cloud/fleet_management/vehicles/trips/).
+- View vehicle [locations](/cloud/fleet_management/locations/), status, telemetry, and [trips](/cloud/fleet_management/vehicles/trips/).
 - Organize vehicles into [groups](https://docs.autopi.io/cloud/fleet_management/vehicles/fleet-groups/) and [locations](https://docs.autopi.io/cloud/fleet_management/locations/).
 - Configure [geofences](https://docs.autopi.io/cloud/fleet_management/vehicles/fleet-geofences/), [alerts](https://docs.autopi.io/cloud/fleet_management/fleet-alerts/), [dashboards](https://docs.autopi.io/cloud/fleet_management/configurations/dashboards/), [fault codes](https://docs.autopi.io/cloud/fleet_management/configurations/fault-codes/), and [notification channels](https://docs.autopi.io/cloud/fleet_management/configurations/notification-channels/).
 - Define [asset types](https://docs.autopi.io/cloud/fleet_management/configurations/asset-types/) and review RFID activity through [Access Control](https://docs.autopi.io/cloud/fleet_management/access-control/).
@@ -8232,13 +8228,13 @@ See [Getting Started with the REST API](/getting_started/api/) for authenticatio
 
 Choose the area that matches your task:
 
-[![](/img/shared/laptop_autopi_3_scaled.png) **Device Management** Configure, monitor, update, and troubleshoot your AutoPi devices.](/cloud/device_management/)
+[![AutoPi Cloud Device Management](/img/shared/laptop_autopi_3_scaled.png) **Device Management** Configure, monitor, update, and troubleshoot your AutoPi devices.](/cloud/device_management/)
 
-[![](/img/cloud/fleet_management/introduction/AutoPI_CTA_23-24_GeoMap_01_Flat.png) **Fleet Management** Track vehicles, review trips and diagnostics, and manage fleet workflows.](/cloud/fleet_management/)
+[![AutoPi Fleet Management map](/img/cloud/fleet_management/introduction/AutoPI_CTA_23-24_GeoMap_01_Flat.png) **Fleet Management** Track vehicles, review trips and diagnostics, and manage fleet workflows.](/cloud/fleet_management/)
 
-[![](/img/getting_started/api/api_intro/api_frontpage.jpg) **REST API** Authenticate, explore endpoints, and integrate AutoPi data with your systems.](/getting_started/api/)
+[![AutoPi REST API](/img/getting_started/api/api_intro/api_frontpage.jpg) **REST API** Authenticate, explore endpoints, and integrate AutoPi data with your systems.](/getting_started/api/)
 
-[![](/img/shared/favicon-194x194.png) **Accounts** Manage customers, users, permissions, devices, and API tokens.](/cloud/accounts/)
+[![AutoPi Accounts icon](/img/shared/favicon-194x194.png) **Accounts** Manage customers, users, permissions, devices, and API tokens.](/cloud/accounts/)
 
 ---
 
@@ -8975,7 +8971,7 @@ If a PID is queried that is not supported by the vehicle a `NO DATA` response is
 
 ---
 
-## Introduction(4)
+## Introduction(3)
 
 ---
 
@@ -11552,7 +11548,7 @@ This guide provides a comprehensive reference for all AutoPi core commands avail
 - **REST API** — programmatic command execution for automation and integration. See [Rest API execute](https://api.autopi.io/#/dongle-execute-create).
 
 ### Common command categories:
-- **[OBD Commands](http://docs.autopi.io/core/commands/core-commands-obd/)** — query vehicle data, send OBD requests, analyze CAN messages.
+- **[OBD Commands](/core/commands/core-commands-obd/)** — query vehicle data, send OBD requests, analyze CAN messages.
 - **[Power Management](https://docs.autopi.io/core/commands/core-commands-power/)** — control power states, manage sleep timers, monitor voltage.
 - **[Service Management](https://docs.autopi.io/core/services/)** — start, stop, and configure device services.
 - **[System Commands](https://docs.autopi.io/cloud/device_management/advanced_settings/autopi_tmu_cm4/cloud-config-system/)** — monitor device metrics, retrieve logs, manage configurations.
@@ -13049,7 +13045,7 @@ Get current WPA/EAPOL/EAP status.
 
 ---
 
-## Introduction(5)
+## Introduction(4)
 
 AutoPi Core is the open-source software that runs on AutoPi devices. Built on [Salt](https://saltproject.io/), it provides the services and commands used to configure the device, communicate with connected hardware, and collect vehicle data.
 
@@ -13076,11 +13072,11 @@ AutoPi Mini does not run AutoPi Core and is not covered by this section.
 
   
 
-[![](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **AutoPi TMU CM4** Based on the Raspberry Pi Compute Module 4. Designed for custom solutions that require greater processing power and expansion options. Includes built-in connectivity. View pricing.](https://shop.autopi.io/products/autopi-telematics-unit-cm4-4g-lte-edition)
+[![AutoPi TMU CM4 device](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **AutoPi TMU CM4** Based on the Raspberry Pi Compute Module 4. Designed for custom solutions that require greater processing power and expansion options. Includes built-in connectivity. View pricing.](https://shop.autopi.io/products/autopi-telematics-unit-cm4-4g-lte-edition)
 
-[![](/img/hardware/autopi_canfd_pro/canfd_pro_trans.png) **AutoPi CAN-FD Pro** Based on the Raspberry Pi Compute Module 4. Designed for full-speed automotive data logging across two CAN-FD channels. View pricing.](https://shop.autopi.io/products/autopi-can-fd-pro)
+[![AutoPi CAN-FD Pro device](/img/hardware/autopi_canfd_pro/canfd_pro_trans.png) **AutoPi CAN-FD Pro** Based on the Raspberry Pi Compute Module 4. Designed for full-speed automotive data logging across two CAN-FD channels. View pricing.](https://shop.autopi.io/products/autopi-can-fd-pro)
 
-[![](/img/shared/autopi_devices_trans.png) **Comparison of all AutoPi devices** Compare our devices and find the best fit for your requirements.](https://www.autopi.io/hardware/compare/)
+[![AutoPi device lineup](/img/shared/autopi_devices_trans.png) **Comparison of all AutoPi devices** Compare our devices and find the best fit for your requirements.](https://www.autopi.io/hardware/compare/)
 
 ---
 
@@ -13104,7 +13100,7 @@ See all the available power events [here](/cloud/device_management/events/system
 
 ---
 
-## Introduction(6)
+## Introduction(5)
 
 ---
 
@@ -13573,7 +13569,7 @@ Publishes an entire job result on the minion`s local event bus.
 
 ---
 
-## Introduction(7)
+## Introduction(6)
 
 ---
 
@@ -14438,7 +14434,7 @@ Listens for position results and triggers position unknown/standstill/moving eve
 
 ---
 
-## Introduction(8)
+## Introduction(7)
 
 ---
 
@@ -14632,12 +14628,6 @@ time it is called with either name.
 Parameters:
 
 - default (bool) - What should the default state of these actions be set to. (default False)
-
----
-
-## Manager
-
-
 
 ---
 
@@ -15393,7 +15383,7 @@ for your device. The second method retrieves the log files directly from the dev
 ### Viewing Logs From the Cloud
 
 To retrieve the primary logs from the device, we have some terminal commands that can be executed
-(on [my.autopi.io](https://my.autopi.io/) and [local.autopi.io](http://local.autopi.io/)):
+(on [my.autopi.io](https://my.autopi.io/) and `http://local.autopi.io`):
 
 ```
 $ minionutil.last_logs
@@ -15427,13 +15417,13 @@ Sometimes, if we're having a back and forth on our support channel (support@auto
 ask you to provide some log files from your device. Most of the time, it will be the minion log
 file (`/var/log/salt/minion`), but sometimes it might also be the syslog file (`/var/log/syslog`).
 There are three ways that you can download log files from your device: downloading the files
-from the local admin page ([local.autopi.io](http://local.autopi.io)), copying it to your own computer with
+from the local admin page (`http://local.autopi.io`), copying it to your own computer with
 the `scp` command or by uploading it to your dropbox account.
 
 ### 1. Local Admin Page Download
 
 To download the log files from the local admin page, you will need to connect to the device's WiFi
-hotspot first. After you've done that, you can navigate your browser to http://local.autopi.io.
+hotspot first. After you've done that, you can navigate your browser to `http://local.autopi.io`.
 
 :::tip
 If the browser is unable to load the web page because it can't resolve the URL, try typing in the
@@ -15539,7 +15529,7 @@ those defaults if you read the `/etc/logrotate.d/rsyslog` file which has those d
 
 ---
 
-## Build a Grafana Dashboard Pipeline for AutoPi CAN-FD Pro Data in Amazon S3
+## Build a Grafana Dashboard for S3 Data
 
 ---
 
@@ -16454,7 +16444,7 @@ Before moving to production:
 
 ---
 
-## Enabling Bluetooth on Legacy Devices With STN Chips
+## Enabling Bluetooth on Legacy STN Devices
 
 :::note
 This guide is for legacy AutoPi devices using STN/ELM-based chips for automotive interface. Devices sold after February 2021 do not contain the STN chip. For newer devices (TMU CM4, CAN-FD Pro), see the [Bluetooth guide for modern devices](./how_to_use_bluepy.md).
@@ -16757,7 +16747,7 @@ Use `core_freq_min=250` to keep the UART clock stable during idle throttling, an
 
 ---
 
-## How to connect to Tailscale on your Autopi device
+## Connect to Tailscale on AutoPi
 
 ---
 
@@ -17701,13 +17691,13 @@ If you have questions or feedback, contact us at support@autopi.io.
 
 ## Get Your Device Today and Get Started!
 
-[![](/img/hardware/autopi_mini/AutoPi_Mini_5_Top_right.png) **AutoPi Mini** Build for fleet volume scaling and ease of install. CAN bus ready with support for legacy protocols. Support wide range of OEM Parameters. Comes with connectivity built-in. See price.](https://shop.autopi.io/products/autopi-mini)
+[![AutoPi Mini device](/img/hardware/autopi_mini/AutoPi_Mini_5_Top_right.png) **AutoPi Mini** Build for fleet volume scaling and ease of install. CAN bus ready with support for legacy protocols. Support wide range of OEM Parameters. Comes with connectivity built-in. See price.](https://shop.autopi.io/products/autopi-mini)
 
-[![](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **AutoPi TMU CM4** Based on Raspberry Pi Compute Module 4. Best for custom solutions requiring large computation power and expansion options. Comes with connectivity built-in. See price.](https://shop.autopi.io/products/autopi-telematics-unit-cm4-4g-lte-edition)
+[![AutoPi TMU CM4 device](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **AutoPi TMU CM4** Based on Raspberry Pi Compute Module 4. Best for custom solutions requiring large computation power and expansion options. Comes with connectivity built-in. See price.](https://shop.autopi.io/products/autopi-telematics-unit-cm4-4g-lte-edition)
 
-[![](/img/hardware/autopi_canfd_pro/canfd_pro_trans.png) **AutoPi CAN-FD Pro** Based on Raspberry Pi Compute Module 4. Our most powerful device to date, designed for full speed automotive datalogging of dual CAN-FD channels. See price.](https://shop.autopi.io/products/autopi-can-fd-pro)
+[![AutoPi CAN-FD Pro device](/img/hardware/autopi_canfd_pro/canfd_pro_trans.png) **AutoPi CAN-FD Pro** Based on Raspberry Pi Compute Module 4. Our most powerful device to date, designed for full speed automotive datalogging of dual CAN-FD channels. See price.](https://shop.autopi.io/products/autopi-can-fd-pro)
 
-[![](/img/shared/autopi_devices_trans.png) **Comparison of all AutoPi devices** Compare our devices and find the best fit for your requirements.](https://www.autopi.io/hardware/compare/)
+[![AutoPi device lineup](/img/shared/autopi_devices_trans.png) **Comparison of all AutoPi devices** Compare our devices and find the best fit for your requirements.](https://www.autopi.io/hardware/compare/)
 
 ---
 
@@ -21372,7 +21362,7 @@ Before starting, complete the initial [setup guide](https://docs.autopi.io/getti
 
 ### Check Modem Detection (Hardware)
 
-* Connect to the device hotspot and open [AutoPi Local](http://local.autopi.io).
+* Connect to the device hotspot and open AutoPi Local (`http://local.autopi.io`).
 * Open the terminal and run:
 
     ```python
@@ -22130,7 +22120,7 @@ If you installed your own SIM card, ask your mobile provider for the correct APN
 Remain connected to the AutoPi Wi-Fi hotspot from Step 7, then:
 
 1. Go to [my.autopi.io](https://my.autopi.io/). If you are already signed in, sign out.
-2. Select **Login locally on your device** in the upper-right corner. Alternatively, go directly to [local.autopi.io](http://local.autopi.io/).
+2. Select **Login locally on your device** in the upper-right corner. Alternatively, go directly to `http://local.autopi.io`.
 
     
 
@@ -22637,7 +22627,7 @@ AutoPi CAN-FD Pro supports **2 types** of decoders:
 ##### Step 4: Outputs
 This step represent the settings for the output of your data. You can choose where do you want the data to be transferred to, and adjust the settings. At the moment we support upload to AWS S3 bucket but data are also stored locally on a device. 
 
-Read more here: **[How to set up AWS S3 bucket](https://docs.autopi.io/getting_started/autopi_canfd_pro/set_up_AWS_S3_bucket).**
+Read more here: **[How to set up AWS S3 bucket](/getting_started/autopi_canfd_pro/set_up_AWS_S3_bucket/).**
 
 At the moment [AutoPi CAN-FD Pro](https://shop.autopi.io/products/autopi-can-fd-pro) is capable of getting data in 2 formats: Raw data - everything is logged; and Decoded data - data is translated before being transferred. Within both of these formats, data are logged and accessible locally on a device or could be set up to be transfered to a S3 bucket (read more below). 
 
@@ -23229,7 +23219,7 @@ If you installed your own SIM card, ask your mobile provider for the correct APN
 Remain connected to the AutoPi Wi-Fi hotspot from Step 7, then:
 
 1. Go to [my.autopi.io](https://my.autopi.io/). If you are already signed in, sign out.
-2. Select **Login locally on your device** in the upper-right corner. Alternatively, go directly to [local.autopi.io](http://local.autopi.io/).
+2. Select **Login locally on your device** in the upper-right corner. Alternatively, go directly to `http://local.autopi.io`.
 
   
 
@@ -23871,7 +23861,7 @@ Always verify orientation before insertion.
 
 ## Check Modem Detection (Hardware)
 
-* Connect to the device hotspot and open [AutoPi Local](http://local.autopi.io). 
+* Connect to the device hotspot and open AutoPi Local (`http://local.autopi.io`). 
 * Open the terminal and run:
 
     ```python
@@ -24892,7 +24882,7 @@ If you installed your own SIM card, ask your mobile provider for the correct APN
 Remain connected to the AutoPi Wi-Fi hotspot from Step 6, then:
 
 1. Go to [my.autopi.io](https://my.autopi.io/). If you are already signed in, sign out.
-2. Select **Login locally on your device** in the upper-right corner. Alternatively, go directly to [local.autopi.io](http://local.autopi.io/).
+2. Select **Login locally on your device** in the upper-right corner. Alternatively, go directly to `http://local.autopi.io`.
 
     
 
@@ -25833,7 +25823,7 @@ Start with the Cloud section to learn about device management, data logging, and
 
 ---
 
-## Caterpillar 14 PIN J1939 to OBD-II Adapter Cable
+## Caterpillar 14-Pin J1939 to OBD-II Cable
 
 ---
 
@@ -25878,7 +25868,7 @@ The pinout above is based on the standard J1939 to OBD-II mapping. Refer to your
 
 ---
 
-## Caterpillar (538-5051) Truck 9 PIN J1939 to OBD-II Adapter Cable
+## Caterpillar 9-Pin J1939 to OBD-II Cable
 
 ---
 
@@ -25923,7 +25913,7 @@ The pinout above is based on the standard J1939 to OBD-II mapping. Refer to your
 
 ---
 
-## Cummins 9 PIN J1939 (J1708) to OBD-II Adapter Cable
+## Cummins 9-Pin J1939 to OBD-II Cable
 
 ---
 
@@ -25968,7 +25958,7 @@ The pinout above is based on the standard J1939/J1708 to OBD-II mapping. Refer t
 
 ---
 
-## Cummins-Komatsu Truck 12 PIN J1939 to OBD-II Adapter Cable
+## Cummins-Komatsu 12-Pin J1939 Cable
 
 ---
 
@@ -26657,7 +26647,7 @@ The pinout for this connector is:
 
 ---
 
-## Knorr Wabco Trailer 7 PIN J1939 to OBD-II Adapter Cable
+## Knorr Wabco 7-Pin J1939 to OBD-II Cable
 
 ---
 
@@ -27503,7 +27493,7 @@ This is an image of the OBD connector pinout. It is valid for the different gene
 
 ---
 
-## Introduction(9)
+## Introduction(8)
 
 The [AutoPi CAN-FD Pro + IP67 Casing](https://shop.autopi.io/products/autopi-can-fd-pro-ip67-casing) is our most powerful automotive data logging device, engineered for full-speed dual CAN-FD channel capture. Built on the Raspberry Pi Compute Module, it features 32 GB of onboard storage (expandable via flash drive) and an integrated 4G/LTE modem for secure, real-time data delivery to your cloud environment.
 
@@ -27727,7 +27717,7 @@ then reconnect it. Wait until both lights are green and blinking.
 
 ---
 
-## Introduction(10)
+## Introduction(9)
 
 This section has a few guides written out that are specifically for the [AutoPi](https://www.autopi.io) [Mini](https://www.autopi.io/hardware/autopi-mini) devices. 
 
@@ -27840,7 +27830,7 @@ Download the official datasheet here:
 
 ---
 
-## Introduction(11)
+## Introduction(10)
 
 This section contains comprehensive documentation for the [AutoPi TMU CM4](https://www.autopi.io/hardware/autopi-tmu-cm4) device. While the content is tailored specifically for this device, many concepts may apply to earlier generation models.
 
@@ -28438,7 +28428,7 @@ The power to the extension ports can be controlled using the following commands:
 
 ---
 
-## Introduction(12)
+## Introduction(11)
 
 This section has a few guides written out that are specifically for third generation (TMU) devices.
 Some of the knowledge may be transferrable to second generation devices.
@@ -28585,7 +28575,7 @@ This is an image of the OBD connector pinout. It is valid for the [AutoPi](https
 
 ---
 
-## Introduction(13)
+## Introduction(12)
 
 This section contains hardware documentation for current and legacy AutoPi devices, along with supported accessories and
 adapter cables. Use it to identify connectors, review technical specifications, plan an installation, or find information
@@ -28613,13 +28603,13 @@ Select your device model to find the relevant hardware documentation.
 
   
 
-[![](/img/hardware/autopi_mini/AutoPi_Mini_5_Top_right.png) **AutoPi Mini** View specifications and the OBD-II connector pinout for the compact, plug-and-play fleet device.](/hardware/autopi_mini/)
+[![AutoPi Mini device](/img/hardware/autopi_mini/AutoPi_Mini_5_Top_right.png) **AutoPi Mini** View specifications and the OBD-II connector pinout for the compact, plug-and-play fleet device.](/hardware/autopi_mini/)
 
-[![](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **AutoPi TMU CM4** Find dimensions, specifications, connector details, mounting information, and hardware expansion guides.](/hardware/autopi_tmu_cm4/)
+[![AutoPi TMU CM4 device](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **AutoPi TMU CM4** Find dimensions, specifications, connector details, mounting information, and hardware expansion guides.](/hardware/autopi_tmu_cm4/)
 
-[![](/img/hardware/autopi_canfd_pro/canfd_pro_trans.png) **AutoPi CAN-FD Pro** Review specifications, dimensions, mounting options, indicators, and connector pinouts.](/hardware/autopi_canfd_pro/)
+[![AutoPi CAN-FD Pro device](/img/hardware/autopi_canfd_pro/canfd_pro_trans.png) **AutoPi CAN-FD Pro** Review specifications, dimensions, mounting options, indicators, and connector pinouts.](/hardware/autopi_canfd_pro/)
 
-[![](/img/shared/autopi_devices_trans.png) **AutoPi CAN-FD Pro with IP67 casing** Find mounting instructions and pinouts for the protected CAN-FD Pro enclosure.](/hardware/autopi_canfd_pro_casing/)
+[![AutoPi CAN-FD Pro with IP67 casing](/img/shared/autopi_devices_trans.png) **AutoPi CAN-FD Pro with IP67 casing** Find mounting instructions and pinouts for the protected CAN-FD Pro enclosure.](/hardware/autopi_canfd_pro_casing/)
 
 Looking for an earlier model? See the **Legacy Devices** category in the sidebar. For cables, mounts, antennas, and other
 supported hardware, see [Accessories](/hardware/accessories/).
@@ -28877,7 +28867,7 @@ This guide does require that you have a little bit of DIY abilities/skills, but 
 
 1. First, you need to make sure you have the following; your dongle separated, a knife, and a lighter.
 
-![tools_needed.jpg](/img//hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/tools_needed.jpg)
+![tools_needed.jpg](/img/hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/tools_needed.jpg)
 
 2. The first step is you need a sharp knife, we recommend a hobby/pocket knife; then use the lighter. 
 
@@ -28885,26 +28875,26 @@ This guide does require that you have a little bit of DIY abilities/skills, but 
 
 4. Once you have the dongle separated, inside the top casing, you’ll be able to see the subtle markings of where to cut.
 
-![subtle_markings_of_hdmi_cutout](/img//hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/subtle_markings_of_hdmi_cutout.jpg)
+![subtle_markings_of_hdmi_cutout](/img/hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/subtle_markings_of_hdmi_cutout.jpg)
 
 5. On the broad side of the top casing, there is this subtle square indent, and here is where you should cut if you want to access the mini HDMI port.  
 
-![hdmi_cutting_the_casing_1](/img//hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/hdmi_cutting_the_casing_1.jpg)
-![hdmi_cutting_the_casing_2](/img//hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/hdmi_cutting_the_casing_2.jpg)
-![hdmi_cutting_the_casing_3](/img//hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/hdmi_cutting_the_casing_3.jpg)
+![hdmi_cutting_the_casing_1](/img/hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/hdmi_cutting_the_casing_1.jpg)
+![hdmi_cutting_the_casing_2](/img/hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/hdmi_cutting_the_casing_2.jpg)
+![hdmi_cutting_the_casing_3](/img/hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/hdmi_cutting_the_casing_3.jpg)
 
 6. For the GPIO pins, there is a rectangular cutout marking on the top casing. This is where you should cut if you want to use it for the GPIO pins. 
-![subtle_markings_of_gpio_cutout](/img//hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/subtle_markings_of_gpio_cutout.jpg)
-![gpio_cutting_the_casing_1](/img//hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/gpio_cutting_the_casing_1.jpg)
-![gpio_cutting_the_casing_2](/img//hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/gpio_cutting_the_casing_2.jpg)
+![subtle_markings_of_gpio_cutout](/img/hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/subtle_markings_of_gpio_cutout.jpg)
+![gpio_cutting_the_casing_1](/img/hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/gpio_cutting_the_casing_1.jpg)
+![gpio_cutting_the_casing_2](/img/hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/gpio_cutting_the_casing_2.jpg)
 
 7. Remember to be methodical, careful and slow when cutting in order not to hurt yourself or do damage to the device. 
 
 8. Congratulations, you can now access both the GPIO pins, and the mini HDMI port.
 
-![final_result_1](/img//hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/final_result_1.jpg)
-![final_result_2](/img//hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/final_result_2.jpg)
-![final_result_3](/img//hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/final_result_3.jpg)
+![final_result_1](/img/hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/final_result_1.jpg)
+![final_result_2](/img/hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/final_result_2.jpg)
+![final_result_3](/img/hardware/legacy_devices/autopi_dongle/using_gpio_and_hdmi_with_the_gen_2/final_result_3.jpg)
 
 ---
 
@@ -29107,7 +29097,7 @@ In case you have any questions, don't hesitate to contact us at [support@autopi.
 
 ---
 
-## Introduction(14)
+## Introduction(13)
 
 This section has a few guides written out that are specifically for third generation (TMU) devices.
 Some of the knowledge may be transferrable to second generation devices.
@@ -29373,7 +29363,7 @@ The power to the extension ports can be controlled using the following commands:
 
 ---
 
-## Introduction(15)
+## Introduction(14)
 
 This section has a few guides written out that are specifically for third generation (TMU) devices.
 Some of the knowledge may be transferrable to second generation devices.
@@ -29569,27 +29559,27 @@ Learn more about the platform at [autopi.io](https://autopi.io) and access the c
 
 ## AutoPi Devices 
 
-[![](/img/hardware/autopi_mini/AutoPi_Mini_5_Top_right.png) **AutoPi Mini** Built for fleet scaling and easy installation. CAN bus ready with support for legacy protocols. Supports a wide range of OEM parameters. Comes with built-in connectivity. View pricing.](https://shop.autopi.io/products/autopi-mini)
+[![AutoPi Mini device](/img/hardware/autopi_mini/AutoPi_Mini_5_Top_right.png) **AutoPi Mini** Built for fleet scaling and easy installation. CAN bus ready with support for legacy protocols. Supports a wide range of OEM parameters. Comes with built-in connectivity. View pricing.](https://shop.autopi.io/products/autopi-mini)
 
-[![](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **AutoPi TMU CM4** Based on Raspberry Pi Compute Module 4. Best for custom solutions that require higher compute performance and expansion options. Comes with built-in connectivity. View pricing.](https://shop.autopi.io/products/autopi-telematics-unit-cm4-4g-lte-edition)
+[![AutoPi TMU CM4 device](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **AutoPi TMU CM4** Based on Raspberry Pi Compute Module 4. Best for custom solutions that require higher compute performance and expansion options. Comes with built-in connectivity. View pricing.](https://shop.autopi.io/products/autopi-telematics-unit-cm4-4g-lte-edition)
 
-[![](/img/hardware/autopi_canfd_pro/canfd_pro_trans.png) **AutoPi CAN-FD Pro** Based on Raspberry Pi Compute Module 4. Our most powerful device to date, designed for high-speed automotive data logging on dual CAN-FD channels. View pricing.](https://shop.autopi.io/products/autopi-can-fd-pro)
+[![AutoPi CAN-FD Pro device](/img/hardware/autopi_canfd_pro/canfd_pro_trans.png) **AutoPi CAN-FD Pro** Based on Raspberry Pi Compute Module 4. Our most powerful device to date, designed for high-speed automotive data logging on dual CAN-FD channels. View pricing.](https://shop.autopi.io/products/autopi-can-fd-pro)
 
-[![](/img/shared/autopi_devices_trans.png) **Comparison of all AutoPi devices** Compare our devices and find the best fit for your requirements.](https://www.autopi.io/hardware/compare/)
+[![AutoPi device lineup](/img/shared/autopi_devices_trans.png) **Comparison of all AutoPi devices** Compare our devices and find the best fit for your requirements.](https://www.autopi.io/hardware/compare/)
 
 ## Documentation
 
 Explore the documentation by area. Whether you are getting started or building advanced workflows, you can quickly navigate to the section that fits your use case.
 
-[![](/img/shared/favicon-194x194.png) **Core Documentation** Understand how the AutoPi Core works.](/core/index.md)
+[![AutoPi Core icon](/img/shared/favicon-194x194.png) **Core Documentation** Understand how the AutoPi Core works.](/core/index.md)
 
-[![](/img/shared/laptop_autopi_3_scaled.png) **Cloud Documentation** Learn how to make the most of your AutoPi Cloud Solution.](/cloud/index.md)
+[![AutoPi Cloud dashboard on laptop](/img/shared/laptop_autopi_3_scaled.png) **Cloud Documentation** Learn how to make the most of your AutoPi Cloud Solution.](/cloud/index.md)
 
-[![](/img/shared/guides_trans.png) **Guides** Get inspiration from our rich set of guides.](/getting_started/autopi_tmu_cm4/index.md)
+[![AutoPi Guides illustration](/img/shared/guides_trans.png) **Guides** Get inspiration from our rich set of guides.](/getting_started/autopi_tmu_cm4/index.md)
 
-[![](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **Hardware** View hardware specific documentation.](/hardware/index.md)
+[![AutoPi TMU CM4 hardware](/img/hardware/autopi_tmu_cm4/TMU_Floating_Topside_V1_scaled.png) **Hardware** View hardware specific documentation.](/hardware/index.md)
 
-[![](/img/getting_started/api/api_intro/api_frontpage.jpg) **API** Explore our rich API.](https://api.autopi.io/)
+[![AutoPi REST API](/img/getting_started/api/api_intro/api_frontpage.jpg) **API** Explore our rich API.](https://api.autopi.io/)
 
 ## Most Used Guides
 
@@ -29613,7 +29603,7 @@ Use these quick links to jump into the guides most teams use first. We maintain 
 
 ### AutoPi Mini
 
-- [AutoPi Mini Getting Started](http://docs.autopi.io/getting_started/autopi_mini/): learn the core setup flow for AutoPi Mini devices.
+- [AutoPi Mini Getting Started](/getting_started/autopi_mini/): learn the core setup flow for AutoPi Mini devices.
 - [Create Mini Logger](https://docs.autopi.io/getting_started/autopi_mini/create-mini-loggers/): build your first logger for Mini-specific use cases.
 - [Data Troubleshooting](https://docs.autopi.io/getting_started/autopi_mini/mini-data-troubleshooting/): troubleshoot common data and configuration issues.
 
@@ -29629,9 +29619,9 @@ Use these quick links to jump into the guides most teams use first. We maintain 
 ## Developers
 Want to dig right into the source code? Get full access here:
 
-[![](/img/shared/github.png) **AutoPi Core Github** Get the open-source code for the AutoPi Core.](https://github.com/autopi-io/autopi-core)
+[![GitHub logo](/img/shared/github.png) **AutoPi Core Github** Get the open-source code for the AutoPi Core.](https://github.com/autopi-io/autopi-core)
 
-[![](/img/shared/github.png) **AutoPi Documentation Github** Participate in the documentation, it's open-source.](https://github.com/autopi-io/documentation)
+[![GitHub logo](/img/shared/github.png) **AutoPi Documentation Github** Participate in the documentation, it's open-source.](https://github.com/autopi-io/documentation)
 
 ### Developer Guides (Advanced)
 
@@ -29664,10 +29654,9 @@ stays in sync with the site.
 
 ---
 
-## Introduction(16)
+## Releases
 
 ---
-# Releases
 
 Welcome to our monthly releases. Here you'll find curated summaries of the most important updates to the AutoPi platform, organized by month.
 

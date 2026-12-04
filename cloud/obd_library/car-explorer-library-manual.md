@@ -1,7 +1,6 @@
 # My Library
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through managing your personal OBD library in AutoPi Cloud. Create and configure custom PIDs (Parameter IDs) and CAN messages.
 
 ---
 

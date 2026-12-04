@@ -1,6 +1,6 @@
 # Obd Manager
 
-> Converts a voltage reading result with battery charge state and level.
+> AutoPi Core Obd Manager service reference documentation detailing battery, can, dtc, dtcflattening and background service configuration on AutoPi devices.
 
 ## Converters
 ### `battery`

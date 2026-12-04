@@ -1,7 +1,6 @@
 # Alerts
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> The Fleet Alerts page is your centralized place for monitoring all active alerts across your entire fleet. No need to check each vehicle one by one...
 
 ---
 

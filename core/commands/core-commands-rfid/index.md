@@ -1,6 +1,6 @@
 # Rfid
 
-> Read the settings file stored in /opt/autopi/rfid/settings.yaml and load it.
+> AutoPi Core Rfid commands reference covering rfid.loadsettings, rfid.manage with parameters and usage examples for managing your AutoPi device.
 
 ## `rfid.load_settings`
 

@@ -1,6 +1,6 @@
 # Log
 
-> Shows this help information.
+> AutoPi Core Log commands reference covering log.help, log.journalctl, log.kernel, log.kerneliter with parameters and usage examples for managing...
 
 ## `log.help`
 

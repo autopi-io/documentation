@@ -1,10 +1,6 @@
 # Tracking
 
-> :::warning
-**DEPRECATED**
-Use 'manage context' instead.
-:::
-Gets current context.
+> AutoPi Core Tracking commands reference covering tracking.context, tracking.help, tracking.loadgeofences, tracking.manage with parameters and usage...
 
 ## `tracking.context`
 

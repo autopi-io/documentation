@@ -1,6 +1,6 @@
 # Low-level
 
-> The SPM (Smart Power Management) is an embedded system that controls the low-level power cycle of the device. To learn more about the service, see [SPM Manager](https://docs.autopi.io/core/services/core-services-spm-manager/).
+> The SPM (Smart Power Management) is an embedded system that controls the low-level power cycle of the device. To learn more about the service.
 
 ## SPM
 

@@ -1,7 +1,6 @@
 # Create Custom Triggers
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide explains how to create a custom trigger for an AutoPi service. The example used here is a trigger that plays a beep sound when the vehicle...
 
 ---
 

@@ -1,8 +1,6 @@
 # Data Troubleshooting
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
-This guide will help you identify and resolve common data logging issues with your AutoPi CAN-FD Pro device. It provides systematic troubleshooting for problems related to device configuration, CAN logger setup, channel verification, voltage detection, and internet connectivity. The guide is organized as a diagnostic checklist to help you determine why your device may not be recording vehicle data.
+> This guide will help you identify and resolve common data logging issues with your AutoPi CAN-FD Pro device. It provides systematic troubleshooting...
 
 ---
 This guide will help you identify and resolve common data logging issues with your AutoPi CAN-FD Pro device. It provides systematic troubleshooting for problems related to device configuration, CAN logger setup, channel verification, voltage detection, and internet connectivity. The guide is organized as a diagnostic checklist to help you determine why your device may not be recording vehicle data.

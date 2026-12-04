@@ -1,8 +1,6 @@
 # Developer Kit
 
-> In this guide we will explore how you can get started with your [AutoPi](https://www.autopi.io) Developer Kit. We will talk
-about how to get the device some power, what you're able to connect to it and how to get the
-antennas attached.
+> In this guide we will explore how you can get started with your AutoPi Developer Kit. We will talk about how to get the device some power.
 
 In this guide we will explore how you can get started with your [AutoPi](https://www.autopi.io) Developer Kit. We will talk
 about how to get the device some power, what you're able to connect to it and how to get the

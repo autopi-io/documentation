@@ -1,7 +1,6 @@
 # Getting started
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> The AutoPi CAN-FD Pro with IP67-rated aluminum casing is engineered for demanding environments. Built to withstand dust, dirt, and water.
 
 ---
 
@@ -227,7 +226,7 @@ If you installed your own SIM card, ask your mobile provider for the correct APN
 Remain connected to the AutoPi Wi-Fi hotspot from Step 7, then:
 
 1. Go to [my.autopi.io](https://my.autopi.io/). If you are already signed in, sign out.
-2. Select **Login locally on your device** in the upper-right corner. Alternatively, go directly to [local.autopi.io](http://local.autopi.io/).
+2. Select **Login locally on your device** in the upper-right corner. Alternatively, go directly to `http://local.autopi.io`.
 
   
 

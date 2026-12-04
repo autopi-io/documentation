@@ -1,7 +1,6 @@
 # Global SIM Card Solution
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> AutoPi offers a global SIM card solution for reliable cellular connectivity across multiple countries and regions. It is primarily intended for AutoPi...
 
 ---
 

@@ -1,6 +1,6 @@
 # Event
 
-> Publishes a job execution notification on the minion`s local event bus.
+> AutoPi Core Event returner documentation. Publishes a job execution notification on the minions local event bus for AutoPi Core jobs and services.
 
 ## `event.returner`
 

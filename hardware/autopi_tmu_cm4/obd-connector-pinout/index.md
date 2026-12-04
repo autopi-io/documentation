@@ -1,7 +1,6 @@
 # OBD Connector Pinout
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This is an image of the OBD connector pinout. It is valid for the AutoPi TMU CM4 editions generations of the AutoPi. Learn how to configure and use OBD...
 
 ---
 

@@ -1,7 +1,6 @@
 # Fault Codes
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> The Fault Codes functionality allows you to define custom fault codes for your vehicles and decide how the system should react when those faults occur.
 
 ---
 

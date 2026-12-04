@@ -1,6 +1,6 @@
 # Gnss Manager
 
-> Converts a GNSS location result into position type.
+> AutoPi Core Gnss Manager service reference documentation detailing gnsslocationtoposition, nmeaggatodict, nmeavtgtodict.
 
 ## Converters
 ### `gnss_location_to_position`

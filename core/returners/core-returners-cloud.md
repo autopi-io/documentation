@@ -1,6 +1,6 @@
 # Cloud
 
-> Return a result to [Cloud](https://www.autopi.io/software-platform/cloud-management) cache.
+> AutoPi Core Cloud returner documentation. Return a result to Cloud cache. Return any arbitrary data structure to Cloud cache.
 
 ## `cloud.returner`
 

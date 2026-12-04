@@ -1,6 +1,6 @@
 # Crypto
 
-> Generates a new key in the Secure Element
+> AutoPi Core Crypto commands reference covering crypto.generatekey, crypto.help, crypto.manage, crypto.query with parameters and usage examples...
 
 ## `crypto.generate_key`
 

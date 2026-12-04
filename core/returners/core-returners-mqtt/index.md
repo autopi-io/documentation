@@ -1,6 +1,6 @@
 # Mqtt
 
-> Return a result to MQTT.
+> AutoPi Core Mqtt returner documentation. Return a result to MQTT. EXAMPLE salt test.ping --return mqtt --returnkwargs {'host': '127.0.0.1'.
 
 ## `mqtt.returner`
 

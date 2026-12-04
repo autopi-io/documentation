@@ -1,6 +1,6 @@
 # Using DIMO Device on AutoPi's Cloud
 
-> This guide will walk you through migrating your [DIMO x AutoPi device](https://drivedimo.com) to the AutoPi Cloud platform. You'll learn how to transition from the DIMO server to AutoPi's infrastructure, order a Global SIM card, create your AutoPi account, and reflash your device to unlock full access to AutoPi Cloud features.
+> Step-by-step guide to migrating your DIMO x AutoPi device to AutoPi Cloud, ordering a Global SIM card, and reflashing your device.
 
 This guide will walk you through migrating your [DIMO x AutoPi device](https://drivedimo.com) to the AutoPi Cloud platform. You'll learn how to transition from the DIMO server to AutoPi's infrastructure, order a Global SIM card, create your AutoPi account, and reflash your device to unlock full access to AutoPi Cloud features.
 

@@ -1,7 +1,6 @@
 # Automatic Exports
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through enabling and managing automatic trip exports for your AutoPi device. Configure your device to automatically export...
 
 ---
 

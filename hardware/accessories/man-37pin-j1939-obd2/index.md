@@ -1,7 +1,6 @@
 # MAN 37 PIN J1939 to OBD-II Adapter Cable
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Do you need to connect your AutoPi device to a MAN truck for J1939 diagnostics and data logging? The MAN 37 PIN J1939 to 16 PIN OBD-II Adapter Cable...
 
 ---
 

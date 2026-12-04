@@ -1,7 +1,6 @@
 # OBD Connector Pinout
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This is an image of the OBD connector pinout. It is valid for the different generations of AutoPi devices including the AutoPi CAN-FD Pro.
 
 ---
 

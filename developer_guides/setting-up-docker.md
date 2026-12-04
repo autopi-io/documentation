@@ -1,7 +1,6 @@
 # Setting Up Docker on Your Device
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through setting up Docker on your AutoPi device and deploying containerized applications through AutoPi Cloud.
 
 ---
 

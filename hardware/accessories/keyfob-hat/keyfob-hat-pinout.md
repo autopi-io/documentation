@@ -1,8 +1,6 @@
 # Keyfob HAT Pinout
 
-> :::note
-The keyless entry solution described here only works with the [AutoPi](https://www.autopi.io) [TMU CM4](https://www.autopi.io/hardware/autopi-tmu-cm4) and newer editions
-:::
+> The keyless entry solution described here only works with the AutoPi TMU CM4 and newer editions The keyless keyfob extension HAT enables two new ports...
 
 :::note
 The keyless entry solution described here only works with the [AutoPi](https://www.autopi.io) [TMU CM4](https://www.autopi.io/hardware/autopi-tmu-cm4) and newer editions

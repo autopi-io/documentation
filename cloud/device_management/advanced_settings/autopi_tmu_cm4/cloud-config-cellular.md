@@ -1,8 +1,6 @@
 # Cellular
 
-> | Name | Description | Type | Default | Unit |
-| ------ | ------ | ------ | ------ | ------ |
-| OVERRIDE | Overwrite all cellular settings that may already be specified on the device itself? | bool | False | - |
+> Configure AutoPi TMU CM4 Cellular advanced settings in AutoPi Cloud, including Connection, Sim parameters, data types, and default values.
 
 | Name | Description | Type | Default | Unit |
 | ------ | ------ | ------ | ------ | ------ |

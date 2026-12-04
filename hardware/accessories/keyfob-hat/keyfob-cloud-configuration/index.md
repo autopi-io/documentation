@@ -1,9 +1,6 @@
 # Keyfob Cloud Configuration
 
-> :::caution Before proceeding with the install
-The keyless entry solution described in this guide is **only compatible** with the [AutoPi](https://www.autopi.io) [TMU CM4](https://www.autopi.io/hardware/autopi-tmu-cm4) and newer editions.  
-Earlier AutoPi models do not provide the required hardware interfaces or software support and will not function with the keyfob HAT.
-:::
+> The keyless entry solution described in this guide is only compatible with the AutoPi TMU CM4 and newer editions. Earlier AutoPi models do not provide...
 
 :::caution Before proceeding with the install
 The keyless entry solution described in this guide is **only compatible** with the [AutoPi](https://www.autopi.io) [TMU CM4](https://www.autopi.io/hardware/autopi-tmu-cm4) and newer editions.  

@@ -1,7 +1,6 @@
 # Export Data from API
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide will walk you through retrieving telemetry data from your device using the AutoPi REST API. You'll learn how to export data in two formats.
 
 ---
 

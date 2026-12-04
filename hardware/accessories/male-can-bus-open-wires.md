@@ -1,7 +1,6 @@
 # Male CAN Bus Cable with Open Wires
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> Do you need to connect your AutoPi device directly to a CAN bus interface? The Male CAN Bus Cable with Open Wires allows you to connect your AutoPi...
 
 ---
 

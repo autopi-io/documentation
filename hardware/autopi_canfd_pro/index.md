@@ -1,6 +1,6 @@
 # Introduction
 
-> The AutoPi CAN-FD Pro is our most powerful device to date, purpose-built for full-speed automotive data logging across dual CAN-FD channels. It ships with 32 GB of onboard storage — expandable via USB flash drive — and features a built-in 4G/LTE modem for secure, reliable data transmission to your cloud solution. The device is powered by the Raspberry Pi Compute Module.
+> Hardware guide for the AutoPi CAN-FD Pro featuring dual CAN-FD channels, Raspberry Pi Compute Module 4, 32 GB storage, and built-in 4G/LTE.
 
 The AutoPi CAN-FD Pro is our most powerful device to date, purpose-built for full-speed automotive data logging across dual CAN-FD channels. It ships with 32 GB of onboard storage — expandable via USB flash drive — and features a built-in 4G/LTE modem for secure, reliable data transmission to your cloud solution. The device is powered by the Raspberry Pi Compute Module.
 

@@ -1,8 +1,6 @@
 # Tracking
 
-> | Name | Description | Type | Default | Unit |
-| ------ | ------ | ------ | ------ | ------ |
-| FIX FREQUENCY | Set the fix frequency of the GNSS engine. | int | 1 | Hz |
+> Configure AutoPi TMU CM4 Tracking advanced settings in AutoPi Cloud, including Gnss, Logger parameters, data types, and default values.
 
 ## Gnss
 

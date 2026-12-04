@@ -1,6 +1,6 @@
 # Hostapd
 
-> Returns all connected clients indexed by their MAC address.
+> AutoPi Core Hostapd commands reference covering hostapd.clients, hostapd.clientschangedtrigger, hostapd.expectallowlisthandler.
 
 ## `hostapd.clients`
 

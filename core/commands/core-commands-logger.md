@@ -1,6 +1,6 @@
 # Logger
 
-> Helper command to call handlers or workflows on different engines/services identified by their namespace.
+> AutoPi Core Logger commands reference covering logger.call, logger.channel, logger.channelnamespaces, logger.channels with parameters and usage...
 
 ## `logger.call`
 

@@ -1,7 +1,6 @@
 # CAN Bridge Over the Internet
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
----
+> This guide explains how to create a CAN bridge over the Internet using AutoPi devices. It shows how two AutoPi Pro devices can be used to securely...
 
 ---
 

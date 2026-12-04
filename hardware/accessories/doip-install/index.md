@@ -1,6 +1,6 @@
 # DoIP HAT Installation
 
-> <DeviceSupportBanner supported={frontMatter.supportedDevices} />
+> The DoIP solution described in this guide is only supported on AutoPi TMU CM4–based devices and newer revisions. DoIP can be ordered pre-installed...
 
 ---
 
