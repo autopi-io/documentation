@@ -1,6 +1,7 @@
 ---
 id: cloud-config-system
 title: System
+description: "Configure AutoPi TMU CM4 System advanced settings in AutoPi Cloud, including Display, Filesystem, Locale parameters, data types, and default values."
 ---
 
 ## Display

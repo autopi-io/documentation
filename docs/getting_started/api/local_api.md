@@ -2,6 +2,7 @@
 id: local-api-overview
 title: AutoPi Local API Overview
 supportedDevices: ['cm4','pro','pro_case']
+description: "This guide will walk you through using the AutoPi Local API to interact with your device directly over the local network."
 ---
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
 

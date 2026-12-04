@@ -2,6 +2,7 @@
 id: vehicle-details
 title: Vehicle Details
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "This guide shows you how to access and use the Vehicle Details section in AutoPi Cloud. The Vehicle Details page is your central hub for managing..."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

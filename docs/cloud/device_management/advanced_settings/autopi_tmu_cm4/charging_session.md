@@ -1,6 +1,7 @@
 ---
 id: cloud-config-charging-session
 title: Charging Session
+description: "Configure AutoPi TMU CM4 Charging Session advanced settings in AutoPi Cloud, including Event parameters, data types, and default values."
 ---
 
 | Name | Description | Type | Default | Unit |

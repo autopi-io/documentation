@@ -2,6 +2,7 @@
 id: device-loggers
 title: Loggers
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "Configure device and vehicle data loggers in AutoPi Cloud to capture OBD-II, CAN, and telemetry signals for dashboards, triggers, and alerts."
 ---
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
 

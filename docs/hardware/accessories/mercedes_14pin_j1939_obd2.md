@@ -2,6 +2,7 @@
 id: mercedes-14pin-j1939-obd2
 title: Mercedes 14 PIN J1939 to OBD-II Adapter Cable
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "Do you need to connect your AutoPi device to a Mercedes truck for J1939 diagnostics and data logging? The Mercedes 14 PIN J1939 to 16 PIN OBD-II..."
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import CardGrid from "/components/CardGrid";

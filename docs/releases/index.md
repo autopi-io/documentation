@@ -1,8 +1,10 @@
 ---
 sidebar_position: 1
 id: introduction
-title: Introduction
+title: Releases
+sidebar_label: Introduction
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "Welcome to our monthly releases. Here you'll find curated summaries of the most important updates to the AutoPi platform, organized by month."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';
@@ -11,7 +13,6 @@ import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
 <DeviceSupportBanner supported={frontMatter.supportedDevices} />
 
 ---
-# Releases
 
 Welcome to our monthly releases. Here you'll find curated summaries of the most important updates to the AutoPi platform, organized by month.
 

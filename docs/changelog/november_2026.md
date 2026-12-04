@@ -1,6 +1,7 @@
 ---
 id: november-2026
 title: November 2026
+description: "AutoPi November 2026 technical changelog detailing Backend, Frontend, and Core platform updates, new features, bug fixes, and improvements."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';

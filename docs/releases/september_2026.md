@@ -3,6 +3,7 @@ sidebar_position: 9960
 id: september-2026
 title: September 2026
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "AutoPi September 2026 release notes highlighting key new features, UI improvements, bug fixes, and platform updates across Cloud and Core."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';

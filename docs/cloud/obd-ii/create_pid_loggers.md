@@ -2,6 +2,7 @@
 id: create-pid-loggers
 title: Create PID Loggers
 supportedDevices: ['cm4']
+description: "As explained in the introduction, PIDs are used to request and receive data from the vehicle. It can be real-time data, such as RPM, Speed."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

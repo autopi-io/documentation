@@ -2,6 +2,7 @@
 id: fleet-alerts
 title: Alerts
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "The Fleet Alerts page is your centralized place for monitoring all active alerts across your entire fleet. No need to check each vehicle one by one..."
 ---
 import CardGrid from "/components/CardGrid" ; import SideBySide from '@site/src/components/SideBySide';
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

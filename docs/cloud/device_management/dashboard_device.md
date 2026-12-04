@@ -2,6 +2,7 @@
 id: dashboard-device
 title: Device Dashboard
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "This guide will walk you through creating and managing device dashboards for real-time vehicle and device data visualization."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';

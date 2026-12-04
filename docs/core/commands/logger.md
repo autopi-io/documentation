@@ -1,6 +1,7 @@
 ---
 id: core-commands-logger
 title: Logger
+description: "AutoPi Core Logger commands reference covering logger.call, logger.channel, logger.channelnamespaces, logger.channels with parameters and usage..."
 ---
 
 ## `logger.call`

@@ -2,6 +2,7 @@
 id: reports-intro
 title: Introduction
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "The Reports feature in the AutoPi Cloud platform empowers fleet managers with actionable insights into fleet performance and driver behavior."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

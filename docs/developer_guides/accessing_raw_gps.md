@@ -2,6 +2,7 @@
 id: accessing-raw-gps-data
 title: Accessing Raw GPS Data (10 Hz)
 supportedDevices: ['cm4','pro','pro_case']
+description: "This guide will walk you through enabling and streaming raw GPS (NMEA) data at 10 Hz from your AutoPi device. By disabling the default GNSS Manager..."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

@@ -2,6 +2,7 @@
 id: device_specifications
 title: Technical Specifications
 supportedDevices: ['cm4']
+description: "This guide contains everything you need to know about the AutoPi TMU CM4 device's technical specifications. You can also read more on how to Get..."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

@@ -1,6 +1,7 @@
 ---
 id: core-services-event-reactor
 title: Event Reactor
+description: "AutoPi Core Event Reactor service reference documentation detailing detainedcompositeevent, alternatingcacheevent, cache."
 ---
 
 ## Converters

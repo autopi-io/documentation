@@ -2,6 +2,7 @@
 id: how-to-ssh-to-your-device
 title: How to SSH to Your Device
 supportedDevices: ['cm4','pro','pro_case']
+description: "This guide will walk you through accessing your AutoPi device remotely using SSH (Secure Shell). You'll learn how to connect through multiple methods..."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

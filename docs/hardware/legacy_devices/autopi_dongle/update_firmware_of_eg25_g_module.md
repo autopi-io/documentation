@@ -1,6 +1,7 @@
 ---
 id: update-firmware-of-eg25-g-module
 title: Update Firmware of EG25-G Module
+description: "This firmware update applies to 2nd Generation 4G/LTE dongles, shipped out before September 1st, 2019 (i.e. ONLY the EG25 modem)."
 ---
 
 :::caution

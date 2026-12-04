@@ -2,6 +2,7 @@
 id: send-device-data-to-own-server
 title: Send Device Data to Own Server
 supportedDevices: ['cm4','pro','pro_case']
+description: "This guide will walk you through setting up your own server to receive and process telemetry data from your AutoPi device."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

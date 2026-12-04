@@ -2,6 +2,7 @@
 id: pro-data-troubleshooting
 title: Data Troubleshooting
 supportedDevices: ['pro','pro_case']
+description: "This guide will help you identify and resolve common data logging issues with your AutoPi CAN-FD Pro device. It provides systematic troubleshooting..."
 ---
 
 import CardGrid from "/components/CardGrid" ;

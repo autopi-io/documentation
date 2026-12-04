@@ -1,6 +1,7 @@
 ---
 id: core-commands-doip
 title: Doip
+description: "AutoPi Core Doip commands reference covering doip.context, doip.help, doip.interface, doip.manage with parameters and usage examples for managing..."
 ---
 
 ## `doip.context`

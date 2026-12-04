@@ -2,6 +2,7 @@
 id: replacing-cm4
 title: Replacing the CM4
 supportedDevices: ['cm4']
+description: "Please read the whole guide in order to have a good understanding of how all the components fit together. You need to be careful not to tear or damange..."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';

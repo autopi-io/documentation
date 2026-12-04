@@ -3,6 +3,7 @@ sidebar_position: 10000
 id: september-2026
 title: September 2026
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "AutoPi September 2026 technical changelog detailing Backend, Frontend, and Core platform updates, new features, bug fixes, and improvements."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';
@@ -11,8 +12,6 @@ import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
 <DeviceSupportBanner supported={frontMatter.supportedDevices} />
 
 ---
-
-# September 2026 Changelog
 
 **Generated:** 2026-09-18
 

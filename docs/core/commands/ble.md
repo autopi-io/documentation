@@ -1,6 +1,7 @@
 ---
 id: core-commands-ble
 title: Ble
+description: "AutoPi Core Ble commands reference covering ble.context, ble.flashfirmware, ble.help, ble.interface with parameters and usage examples for managing..."
 ---
 
 ## `ble.context`

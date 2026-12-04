@@ -2,7 +2,7 @@
 id: api-intro
 title: Getting Started 
 supportedDevices: ['mini','cm4','pro','pro_case']
-
+description: "This guide will walk you through accessing and using the AutoPi REST API. You'll learn how to authenticate using API tokens or JWT tokens."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

@@ -2,6 +2,7 @@
 id: fleet-geofences 
 title: Geofences
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "This guide will walk you through creating and managing geofences for your AutoPi fleet. Geofences are virtual boundaries that enable real-time vehicle..."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

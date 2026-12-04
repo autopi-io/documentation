@@ -2,6 +2,7 @@
 id: female-can-bus-open-wires
 title: Female CAN Bus Cable with Open Wires
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "Do you need to connect your AutoPi device directly to a CAN bus interface? The Female CAN Bus Cable with Open Wires allows you to connect your AutoPi..."
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import CardGrid from "/components/CardGrid";

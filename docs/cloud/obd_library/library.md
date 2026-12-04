@@ -2,6 +2,7 @@
 id: car-explorer-library-manual
 title: My Library
 supportedDevices: ['cm4']
+description: "This guide will walk you through managing your personal OBD library in AutoPi Cloud. Create and configure custom PIDs (Parameter IDs) and CAN messages."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

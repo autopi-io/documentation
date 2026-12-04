@@ -2,6 +2,7 @@
 id: docker-on-autopi
 title: Docker
 supportedDevices: ['cm4','pro','pro_case']
+description: "AutoPi devices and the AutoPi Cloud natively support running Docker containers directly on the device. This enables you to package applications, scripts."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

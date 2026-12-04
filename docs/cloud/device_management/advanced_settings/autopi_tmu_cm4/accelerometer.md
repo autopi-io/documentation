@@ -1,6 +1,7 @@
 ---
 id: cloud-config-accelerometer
 title: Accelerometer
+description: "Configure AutoPi TMU CM4 Accelerometer advanced settings in AutoPi Cloud, including Gyroscope, Logger, Motion Events parameters, data types."
 ---
 
 | Name | Description | Type | Default | Unit |

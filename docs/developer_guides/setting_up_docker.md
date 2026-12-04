@@ -2,6 +2,7 @@
 id: setting-up-docker
 title: Setting Up Docker on Your Device
 supportedDevices: ['cm4','pro','pro_case']
+description: "This guide will walk you through setting up Docker on your AutoPi device and deploying containerized applications through AutoPi Cloud."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

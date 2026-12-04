@@ -1,6 +1,7 @@
 ---
 id: core-cmd-time
 title: Time
+description: "AutoPi Core Time commands reference covering time.help, time.ntp, time.set, time.status with parameters and usage examples for managing your AutoPi device."
 ---
 
 ## `time.help`

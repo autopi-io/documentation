@@ -2,6 +2,7 @@
 id: automatic-exports
 title: Automatic Exports
 supportedDevices: ['cm4']
+description: "This guide will walk you through enabling and managing automatic trip exports for your AutoPi device. Configure your device to automatically export..."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

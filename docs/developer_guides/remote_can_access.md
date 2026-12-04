@@ -2,6 +2,7 @@
 id: can-bridge
 title: CAN Bridge Over the Internet
 supportedDevices: ['pro','pro_case']
+description: "This guide explains how to create a CAN bridge over the Internet using AutoPi devices. It shows how two AutoPi Pro devices can be used to securely..."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

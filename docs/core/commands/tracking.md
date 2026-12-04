@@ -1,6 +1,7 @@
 ---
 id: core-commands-tracking
 title: Tracking
+description: "AutoPi Core Tracking commands reference covering tracking.context, tracking.help, tracking.loadgeofences, tracking.manage with parameters and usage..."
 ---
 
 ## `tracking.context`

@@ -2,6 +2,7 @@
 id: remotely-waking-up-your-device
 title: Remotely Waking up Your Device
 supportedDevices: ['cm4','pro','pro_case']
+description: "When a vehicle is parked and the ignition is turned off, the AutoPi device will automatically go to sleep to reduce power consumption and protect..."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

@@ -2,6 +2,7 @@
 id: core-power-sleep-timers
 title: Sleep Timers
 supportedDevices: ['cm4','pro','pro_case']
+description: "Sleep timers are a functionality built into the AutoPi who's purpose is to protect the battery of your vehicle by limiting the amount of power required..."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

@@ -1,7 +1,8 @@
 ---
 id: build-grafana-dashboard
-title: Build a Grafana Dashboard Pipeline for AutoPi CAN-FD Pro Data in Amazon S3
+title: Build a Grafana Dashboard for S3 Data
 supportedDevices: ['pro','pro_case']
+description: "This guide shows how to take AutoPi CAN-FD Pro logged data that is already being uploaded to Amazon S3, process it with AWS Lambda."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

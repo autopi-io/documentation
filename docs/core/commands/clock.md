@@ -1,6 +1,7 @@
 ---
 id: core-commands-clock
 title: Clock
+description: "AutoPi Core Clock commands reference covering clock.help, clock.ntp, clock.set, clock.status with parameters and usage examples for managing..."
 ---
 
 ## `clock.help`

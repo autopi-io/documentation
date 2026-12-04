@@ -2,6 +2,7 @@
 id: automatic-obd-logger-pausing
 title: Automatic OBD Logger Pausing
 supportedDevices: ['cm4']
+description: "Automatic OBD Logger Pausing is a feature that enables the AutoPi device to automatically pause any OBD loggers when it detects that the vehicle has..."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

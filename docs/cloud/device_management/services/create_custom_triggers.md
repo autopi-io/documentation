@@ -2,6 +2,7 @@
 id: create-custom-triggers
 title: Create Custom Triggers
 supportedDevices: ['cm4','pro','pro_case']
+description: "This guide explains how to create a custom trigger for an AutoPi service. The example used here is a trigger that plays a beep sound when the vehicle..."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

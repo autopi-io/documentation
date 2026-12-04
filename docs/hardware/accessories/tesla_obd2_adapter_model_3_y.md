@@ -2,6 +2,7 @@
 id: tesla-obd2-adapter-model-3-y
 title: Tesla OBD-II Adapter Cable for Model 3 and Y
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "Do you need to connect your AutoPi device to a Tesla Model 3 or Model Y for diagnostics and data logging? The Tesla OBD-II Adapter Cable for Model 3..."
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import CardGrid from "/components/CardGrid";

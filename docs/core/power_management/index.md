@@ -2,6 +2,7 @@
 id: core-power-intro
 title: Introduction
 supportedDevices: ['cm4', 'pro', 'pro_case']
+description: "AutoPi power management controls when the device is awake, sleeping, or hibernating. These states allow the device to collect and upload data while..."
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

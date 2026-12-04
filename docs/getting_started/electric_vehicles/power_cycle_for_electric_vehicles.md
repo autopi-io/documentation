@@ -2,6 +2,7 @@
 id: power-cycle-for-electric-vehicles
 title: Power Cycles
 supportedDevices: ['cm4','pro','pro_case']
+description: "By default, an AutoPi device uses engine RPM events to determine whether a vehicle is running. When the engine stops, the device starts a sleep timer..."
 ---
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
 

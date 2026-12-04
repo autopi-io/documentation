@@ -149,7 +149,8 @@ module.exports = {
         docs: {
           sidebarPath: require.resolve('./sidebars.js'),
           routeBasePath: '/',
-          editUrl: "https://github.com/autopi-io/documentation/edit/master/"
+          editUrl: "https://github.com/autopi-io/documentation/edit/master/",
+          showLastUpdateTime: true,
         },
         theme: {
           customCss: require.resolve('./src/css/custom.scss'),
@@ -312,6 +313,10 @@ module.exports = {
           {
             to: '/hardware/accessories/doip-install/',
             from: '/hardware/accessories/doip-hat/doip-install/',
+          },
+          {
+            to: '/core/services/',
+            from: '/core/services/core-services-manager/',
           },
         ],
         createRedirects(existingPath) {

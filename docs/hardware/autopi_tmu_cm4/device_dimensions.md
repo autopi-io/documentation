@@ -2,6 +2,7 @@
 id: device_dimensions
 title: Device Dimensions
 supportedDevices: ['cm4']
+description: "In this guide, you’ll find all the necessary device dimensions to make sure your device fits seamlessly into your vehicle."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

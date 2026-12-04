@@ -1,6 +1,7 @@
 ---
 id: core-power-high
 title: "High-level"
+description: "It is recommended to have an understanding of the low-level power cycle before continuing. See all the available power commands here."
 ---
 import CardGrid from "/components/CardGrid";
 

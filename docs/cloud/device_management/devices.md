@@ -2,6 +2,7 @@
 id: devices-list
 title: Devices
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "This guide will walk you through managing your AutoPi devices in the cloud platform. Access your complete device inventory."
 ---
 import CardGrid from "/components/CardGrid";
 import SideBySide from '@site/src/components/SideBySide';

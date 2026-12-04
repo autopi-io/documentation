@@ -2,6 +2,7 @@
 id: mini-guides-intro
 title: Getting Started
 supportedDevices: ['mini']
+description: "This guide walks you through setting up an AutoPi Mini, from creating an account to verifying cloud connectivity and configuring the device..."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';

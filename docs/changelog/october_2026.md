@@ -3,6 +3,7 @@ sidebar_position: 9990
 id: october-2026
 title: October 2026
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "AutoPi October 2026 technical changelog detailing Backend, Frontend, and Core platform updates, new features, bug fixes, and improvements."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';

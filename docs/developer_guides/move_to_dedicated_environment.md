@@ -2,6 +2,7 @@
 id: move-to-dedicated-environment
 title: Move Device to a Dedicated Environment
 supportedDevices: ['cm4','pro','pro_case']
+description: "In this short guide we will talk about how you can move your device from the default production environment to your dedicated environment provided..."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

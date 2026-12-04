@@ -1,6 +1,7 @@
 ---
 id: core-commands-minionutil
 title: Minionutil
+description: "AutoPi Core Minionutil commands reference covering minionutil.changemaster, minionutil.help, minionutil.lasterrors, minionutil.lastlogs with parameters..."
 ---
 
 ## `minionutil.change_master`

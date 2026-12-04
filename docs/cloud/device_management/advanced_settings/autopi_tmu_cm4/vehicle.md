@@ -1,6 +1,7 @@
 ---
 id: cloud-config-vehicle
 title: Vehicle
+description: "Configure AutoPi TMU CM4 Vehicle advanced settings in AutoPi Cloud, including Ignition Event, Trip Event parameters, data types, and default values."
 ---
 
 ## Ignition Event

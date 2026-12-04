@@ -1,7 +1,7 @@
 ---
 id: 4g-internet-setup-troubleshooting
 title: 4G Internet Setup Troubleshooting
-description: Facing issues connecting to the internet? 
+description: "If your AutoPi device is unable to connect to the internet, this guide provides a systematic troubleshooting approach to diagnose and resolve common 4G..."
 supportedDevices: ['cm4']
 ---
 import CardGrid from "/components/CardGrid" ;
@@ -56,7 +56,7 @@ Always verify orientation before insertion.
 
 ## Check Modem Detection (Hardware)
 
-* Connect to the device hotspot and open [AutoPi Local](http://local.autopi.io). 
+* Connect to the device hotspot and open AutoPi Local (`http://local.autopi.io`). 
 * Open the terminal and run:
 
     ```python

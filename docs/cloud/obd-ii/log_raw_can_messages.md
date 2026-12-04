@@ -2,6 +2,7 @@
 id: log-raw-can-messages
 title: Log Raw CAN Messages
 supportedDevices: ['cm4']
+description: "It is possible to listen for raw CAN data on the OBD port. There are a couple of ways that this can be accomplished - a slower python implementation..."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

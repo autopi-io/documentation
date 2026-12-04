@@ -1,6 +1,7 @@
 ---
 id: cloud-config-docker
 title: Docker
+description: "Reference for AutoPi TMU CM4 Docker advanced settings in AutoPi Cloud, detailing configuration options, data types, and default values."
 ---
 
 | Name | Description | Type | Default | Unit |

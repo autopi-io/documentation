@@ -2,6 +2,7 @@
 id: create-loggers-cm4
 title: Create Loggers
 supportedDevices: ['cm4']
+description: "Logging data is one of the core features of the AutoPi TMU CM4, allowing you to automatically record key data from your device for analysis, monitoring."
 ---
 import CardGrid from "/components/CardGrid" ; 
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

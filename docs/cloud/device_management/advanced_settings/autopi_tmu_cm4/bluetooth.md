@@ -1,6 +1,7 @@
 ---
 id: cloud-config-bluetooth
 title: Bluetooth
+description: "Configure AutoPi TMU CM4 Bluetooth advanced settings in AutoPi Cloud, including Expansion parameters, data types, and default values."
 ---
 
 | Name | Description | Type | Default | Unit |

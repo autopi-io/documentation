@@ -2,6 +2,7 @@
 id: device-alerts
 title: Device Alerts
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "The Device Alerts page is a centralized view for monitoring all active alerts related to a specific device. It helps you quickly identify issues."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';

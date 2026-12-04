@@ -2,6 +2,7 @@
 id: change-history
 title: Change History
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "This guide will walk you through accessing and interpreting your device's complete change history. View all configuration and state changes applied..."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';

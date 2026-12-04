@@ -1,6 +1,7 @@
 ---
 id: core-commands-keyfob
 title: Keyfob
+description: "AutoPi Core Keyfob commands reference covering keyfob.action, keyfob.context, keyfob.help, keyfob.manage with parameters and usage examples..."
 ---
 
 ## `keyfob.action`

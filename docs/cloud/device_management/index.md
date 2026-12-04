@@ -2,6 +2,7 @@
 id: device-management-intro
 title: Overview
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "This guide will walk you through the Device Management Overview section in AutoPi Cloud, providing centralized visibility into your entire device fleet."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

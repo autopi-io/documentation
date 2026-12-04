@@ -1,6 +1,7 @@
 ---
 id: keyfob-hat-install
 title: Keyfob HAT Install
+description: "The keyless entry solution described here only works with the AutoPi TMU CM4 and newer editions Prerequesites for this guide: 1x Keyless Entry BLE HAT..."
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import CardGrid from "/components/CardGrid";

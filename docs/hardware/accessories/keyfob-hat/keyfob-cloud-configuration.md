@@ -1,6 +1,7 @@
 ---
 id: keyfob-cloud-configuration
 title: Keyfob Cloud Configuration
+description: "The keyless entry solution described in this guide is only compatible with the AutoPi TMU CM4 and newer editions. Earlier AutoPi models do not provide..."
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import CardGrid from "/components/CardGrid";

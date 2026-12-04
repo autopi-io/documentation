@@ -1,6 +1,7 @@
 ---
 id: autopi-mini-intro
 title: Introduction
+description: "This section has a few guides written out that are specifically for the AutoPi Mini devices. Getting Started | Device Specifications | Create Loggers |..."
 ---
 import CardGrid from "/components/CardGrid" ;
 

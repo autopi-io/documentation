@@ -2,6 +2,7 @@
 id: create-mini-loggers
 title: Create Loggers
 supportedDevices: ['mini']
+description: "This guide will walk you through creating and configuring loggers for your AutoPi Mini device. Logging is a core feature that allows you..."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

@@ -2,6 +2,7 @@
 id: asset-types
 title: Asset Types
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "Asset Types are customizable categories that allow you to organize your fleet by vehicle classification and tailor how vehicle information is displayed..."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

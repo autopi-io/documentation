@@ -1,6 +1,7 @@
 ---
 id: autopi-pro-casing-intro
 title: Introduction
+description: "Hardware documentation for the AutoPi CAN-FD Pro with IP67 casing, covering rugged enclosure mounting, antenna wiring, and dual CAN-FD specs."
 ---
 import CardGrid from "/components/CardGrid"; 
 

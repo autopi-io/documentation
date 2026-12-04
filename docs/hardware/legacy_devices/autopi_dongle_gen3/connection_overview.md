@@ -1,6 +1,7 @@
 ---
 id: connection-overview
 title: Connection Overview
+description: "This diagram shows the 3 rd generation frontside connections possibilities USER EXT 1 USER EXT 2 GPIO pins for RPi and external connections GPIO Jumper..."
 ---
 
 ## Connectivity

@@ -1,6 +1,7 @@
 ---
 id: core-commands-socketcan
 title: Socketcan
+description: "AutoPi Core Socketcan commands reference covering socketcan.down, socketcan.dump, socketcan.help, socketcan.show with parameters and usage examples..."
 ---
 
 ## `socketcan.down`

@@ -1,6 +1,7 @@
 ---
 id: core-services-modem-manager
 title: Modem Manager
+description: "AutoPi Core Modem Manager service reference documentation detailing connection, readsms, reset and background service configuration on AutoPi devices."
 ---
 
 ## Handlers

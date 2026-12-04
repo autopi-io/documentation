@@ -1,6 +1,7 @@
 ---
 id: cloud-config-key-fob
 title: Key Fob
+description: "Configure AutoPi TMU CM4 Key Fob advanced settings in AutoPi Cloud, including Button, Pins parameters, data types, and default values."
 ---
 
 | Name | Description | Type | Default | Unit |

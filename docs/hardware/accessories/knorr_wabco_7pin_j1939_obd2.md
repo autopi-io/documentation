@@ -1,7 +1,8 @@
 ---
 id: knorr-wabco-7pin-j1939-obd2
-title: Knorr Wabco Trailer 7 PIN J1939 to OBD-II Adapter Cable
+title: Knorr Wabco 7-Pin J1939 to OBD-II Cable
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "Do you need to connect your AutoPi device to a Knorr Wabco trailer for J1939 diagnostics and data logging? The Knorr Wabco Trailer 7 PIN J1939 to 16..."
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import CardGrid from "/components/CardGrid";

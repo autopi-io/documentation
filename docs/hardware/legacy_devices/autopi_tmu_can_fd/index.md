@@ -1,6 +1,7 @@
 ---
 id: gen-3.5-intro
 title: Introduction
+description: "This section has a few guides written out that are specifically for third generation (TMU) devices. Some of the knowledge may be transferrable..."
 ---
 
 This section has a few guides written out that are specifically for third generation (TMU) devices.

@@ -1,6 +1,7 @@
 ---
 id: core-services-acc-manager
 title: Acc Manager
+description: "AutoPi Core Acc Manager service reference documentation detailing orientation, rollpitch, alternatingreadout, connection and background service..."
 ---
 
 ## Enrichers

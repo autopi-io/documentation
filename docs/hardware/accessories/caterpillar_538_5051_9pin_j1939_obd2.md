@@ -1,7 +1,8 @@
 ---
 id: caterpillar-538-5051-9pin-j1939-obd2
-title: Caterpillar (538-5051) Truck 9 PIN J1939 to OBD-II Adapter Cable
+title: Caterpillar 9-Pin J1939 to OBD-II Cable
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "Do you need to connect your AutoPi device to a Caterpillar truck for J1939 diagnostics and data logging? The Caterpillar (538-5051) Truck 9 PIN J1939..."
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import CardGrid from "/components/CardGrid";

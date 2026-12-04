@@ -1,6 +1,7 @@
 ---
 id: core-commands-fileutil
 title: Fileutil
+description: "AutoPi Core Fileutil commands reference covering fileutil.grep, fileutil.linecount, fileutil.loadyaml, fileutil.removeall with parameters and usage..."
 ---
 
 ## `fileutil.grep`

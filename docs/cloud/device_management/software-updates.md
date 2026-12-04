@@ -2,6 +2,7 @@
 id: software-updates
 title: Software Updates
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "Keeping your AutoPi device up to date ensures you have access to the latest features, improvements, and bug fixes. This guide explains how to update..."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

@@ -1,6 +1,7 @@
 ---
 id: core-commands-stn
 title: Stn
+description: "AutoPi Core Stn commands reference covering stn.extsleep, stn.extwake, stn.help, stn.powerconfig with parameters and usage examples for managing..."
 ---
 
 ## `stn.ext_sleep`

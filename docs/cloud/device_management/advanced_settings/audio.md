@@ -2,6 +2,7 @@
 id: audio-on-your-device
 title: Audio on Your AutoPi Device
 supportedDevices: ['cm4','pro','pro_case']
+description: "This guide explains how to use the built-in audio capabilities of your AutoPi device and how to disable audio alerts when they are not needed..."
 ---
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
 

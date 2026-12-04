@@ -2,6 +2,7 @@
 id: cloud-jobs
 title: Jobs
 supportedDevices: ['cm4','pro','pro_case']
+description: "The Jobs feature in the AutoPi Cloud is used to schedule and execute commands on a device automatically. It allows you to run tasks at defined..."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';

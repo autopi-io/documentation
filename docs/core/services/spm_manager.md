@@ -1,6 +1,7 @@
 ---
 id: core-services-spm-manager
 title: Spm Manager
+description: "AutoPi Core Spm Manager service reference documentation detailing flashfirmware, fuse, heartbeat, ledpwm and background service configuration on AutoPi..."
 ---
 
 ## Handlers

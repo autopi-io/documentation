@@ -2,6 +2,7 @@
 id: how-to-use-bluepy-with-autopi-edge-devices
 title: Enabling Bluetooth on AutoPi 
 supportedDevices: ['cm4','pro']
+description: "This guide will walk you through enabling and using Bluetooth functionality on AutoPi devices. You'll learn how to enable Bluetooth in your device..."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

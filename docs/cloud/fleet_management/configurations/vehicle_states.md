@@ -2,6 +2,7 @@
 id: vehicle-states
 title: Vehicle States
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "Vehicle States and Fleet States give you a structured way to reflect the real-world status of every vehicle in your fleet."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

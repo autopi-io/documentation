@@ -2,6 +2,7 @@
 id: device_specifications
 title: Technical Specifications
 supportedDevices: ['pro','pro_case']
+description: "Ready to dive into what makes the AutoPi CAN-FD Pro such a powerful tool, designed for full speed automotive datalogging of dual CAN-FD channels?"
 ---
 import CardGrid from "/components/CardGrid"; 
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

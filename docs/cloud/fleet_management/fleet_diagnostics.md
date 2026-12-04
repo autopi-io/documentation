@@ -2,6 +2,7 @@
 id: fleet-diagnostics
 title: Diagnostics
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "The Fleet Diagnostics page provides a centralized overview of all diagnostic error codes currently reported across your entire fleet."
 ---
 import CardGrid from "/components/CardGrid" ; import SideBySide from '@site/src/components/SideBySide';
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

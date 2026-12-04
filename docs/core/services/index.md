@@ -2,6 +2,7 @@
 id: core-services-intro
 title: Introduction
 supportedDevices: ['cm4','pro','pro_case']
+description: "This guide provides a comprehensive reference for the services running on your AutoPi device. Understand how services are structured and configured."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

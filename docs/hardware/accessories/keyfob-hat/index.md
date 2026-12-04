@@ -2,6 +2,7 @@
 id: keyfob-intro
 title: Introduction
 slug: /hardware/accessories/keyfob-hat/keyfob-intro
+description: "The keyless entry solution described here only works with the AutoPi TMU CM4 and newer editions This guide provides a general technical overview..."
 ---
 import CardGrid from "/components/CardGrid";
 

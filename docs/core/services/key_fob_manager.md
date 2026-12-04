@@ -1,6 +1,7 @@
 ---
 id: core-services-key-fob-manager
 title: Key Fob Manager
+description: "AutoPi Core Key Fob Manager service reference documentation detailing action, power, toggleaction and background service configuration on AutoPi devices."
 ---
 
 ## Handlers

@@ -2,6 +2,7 @@
 id: fault-codes
 title: Fault Codes
 supportedDevices: ['cm4','pro','pro_case']
+description: "The Fault Codes functionality allows you to define custom fault codes for your vehicles and decide how the system should react when those faults occur."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

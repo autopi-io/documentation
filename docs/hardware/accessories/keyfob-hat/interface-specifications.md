@@ -1,6 +1,7 @@
 ---
 id: keyfob-interface
 title: Keyless Interface Specification
+description: "This solution has been discontinued and is no longer supported by the platform. The keyless entry solution described here only works with the AutoPi..."
 ---
 import CardGrid from "/components/CardGrid";
 

@@ -2,6 +2,7 @@
 id: j1939-getting-started-guide
 title: Getting Started
 supportedDevices: ['cm4']
+description: "This guide will show how to retrieve data from a vehicle supporting the J1939 protocol. To read more background information about J1939 please see..."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

@@ -2,6 +2,7 @@
 id: utilization-reports
 title: Utilization report
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "The Utilization Report provides insights into how your vehicles or fleet are being used over a selected period. It helps you understand activity levels."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

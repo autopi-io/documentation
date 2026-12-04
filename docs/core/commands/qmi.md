@@ -1,6 +1,7 @@
 ---
 id: core-commands-qmi
 title: Qmi
+description: "AutoPi Core Qmi commands reference covering qmi.cellinfo, qmi.connectionstats, qmi.connectionstatus, qmi.help with parameters and usage examples..."
 ---
 
 ## `qmi.cell_info`

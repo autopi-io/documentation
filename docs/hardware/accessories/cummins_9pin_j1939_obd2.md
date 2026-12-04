@@ -1,7 +1,8 @@
 ---
 id: cummins-9pin-j1939-obd2
-title: Cummins 9 PIN J1939 (J1708) to OBD-II Adapter Cable
+title: Cummins 9-Pin J1939 to OBD-II Cable
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "Do you need to connect your AutoPi device to a Cummins heavy-duty vehicle for J1939 or J1708 diagnostics and data logging?"
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import CardGrid from "/components/CardGrid";

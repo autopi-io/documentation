@@ -2,6 +2,7 @@
 id: jumpers
 title: Jumpers
 supportedDevices: ['cm4','pro','pro_case']
+description: "This guide will walk you through understanding and using the FORCE 5V jumper on your AutoPi device. You'll learn what jumpers are."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
@@ -81,7 +82,7 @@ To locate the jumper pins:
    * Raspberry Pi Compute Module
    * AutoPi carrier board
 3. Locate the **two-pin header labeled `FORCE 5V`** on the AutoPi board. Here is an example from our AutoPi CAN-FD Pro device installed inside the IP67 casing: 
-    <img src="/img/guides/jumpers/force_5V.png" width="50%" />
+    <img src="/img/guides/jumpers/force_5V.png" alt="FORCE 5V jumper location on AutoPi CAN-FD Pro" width="50%" />
 
 The exact location may vary slightly depending on device model.
 

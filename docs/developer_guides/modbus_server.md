@@ -2,6 +2,7 @@
 id: modbus-server
 title: Modbus Server
 supportedDevices: ['cm4','pro','pro_case']
+description: "The AutoPi device can function as a Modbus server (slave), exposing vehicle data — including OBD-II readings, Diagnostic Trouble Codes (DTCs)."
 ---
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
 

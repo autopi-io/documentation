@@ -2,6 +2,7 @@
 id: pinouts
 title: Screw terminal pinouts for IP67
 supportedDevices: ['pro_case']
+description: "The AutoPi CAN-FD Pro device is packed into a durable, IP67-rated aluminum casing — built to withstand dust, dirt, and water."
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import SideBySide from '@site/src/components/SideBySide';

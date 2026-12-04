@@ -2,6 +2,7 @@
 id: create-valid-can-dump
 title: Create a Valid Can Dump
 supportedDevices: ['cm4']
+description: "The following is a guide to obtain a Valid CAN (Controller Area Network) dump. The first step involves capturing a valid CAN dump from the vehicle you..."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

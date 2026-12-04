@@ -2,6 +2,7 @@
 id: locations
 title: Locations
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "This guide will walk you through creating and managing operational locations for your fleet. Organize your vehicles by geographic areas or operational..."
 ---
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
 

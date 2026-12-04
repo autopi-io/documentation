@@ -1,7 +1,8 @@
 ---
 id: how_to_connect_to_tailscale
-title: How to connect to Tailscale on your Autopi device
+title: Connect to Tailscale on AutoPi
 supportedDevices: ['cm4','pro','pro_case']
+description: "Tailscale enables secure, software-defined networking that connects users, services, and devices over a private network."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';

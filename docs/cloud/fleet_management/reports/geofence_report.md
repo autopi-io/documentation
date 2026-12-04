@@ -2,6 +2,7 @@
 id: geofence-summary-reports
 title: Geofence Summary Report
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "The Geofence Report provides insights into vehicle activity within predefined geographic areas. It helps fleet managers: Track entries and exits..."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

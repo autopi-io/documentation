@@ -1,6 +1,7 @@
 ---
 id: core-services-gnss-manager
 title: Gnss Manager
+description: "AutoPi Core Gnss Manager service reference documentation detailing gnsslocationtoposition, nmeaggatodict, nmeavtgtodict."
 ---
 
 ## Converters

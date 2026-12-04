@@ -1,6 +1,7 @@
 ---
 id: cloud-config-can-logging
 title: Can Logging
+description: "Configure AutoPi TMU CM4 Can Logging advanced settings in AutoPi Cloud, including Disk Housekeeper, Frame Listener, Output Handler parameters, data types."
 ---
 
 ## Disk Housekeeper

@@ -2,6 +2,7 @@
 id: mounting_options
 title: Mounting Options
 supportedDevices: ['pro']
+description: "This guide explores all available mounting options for your AutoPi CAN-FD Pro device, from permanent custom installations using built-in mounting holes..."
 ---
 
 import CardGrid from "/components/CardGrid"; 

@@ -2,6 +2,7 @@
 id: october-2026
 title: October 2026
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "AutoPi October 2026 release notes highlighting key new features, UI improvements, bug fixes, and platform updates across Cloud and Core."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';

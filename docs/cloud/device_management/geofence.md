@@ -2,6 +2,7 @@
 id: geofences
 title: Geofences
 supportedDevices: ['cm4']
+description: "> Note: This functionality is only available for devices that had Device Geofences set up in the past. > For new setups."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

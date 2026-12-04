@@ -1,6 +1,7 @@
 ---
 id: core-services-obd-manager
 title: Obd Manager
+description: "AutoPi Core Obd Manager service reference documentation detailing battery, can, dtc, dtcflattening and background service configuration on AutoPi devices."
 ---
 
 ## Converters

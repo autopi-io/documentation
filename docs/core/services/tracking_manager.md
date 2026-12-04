@@ -1,6 +1,7 @@
 ---
 id: core-services-tracking-manager
 title: Tracking Manager
+description: "AutoPi Core Tracking Manager service reference documentation detailing gnsslocationtoposition, nmea0183readouttoposition, significantposition."
 ---
 
 ## Converters

@@ -1,6 +1,7 @@
 ---
 id: core-commands-hostapd
 title: Hostapd
+description: "AutoPi Core Hostapd commands reference covering hostapd.clients, hostapd.clientschangedtrigger, hostapd.expectallowlisthandler."
 ---
 
 ## `hostapd.clients`

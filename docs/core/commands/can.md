@@ -1,6 +1,7 @@
 ---
 id: core-commands-can
 title: Can
+description: "AutoPi Core Can commands reference covering can.autodetect, can.connection, can.dump, can.filter with parameters and usage examples for managing..."
 ---
 
 ## `can.autodetect`

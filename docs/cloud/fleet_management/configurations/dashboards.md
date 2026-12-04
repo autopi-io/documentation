@@ -2,6 +2,7 @@
 id: dashboards
 title: Dashboards
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "Shared Dashboards allow you to create and manage dashboards that are automatically applied to multiple vehicles based on defined rules."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
@@ -12,7 +13,7 @@ Shared Dashboards allow you to create and manage dashboards that are automatical
 
 In addition to Shared Dashboards, AutoPi also provides:
 * [Vehicle Dashboard](https://docs.autopi.io/cloud/fleet_management/vehicles/vehicle-details/#dashboard).
-* [Device Dashboard](https://docs.autopi.io/cloud/device_management/dashboard/).
+* [Device Dashboard](/cloud/device_management/dashboard-device/).
 
 ---
 

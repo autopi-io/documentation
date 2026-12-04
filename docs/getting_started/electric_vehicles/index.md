@@ -2,6 +2,7 @@
 id: electric-vehicles-intro
 title: Getting Started
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "This guide explains how to configure an AutoPi device for an electric vehicle. The required settings depend on the AutoPi device edition and the data..."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

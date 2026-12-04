@@ -1,6 +1,7 @@
 ---
 id: core-commands-usbutil
 title: Usbutil
+description: "AutoPi Core Usbutil commands reference covering usbutil.checkexpecteddevices, usbutil.devices, usbutil.deviceschangedtrigger."
 ---
 
 ## `usbutil.check_expected_devices`

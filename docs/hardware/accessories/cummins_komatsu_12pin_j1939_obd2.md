@@ -1,7 +1,8 @@
 ---
 id: cummins-komatsu-12pin-j1939-obd2
-title: Cummins-Komatsu Truck 12 PIN J1939 to OBD-II Adapter Cable
+title: Cummins-Komatsu 12-Pin J1939 Cable
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "Do you need to connect your AutoPi device to a Cummins or Komatsu truck for J1939 diagnostics and data logging? The Cummins-Komatsu Truck 12 PIN J1939..."
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import CardGrid from "/components/CardGrid";

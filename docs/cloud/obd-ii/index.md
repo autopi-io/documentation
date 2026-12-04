@@ -2,6 +2,7 @@
 id: obd-ii-intro
 title: Introduction
 supportedDevices: ['cm4']
+description: "Working with the CAN bus is on your own risk. Playback and sending commands to the vehicle can be used to control functions in the vehicle affecting..."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

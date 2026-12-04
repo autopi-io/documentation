@@ -2,6 +2,7 @@
 id: notification-channels
 title: Notification Channels
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "Under configurations you can find Notification Channels. Here you can create a notification channel, that you can later apply in different parts..."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
@@ -45,7 +46,7 @@ You can edit the default channels or create new ones to match your workflow.
 </p>
 
 After a channel is created, it becomes available as a reusable notification option in:
-- [Fleet Geofences](https://docs.autopi.io/cloud/fleet_management/vehicles/geofence/)
+- [Fleet Geofences](/cloud/fleet_management/vehicles/fleet-geofences/)
 - [Locations](https://docs.autopi.io/cloud/fleet_management/locations/)
 - [Fault Codes](https://docs.autopi.io/cloud/fleet_management/configurations/fault-codes/)
 

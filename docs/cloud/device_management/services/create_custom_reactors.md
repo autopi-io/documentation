@@ -2,6 +2,7 @@
 id: create-custom-reactors
 title: Create Custom Reactors
 supportedDevices: ['cm4','pro','pro_case']
+description: "Reactors allow AutoPi TMU CM4 and CAN-FD Pro devices to respond automatically to events. A reactor listens for event names that match a regular..."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

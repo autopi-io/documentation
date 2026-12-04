@@ -2,6 +2,7 @@
 id: cm4-data-troubleshooting
 title: Data Troubleshooting
 supportedDevices: ['cm4']
+description: "If you've completed the Getting Started Guide and tested your AutoPi TMU CM4 device during a drive but aren't seeing data on the AutoPi Cloud Dashboard."
 ---
 import CardGrid from "/components/CardGrid" ; 
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

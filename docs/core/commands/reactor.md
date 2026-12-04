@@ -1,6 +1,7 @@
 ---
 id: core-commands-reactor
 title: Reactor
+description: "AutoPi Core Reactor commands reference covering reactor.cache, reactor.context, reactor.help, reactor.manage with parameters and usage examples..."
 ---
 
 ## `reactor.cache`

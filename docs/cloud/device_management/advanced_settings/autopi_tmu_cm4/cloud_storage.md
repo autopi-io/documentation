@@ -1,6 +1,7 @@
 ---
 id: cloud-config-cloud-storage
 title: Cloud Storage
+description: "Configure AutoPi TMU CM4 Cloud Storage advanced settings in AutoPi Cloud, including Https, Jsonl Returner, Jsonl Shipper parameters, data types."
 ---
 
 | Name | Description | Type | Default | Unit |

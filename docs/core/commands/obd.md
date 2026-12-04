@@ -1,6 +1,7 @@
 ---
 id: core-commands-obd
 title: Obd
+description: "AutoPi Core Obd commands reference covering obd.battery, obd.commands, obd.connection, obd.context with parameters and usage examples for managing..."
 ---
 
 ## `obd.battery`

@@ -2,6 +2,7 @@
 id: a-guide-to-triggers
 title: Triggers
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "This guide introduces Triggers and explains how to create and edit them on your AutoPi device. Triggers allow you to receive notifications when..."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

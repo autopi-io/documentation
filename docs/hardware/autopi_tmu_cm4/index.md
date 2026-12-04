@@ -1,6 +1,7 @@
 ---
 id: autopi-cm4-intro
 title: Introduction
+description: "Hardware documentation for the AutoPi TMU CM4, covering dimensions, technical specifications, OBD-II pinouts, antennas, and expansion options."
 ---
 import CardGrid from "/components/CardGrid" ;
 

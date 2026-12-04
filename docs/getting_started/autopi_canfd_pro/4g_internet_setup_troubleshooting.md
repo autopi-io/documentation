@@ -2,6 +2,7 @@
 id: pro-4g-internet-setup-troubleshooting
 title: 4G Internet Setup Troubleshooting
 supportedDevices: ['pro','pro_case']
+description: "This guide will help you diagnose and resolve common 4G connectivity issues with your AutoPi CAN-FD Pro device. It provides systematic troubleshooting..."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
@@ -37,7 +38,7 @@ Before starting, complete the initial [setup guide](https://docs.autopi.io/getti
 
 ### Check Modem Detection (Hardware)
 
-* Connect to the device hotspot and open [AutoPi Local](http://local.autopi.io).
+* Connect to the device hotspot and open AutoPi Local (`http://local.autopi.io`).
 * Open the terminal and run:
 
     ```python

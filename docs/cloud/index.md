@@ -1,6 +1,7 @@
 ---
 id: cloud-intro
 title: Introduction
+description: "Learn how to use AutoPi Cloud to manage devices, configure data logging, monitor fleets, investigate diagnostics, and integrate with REST APIs."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';
@@ -38,7 +39,7 @@ Start with the [Device Management overview](/cloud/device_management/).
 
 Use **Fleet Management** to turn data from your devices into an operational view of your vehicles. You can:
 
-- View vehicle [locations](https://docs.autopi.io/cloud/fleet_management/locations), status, telemetry, and [trips](/cloud/fleet_management/vehicles/trips/).
+- View vehicle [locations](/cloud/fleet_management/locations/), status, telemetry, and [trips](/cloud/fleet_management/vehicles/trips/).
 - Organize vehicles into [groups](https://docs.autopi.io/cloud/fleet_management/vehicles/fleet-groups/) and [locations](https://docs.autopi.io/cloud/fleet_management/locations/).
 - Configure [geofences](https://docs.autopi.io/cloud/fleet_management/vehicles/fleet-geofences/), [alerts](https://docs.autopi.io/cloud/fleet_management/fleet-alerts/), [dashboards](https://docs.autopi.io/cloud/fleet_management/configurations/dashboards/), [fault codes](https://docs.autopi.io/cloud/fleet_management/configurations/fault-codes/), and [notification channels](https://docs.autopi.io/cloud/fleet_management/configurations/notification-channels/).
 - Define [asset types](https://docs.autopi.io/cloud/fleet_management/configurations/asset-types/) and review RFID activity through [Access Control](https://docs.autopi.io/cloud/fleet_management/access-control/).
@@ -64,13 +65,13 @@ Choose the area that matches your task:
 
 <CardGrid home>
 
-[![](/img/shared/laptop_autopi_3_scaled.png) **Device Management** Configure, monitor, update, and troubleshoot your AutoPi devices.](/cloud/device_management/)
+[![AutoPi Cloud Device Management](/img/shared/laptop_autopi_3_scaled.png) **Device Management** Configure, monitor, update, and troubleshoot your AutoPi devices.](/cloud/device_management/)
 
-[![](/img/cloud/fleet_management/introduction/AutoPI_CTA_23-24_GeoMap_01_Flat.png) **Fleet Management** Track vehicles, review trips and diagnostics, and manage fleet workflows.](/cloud/fleet_management/)
+[![AutoPi Fleet Management map](/img/cloud/fleet_management/introduction/AutoPI_CTA_23-24_GeoMap_01_Flat.png) **Fleet Management** Track vehicles, review trips and diagnostics, and manage fleet workflows.](/cloud/fleet_management/)
 
-[![](/img/getting_started/api/api_intro/api_frontpage.jpg) **REST API** Authenticate, explore endpoints, and integrate AutoPi data with your systems.](/getting_started/api/)
+[![AutoPi REST API](/img/getting_started/api/api_intro/api_frontpage.jpg) **REST API** Authenticate, explore endpoints, and integrate AutoPi data with your systems.](/getting_started/api/)
 
-[![](/img/shared/favicon-194x194.png) **Accounts** Manage customers, users, permissions, devices, and API tokens.](/cloud/accounts/)
+[![AutoPi Accounts icon](/img/shared/favicon-194x194.png) **Accounts** Manage customers, users, permissions, devices, and API tokens.](/cloud/accounts/)
 
 </CardGrid>
 

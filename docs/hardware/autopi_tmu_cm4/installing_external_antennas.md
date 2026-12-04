@@ -2,6 +2,7 @@
 id: installing_external_antennas
 title: Installing 3-in-1 External Antennas
 supportedDevices: ['cm4']
+description: "Please read the whole guide in order to have a good understanding of how all the components fit together. You need to be careful not to tear or damange..."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';

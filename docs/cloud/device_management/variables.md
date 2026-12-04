@@ -2,6 +2,7 @@
 id: variables
 title: Variables
 supportedDevices: ['cm4','pro','pro_case']
+description: "The Global Variables feature allows Account Administrators to define custom key-value pairs that can be reused across templates."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';

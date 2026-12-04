@@ -1,6 +1,7 @@
 ---
 id: core-power-low
 title: "Low-level"
+description: "The SPM (Smart Power Management) is an embedded system that controls the low-level power cycle of the device. To learn more about the service."
 ---
 import CardGrid from "/components/CardGrid";
 

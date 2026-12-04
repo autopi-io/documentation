@@ -2,6 +2,7 @@
 id: scania-16pin-j1939-obd2
 title: Scania 16 PIN J1939 to OBD-II Adapter Cable
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "Do you need to connect your AutoPi device to a Scania truck for J1939 diagnostics and data logging? The Scania 16 PIN J1939 to 16 PIN OBD-II Adapter..."
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import CardGrid from "/components/CardGrid";

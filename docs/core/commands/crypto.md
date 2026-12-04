@@ -1,6 +1,7 @@
 ---
 id: core-commands-crypto
 title: Crypto
+description: "AutoPi Core Crypto commands reference covering crypto.generatekey, crypto.help, crypto.manage, crypto.query with parameters and usage examples..."
 ---
 
 ## `crypto.generate_key`

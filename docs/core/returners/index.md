@@ -2,6 +2,7 @@
 id: core-returners-intro
 title: Introduction
 supportedDevices: ['cm4', 'pro', 'pro_case']
+description: "This guide provides a comprehensive reference for returners, which are responsible for transferring command results, events."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

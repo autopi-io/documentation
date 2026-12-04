@@ -2,6 +2,7 @@
 id: configuring-mqtt
 title: Configuring MQTT
 supportedDevices: ['cm4','pro','pro_case']
+description: "This guide will walk you through setting up complete MQTT connectivity between your AutoPi device and a Mosquitto broker."
 ---
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
 

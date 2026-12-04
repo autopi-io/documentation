@@ -2,6 +2,7 @@
 id: create-can-signal-loggers
 title: Create CAN Signal Loggers
 supportedDevices: ['cm4']
+description: "Use a CAN signal logger to passively capture specific raw CAN messages and send them to the AutoPi Cloud. Unlike a PID logger."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

@@ -2,6 +2,7 @@
 id: accounts
 title: Accounts
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "Welcome to the Account Management guide. This section explains how to set up and manage your AutoPi cloud environment, including accounts, customers."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

@@ -2,6 +2,7 @@
 id: mounting-options-pro
 title: Mounting Options
 supportedDevices: ['pro_case']
+description: "Do you need more flexibility when installing your AutoPi CAN-FD Pro with the IP67 casing? No worries, there are several practical options to make..."
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import SideBySide from '@site/src/components/SideBySide';
@@ -32,15 +33,15 @@ Below, you can find examples showing how the device can be mounted using an L-sh
 * **A shorter bracket:**
 
     <SideBySide>
-        <img src="/img//hardware/ip67/pro_casing_short_bracket_up.jpeg" alt="longer bracket" className="sameSizeImg"/>
-        <img src="/img/hardware/ip67/pro_casing_short_bracket_back.jpeg" alt="longer bracket back" className="sameSizeImg"/>
+        <img src="/img/hardware/ip67/pro_casing_short_bracket_up.jpeg" alt="short bracket" className="sameSizeImg"/>
+        <img src="/img/hardware/ip67/pro_casing_short_bracket_back.jpeg" alt="short bracket back" className="sameSizeImg"/>
     </SideBySide>
 
 
 * **A longer bracket:**
 
     <SideBySide>
-        <img src="/img//hardware/ip67/pro_casing_longer_bracket_up.jpeg" alt="longer bracket" className="sameSizeImg"/>
+        <img src="/img/hardware/ip67/pro_casing_longer_bracket_up.jpeg" alt="longer bracket" className="sameSizeImg"/>
         <img src="/img/hardware/ip67/pro_casing_longer_bracket_back.jpeg" alt="longer bracket back" className="sameSizeImg"/>
     </SideBySide>
 

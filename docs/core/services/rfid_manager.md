@@ -1,6 +1,7 @@
 ---
 id: core-services-rfid-manager
 title: Rfid Manager
+description: "AutoPi Core Rfid Manager service reference documentation detailing authenticaterfid, loadsettings, reader, rfidread and background service..."
 ---
 
 ## Handlers

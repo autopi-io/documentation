@@ -1,6 +1,7 @@
 ---
 id: core-commands-intro
 title: Introduction
+description: "Complete reference for AutoPi Core commands to run remote or local device operations, query vehicle OBD/CAN data, and manage power states."
 ---
 import CardGrid from "/components/CardGrid"; 
 
@@ -14,7 +15,7 @@ This guide provides a comprehensive reference for all AutoPi core commands avail
 - **REST API** — programmatic command execution for automation and integration. See [Rest API execute](https://api.autopi.io/#/dongle-execute-create).
 
 ### Common command categories:
-- **[OBD Commands](http://docs.autopi.io/core/commands/core-commands-obd/)** — query vehicle data, send OBD requests, analyze CAN messages.
+- **[OBD Commands](/core/commands/core-commands-obd/)** — query vehicle data, send OBD requests, analyze CAN messages.
 - **[Power Management](https://docs.autopi.io/core/commands/core-commands-power/)** — control power states, manage sleep timers, monitor voltage.
 - **[Service Management](https://docs.autopi.io/core/services/)** — start, stop, and configure device services.
 - **[System Commands](https://docs.autopi.io/cloud/device_management/advanced_settings/autopi_tmu_cm4/cloud-config-system/)** — monitor device metrics, retrieve logs, manage configurations.

@@ -2,6 +2,7 @@
 id: fleet-groups
 title: Groups
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "This guide will walk you through creating and managing vehicle groups to organize your fleet into reusable, logical segments."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

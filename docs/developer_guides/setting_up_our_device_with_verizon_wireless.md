@@ -2,6 +2,7 @@
 id: setting-up-a-device-with-verizon-wireless
 title: Setting Up a Device with Verizon Wireless
 supportedDevices: ['cm4','pro','pro_case']
+description: "This guide will walk you through setting up your AutoPi device with Verizon Wireless. Verizon requires IMEI number registration for SIM activation."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

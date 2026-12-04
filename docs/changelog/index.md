@@ -1,8 +1,10 @@
 ---
 sidebar_position: 1
 id: introduction
-title: Introduction
+title: Changelog
+sidebar_label: Introduction
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "Welcome to our monthly changelogs. Each month, we organize and document all changes to the AutoPi platform across our Frontend, Backend, and Core systems."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';
@@ -11,8 +13,6 @@ import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
 <DeviceSupportBanner supported={frontMatter.supportedDevices} />
 
 ---
-
-# Changelog
 
 Welcome to our monthly changelogs. Each month, we organize and document all changes to the AutoPi platform across our **Frontend**, **Backend**, and **Core** systems.
 

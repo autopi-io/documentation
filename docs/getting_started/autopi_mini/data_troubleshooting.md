@@ -2,6 +2,7 @@
 id: mini-data-troubleshooting
 title: Data Troubleshooting
 supportedDevices: ['mini']
+description: "This guide will help you identify and resolve common data logging issues with your AutoPi Mini device. It provides systematic troubleshooting..."
 ---
 
 import CardGrid from "/components/CardGrid";

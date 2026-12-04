@@ -1,6 +1,7 @@
 ---
 id: services-intro
 title: Services
+description: "Services, also referred to as managers, are background processes that run independently on the device, each managed by the Salt minion parent process."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

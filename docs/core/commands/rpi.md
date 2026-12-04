@@ -1,6 +1,7 @@
 ---
 id: core-commands-rpi
 title: Rpi
+description: "AutoPi Core Rpi commands reference covering rpi.boottime, rpi.defaultinterface, rpi.help, rpi.hwserial with parameters and usage examples for managing..."
 ---
 
 ## `rpi.boot_time`

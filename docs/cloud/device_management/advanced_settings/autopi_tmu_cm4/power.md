@@ -1,6 +1,7 @@
 ---
 id: cloud-config-power
 title: Power
+description: "Configure AutoPi TMU CM4 Power advanced settings in AutoPi Cloud, including Battery, Firmware, Modem parameters, data types, and default values."
 ---
 
 ## Battery

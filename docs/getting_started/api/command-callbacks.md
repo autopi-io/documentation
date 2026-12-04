@@ -2,6 +2,7 @@
 id: command-webhook-callbacks
 title: Command Webhook Callbacks
 supportedDevices: ['cm4','pro','pro_case']
+description: "This guide will walk you through implementing webhook callbacks for command execution on your AutoPi device. Webhook callbacks allow you to receive..."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

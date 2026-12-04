@@ -2,6 +2,7 @@
 id: set_up_AWS_S3_bucket
 title: Amazon Web Services (AWS) S3 Bucket Creation
 supportedDevices: ['pro','pro_case']
+description: "This guide will walk you through creating an Amazon Web Services (AWS) S3 bucket and configuring your AutoPi CAN-FD Pro device to upload data to it."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

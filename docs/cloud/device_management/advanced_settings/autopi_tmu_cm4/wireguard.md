@@ -1,6 +1,7 @@
 ---
 id: cloud-config-wireguard
 title: Wireguard
+description: "Configure AutoPi TMU CM4 Wireguard advanced settings in AutoPi Cloud, including Interface, Peer parameters, data types, and default values."
 ---
 
 | Name | Description | Type | Default | Unit |

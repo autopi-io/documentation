@@ -2,6 +2,7 @@
 id: guides-intro
 title: Getting Started
 supportedDevices: ['cm4']
+description: "This guide walks you through setting up an AutoPi TMU CM4 4G/LTE Edition, from creating an account to connecting the device to the AutoPi Cloud."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';
@@ -222,7 +223,7 @@ If you installed your own SIM card, ask your mobile provider for the correct APN
 Remain connected to the AutoPi Wi-Fi hotspot from Step 6, then:
 
 1. Go to [my.autopi.io](https://my.autopi.io/). If you are already signed in, sign out.
-2. Select **Login locally on your device** in the upper-right corner. Alternatively, go directly to [local.autopi.io](http://local.autopi.io/).
+2. Select **Login locally on your device** in the upper-right corner. Alternatively, go directly to `http://local.autopi.io`.
 
 <p align="center">
     <img src="/img/getting_started/getting_started/login_locally_updated.png" alt="Go Local Button"/>

@@ -1,6 +1,7 @@
 ---
 id: core-commands-file-sync
 title: File Sync
+description: "AutoPi Core File Sync commands reference covering filesync.help, filesync.processjobsasync, filesync.s3sync with parameters and usage examples..."
 ---
 
 ## `file_sync.help`

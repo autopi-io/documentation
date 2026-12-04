@@ -1,6 +1,7 @@
 ---
 id: enabling_bluetooth_on_TMU_devices
-title: Enabling Bluetooth on Legacy Devices With STN Chips
+title: Enabling Bluetooth on Legacy STN Devices
+description: "Learn how to enable and configure Bluetooth on legacy AutoPi TMU devices equipped with STN/ELM-based automotive interface chips."
 ---
 import CardGrid from "/components/CardGrid";
 

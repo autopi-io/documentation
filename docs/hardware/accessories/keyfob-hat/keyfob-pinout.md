@@ -1,6 +1,7 @@
 ---
 id: keyfob-hat-pinout
 title: Keyfob HAT Pinout
+description: "The keyless entry solution described here only works with the AutoPi TMU CM4 and newer editions The keyless keyfob extension HAT enables two new ports..."
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import CardGrid from "/components/CardGrid";

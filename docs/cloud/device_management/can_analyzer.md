@@ -2,6 +2,7 @@
 id: can-analyzer
 title: CAN Analyzer
 supportedDevices: ['cm4']
+description: "The CAN Analyzer in the AutoPi Cloud is an interactive tool for discovering, testing, and validating CAN bus communication on a connected vehicle..."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';

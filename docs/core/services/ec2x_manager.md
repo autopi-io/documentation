@@ -1,6 +1,7 @@
 ---
 id: core-services-ec2x-manager
 title: Ec2X Manager
+description: "AutoPi Core Ec2X Manager service reference documentation detailing connection, deletesms, download, exec and background service configuration on AutoPi..."
 ---
 
 ## Handlers

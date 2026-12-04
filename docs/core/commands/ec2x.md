@@ -1,6 +1,7 @@
 ---
 id: core-commands-ec2x
 title: Ec2X
+description: "AutoPi Core Ec2X commands reference covering ec2x., ec2x.celllocation, ec2x.cellsignal, ec2x.connection with parameters and usage examples for managing..."
 ---
 
 ## `ec2x.`

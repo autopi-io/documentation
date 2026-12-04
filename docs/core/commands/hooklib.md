@@ -1,6 +1,7 @@
 ---
 id: core-commands-hooklib
 title: Hooklib
+description: "AutoPi Core Hooklib commands reference covering hooklib.alternatingreadoutfilter, hooklib.batteryconverter, hooklib.batteryeventtrigger."
 ---
 
 ## `hooklib.alternating_readout_filter`

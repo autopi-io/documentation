@@ -2,6 +2,7 @@
 id: enabling_uart_on_TMU_devices
 title: Enabling an External UART
 supportedDevices: ['cm4','pro']
+description: "This guide will walk you through enabling and configuring UART 2 on your AutoPi TMU CM4 device to support external serial communication."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

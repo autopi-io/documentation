@@ -1,6 +1,7 @@
 ---
 id: core-commands-acc
 title: Acc
+description: "AutoPi Core Acc commands reference covering acc.connection, acc.context, acc.dump, acc.help with parameters and usage examples for managing your AutoPi..."
 ---
 
 ## `acc.connection`

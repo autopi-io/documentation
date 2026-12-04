@@ -1,6 +1,7 @@
 ---
 id: cloud-config-trip
 title: Trip
+description: "Configure AutoPi TMU CM4 Trip advanced settings in AutoPi Cloud, including Final Event, Primary Event, Secondary Event parameters, data types."
 ---
 
 | Name | Description | Type | Default | Unit |

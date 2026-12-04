@@ -2,6 +2,7 @@
 id: doip-install
 title: DoIP HAT Installation
 supportedDevices: ['cm4','pro','pro_case']
+description: "The DoIP solution described in this guide is only supported on AutoPi TMU CM4–based devices and newer revisions. DoIP can be ordered pre-installed..."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';

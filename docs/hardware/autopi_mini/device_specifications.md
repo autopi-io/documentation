@@ -2,6 +2,7 @@
 id: device_specifications
 title: Specifications
 supportedDevices: ['mini']
+description: "Download the official datasheet here: Autopi Mini Datasheet | Physical specifications | Weight: 63 g Dimensions: 67,2 x 49,6 x 25 mm (L x W x H) | |..."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

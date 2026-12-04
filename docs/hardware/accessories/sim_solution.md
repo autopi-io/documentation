@@ -2,6 +2,7 @@
 id: sim-solution
 title: Global SIM Card Solution
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "AutoPi offers a global SIM card solution for reliable cellular connectivity across multiple countries and regions. It is primarily intended for AutoPi..."
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import CardGrid from "/components/CardGrid";

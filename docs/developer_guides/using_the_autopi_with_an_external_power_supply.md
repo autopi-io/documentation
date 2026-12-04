@@ -2,6 +2,7 @@
 id: using-the-autopi-with-an-external-power-supply
 title: Using the AutoPi With an External Power Supply
 supportedDevices: ['cm4','pro','pro_case']
+description: "This guide will walk you through safely powering your AutoPi device using an external power supply through the OBD connector."
 ---
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
 

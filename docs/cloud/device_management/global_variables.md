@@ -2,6 +2,7 @@
 id: global-variables
 title: Global Variables
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "The Global Variables feature allows Account Administrators to define custom values that can be reused across templates. This makes it easy to apply..."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

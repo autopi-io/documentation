@@ -1,6 +1,7 @@
 ---
 id: core-services-can-manager
 title: Can Manager
+description: "AutoPi Core Can Manager service reference documentation detailing can, autodetect, connection, dump and background service configuration on AutoPi devices."
 ---
 
 ## Converters

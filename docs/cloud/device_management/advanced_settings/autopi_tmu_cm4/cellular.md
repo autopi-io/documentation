@@ -1,6 +1,7 @@
 ---
 id: cloud-config-cellular
 title: Cellular
+description: "Configure AutoPi TMU CM4 Cellular advanced settings in AutoPi Cloud, including Connection, Sim parameters, data types, and default values."
 ---
 
 | Name | Description | Type | Default | Unit |

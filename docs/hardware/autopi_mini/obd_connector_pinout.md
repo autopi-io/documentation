@@ -2,6 +2,7 @@
 id: mini-obd-connector-pinout
 title: OBD Connector Pinout
 supportedDevices: ['mini']
+description: "The OBD-II (On-Board Diagnostics, revision 2) connector is the standard diagnostic port used in all modern vehicles. The AutoPi Mini connects..."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

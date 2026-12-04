@@ -2,6 +2,7 @@
 id: cloud-config-intro
 title: Introduction
 supportedDevices: ['cm4','pro','pro_case']
+description: "Changing advanced settings can significantly affect your device's performance, battery life, data consumption, and overall stability."
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import CardGrid from "/components/CardGrid";

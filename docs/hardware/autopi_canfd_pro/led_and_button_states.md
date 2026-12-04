@@ -2,6 +2,7 @@
 id: pro-led-and-button
 title: LED and Button States
 supportedDevices: ['pro']
+description: "The AutoPi CAN-FD Pro comes with an advanced smart power management (SPM) system, which will handle the lifecycle of the device."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

@@ -1,6 +1,7 @@
 ---
 id: core-services-audio-manager
 title: Audio Manager
+description: "AutoPi Core Audio Manager service reference documentation detailing aplay, espeak, play, queue and background service configuration on AutoPi devices."
 ---
 
 ## Handlers

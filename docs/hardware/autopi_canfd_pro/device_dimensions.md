@@ -2,6 +2,7 @@
 id: device_dimensions
 title: Device dimensions
 supportedDevices: ['pro']
+description: "Wondering if the AutoPi CAN-FD Pro will fit in your vehicle? Don’t worry — we’ve got you covered. This guide provides all the essential dimensions..."
 ---
 import CardGrid from "/components/CardGrid"; 
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

@@ -1,6 +1,7 @@
 ---
 id: cloud-events-vehicle
 title: Vehicle
+description: "These events are calculated from the voltage level measured via the OBD-II connector and are fired by the trigger batteryevent in the Obd Manager."
 ---
 
 ## Battery Events

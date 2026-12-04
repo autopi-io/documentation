@@ -1,6 +1,7 @@
 ---
 id: cloud-config-tailscale
 title: Tailscale
+description: "Reference for AutoPi TMU CM4 Tailscale advanced settings in AutoPi Cloud, detailing configuration options, data types, and default values."
 ---
 
 | Name | Description | Type | Default | Unit |

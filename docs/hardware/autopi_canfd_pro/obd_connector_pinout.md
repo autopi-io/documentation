@@ -2,6 +2,7 @@
 id: pro-obd-connector-pinout
 title: OBD Connector Pinout
 supportedDevices: ['pro']
+description: "This is an image of the OBD connector pinout. It is valid for the different generations of AutoPi devices including the AutoPi CAN-FD Pro."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

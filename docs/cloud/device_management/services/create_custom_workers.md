@@ -2,6 +2,7 @@
 id: create-custom-workers
 title: Create Custom Workers
 supportedDevices: ['cm4','pro','pro_case']
+description: "This guide covers how to create workers for any available service — whether it is a default service such as the OBD manager."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

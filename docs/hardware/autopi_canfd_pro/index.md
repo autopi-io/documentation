@@ -1,6 +1,7 @@
 ---
 id: autopi-pro-intro
 title: Introduction
+description: "Hardware guide for the AutoPi CAN-FD Pro featuring dual CAN-FD channels, Raspberry Pi Compute Module 4, 32 GB storage, and built-in 4G/LTE."
 ---
 import CardGrid from "/components/CardGrid";
 

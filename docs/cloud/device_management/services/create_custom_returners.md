@@ -2,6 +2,7 @@
 id: create-custom-returners
 title: Create Custom Returners
 supportedDevices: ['cm4','pro','pro_case']
+description: "This guide demonstrates how to redirect accelerometer data to a file on disk using a custom returner. The same approach applies to any data type."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

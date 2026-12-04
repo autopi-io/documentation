@@ -2,6 +2,7 @@
 id: mounting_holes
 title: Mounting Holes
 supportedDevices: ['cm4']
+description: "This guide explains how to utilize the mounting holes on your AutoPi TMU CM4 device to create custom installation solutions."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

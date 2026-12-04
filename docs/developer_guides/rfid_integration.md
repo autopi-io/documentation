@@ -2,6 +2,7 @@
 id: rfid-integartion
 title: RFID Reader Integration
 supportedDevices: ['cm4','pro']
+description: "This guide will walk you through integrating a USB RFID reader with your AutoPi device and configuring RFID-based access tracking in AutoPi Cloud."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

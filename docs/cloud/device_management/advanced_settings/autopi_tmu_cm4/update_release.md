@@ -1,6 +1,7 @@
 ---
 id: cloud-config-update-release
 title: Update Release
+description: "Reference for AutoPi TMU CM4 Update Release advanced settings in AutoPi Cloud, detailing configuration options, data types, and default values."
 ---
 
 | Name | Description | Type | Default | Unit |

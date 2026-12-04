@@ -1,6 +1,7 @@
 ---
 id: core-commands-dac
 title: Dac
+description: "AutoPi Core Dac commands reference covering dac.test with parameters and usage examples for managing your AutoPi device."
 ---
 
 ## `dac.test`

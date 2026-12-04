@@ -2,6 +2,7 @@
 id: access-control
 title: Access Control
 supportedDevices: ['cm4','pro','pro_case']
+description: "Access Control uses RFID authentication to identify drivers and record vehicle access attempts. It provides a centralized history of who attempted..."
 ---
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
 

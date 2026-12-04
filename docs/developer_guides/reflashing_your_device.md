@@ -2,6 +2,7 @@
 id: reflashing-your-device
 title: Reflashing Your Device
 supportedDevices: ['cm4','pro','pro_case']
+description: "This guide will walk you through reflashing your AutoPi device with a fresh AutoPi OS image. You'll learn how to download the correct image..."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

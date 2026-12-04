@@ -2,6 +2,7 @@
 id: setting-up-doip
 title: Setting up DoIP
 supportedDevices: ['cm4','pro','pro_case']
+description: "The DoIP solution described here only works with the AutoPi TMU CM4. When installed, the Ethernet port on the AutoPi device will internally be used..."
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl'; import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

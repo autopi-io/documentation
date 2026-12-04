@@ -2,6 +2,7 @@
 id: how-to-create-custom-event-for-custom-logger
 title: Custom Event for Your Custom Logger
 supportedDevices: ['cm4']
+description: "This guide will walk you through creating a custom event for your own logger script. Custom events enable your AutoPi device to autonomously react..."
 ---
 import CardGrid from "/components/CardGrid" ;
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

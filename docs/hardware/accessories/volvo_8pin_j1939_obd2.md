@@ -2,6 +2,7 @@
 id: volvo-8pin-j1939-obd2
 title: Volvo 8 PIN J1939 to OBD-II Adapter Cable
 supportedDevices: ['mini','cm4','pro','pro_case']
+description: "Do you need to connect your AutoPi device to a Volvo truck for J1939 diagnostics and data logging? The Volvo 8 PIN J1939 to 16 PIN OBD-II Adapter Cable..."
 ---
 import useBaseUrl from '@docusaurus/useBaseUrl';
 import CardGrid from "/components/CardGrid";
