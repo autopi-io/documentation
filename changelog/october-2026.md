@@ -1,4 +1,4 @@
-# October 2026
+# October 2026 Changelog
 
 > AutoPi October 2026 technical changelog detailing Backend, Frontend, and Core platform updates, new features, bug fixes, and improvements.
 

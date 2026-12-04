@@ -1,6 +1,6 @@
-# Introduction
+# AutoPi TMU CAN-FD (Legacy)
 
-> This section has a few guides written out that are specifically for third generation (TMU) devices. Some of the knowledge may be transferrable...
+> Hardware documentation for the legacy AutoPi TMU CAN-FD device, including dimensions, mounting holes, OBD-II pinout, and antennas.
 
 This section has a few guides written out that are specifically for third generation (TMU) devices.
 Some of the knowledge may be transferrable to second generation devices.

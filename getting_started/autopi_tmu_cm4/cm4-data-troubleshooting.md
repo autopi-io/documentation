@@ -1,4 +1,4 @@
-# Data Troubleshooting
+# AutoPi TMU CM4 Data Troubleshooting
 
 > If you've completed the Getting Started Guide and tested your AutoPi TMU CM4 device during a drive but aren't seeing data on the AutoPi Cloud Dashboard.
 
@@ -91,4 +91,4 @@ To add a new widget to your dashboard, go to **Widget Actions** and choose **Add
 
 When you're satisfied with your dashboard configuration, save your layout via **Widget Actions** to keep your settings for future sessions.
 
-For more detailed information on widgets, see [Link Your Loggers to Your Dashboard](https://docs.autopi.io/getting_started/autopi_tmu_cm4/create-loggers-cm4/#step-4-link-your-loggers-to-your-dashboard).
+For more detailed information on widgets, see [Link Your Loggers to Your Dashboard](/getting_started/autopi_tmu_cm4/create-loggers-cm4/#step-4-link-your-loggers-to-your-dashboard).

@@ -1,4 +1,4 @@
-# Getting Started
+# Electric Vehicles Getting Started
 
 > This guide explains how to configure an AutoPi device for an electric vehicle. The required settings depend on the AutoPi device edition and the data...
 

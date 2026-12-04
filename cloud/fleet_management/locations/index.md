@@ -23,7 +23,7 @@ This guide will walk you through creating and managing operational locations for
    - Enter an address to zoom in on the map
    - Choose a color for the geofence if desired
    - Select the default enter and exit notifications
-   - Notification channels are configured once under [Notification Channels](https://docs.autopi.io/cloud/fleet_management/configurations/notification-channels/) and then reused here
+   - Notification channels are configured once under [Notification Channels](/cloud/fleet_management/configurations/notification-channels/) and then reused here
 
 3. Draw the geofence:
    - Use the tools on the left side to create and edit the geofence
@@ -55,7 +55,7 @@ The **Vehicles** column on the Locations list shows the number of vehicles assig
 
 ### Assigning Users to a Location
 
-You can assign users to specific locations to control their access to vehicles and operations in those areas. For detailed instructions on assigning locations to users, see [Assigning Locations to Users](https://docs.autopi.io/cloud/accounts/#assign-locations-to-users).
+You can assign users to specific locations to control their access to vehicles and operations in those areas. For detailed instructions on assigning locations to users, see [Assigning Locations to Users](/cloud/accounts/#assign-locations-to-users).
 
 ![Assign locations](/img/cloud/fleet_management/locations/location_access.png)
 

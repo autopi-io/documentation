@@ -1,10 +1,10 @@
-# Technical Specifications
+# AutoPi TMU CM4 Technical Specs
 
 > This guide contains everything you need to know about the AutoPi TMU CM4 device's technical specifications. You can also read more on how to Get...
 
 ---
 
-This guide contains everything you need to know about the AutoPi TMU CM4 device's technical specifications. You can also read more on how to [Get started with AutoPi TMU CM4](https://docs.autopi.io/getting_started/autopi_tmu_cm4/). 
+This guide contains everything you need to know about the AutoPi TMU CM4 device's technical specifications. You can also read more on how to [Get started with AutoPi TMU CM4](/getting_started/autopi_tmu_cm4/). 
 
 Download the official datasheet here: 
 [TMU CM4 Datasheet](https://www.autopi.io/static/pdf/autopi_TMU_CM4_datasheet.pdf)

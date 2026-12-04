@@ -1,4 +1,4 @@
-# Introduction
+# AutoPi Hardware Documentation
 
 > This section contains hardware documentation for current and legacy AutoPi devices, along with supported accessories and adapter cables.
 

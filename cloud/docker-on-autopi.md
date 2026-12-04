@@ -1,4 +1,4 @@
-# Docker
+# Docker on AutoPi Cloud
 
 > AutoPi devices and the AutoPi Cloud natively support running Docker containers directly on the device. This enables you to package applications, scripts.
 
@@ -54,7 +54,7 @@ The deployment flow is built around three core concepts in the AutoPi Cloud:
 
 Before deploying a Docker container to your AutoPi device, ensure the following requirements are met:
 
-1. **Docker add-on is available on your account** - docker support is a functionality only avaiable for Account Administrators, you can read more about modifying user permissions here: [Permission Groups](https://docs.autopi.io/cloud/accounts/#modifying-user-permissions). Contact the AutoPi sales team at **sales@autopi.io** to get more information.
+1. **Docker add-on is available on your account** - docker support is a functionality only avaiable for Account Administrators, you can read more about modifying user permissions here: [Permission Groups](/cloud/accounts/#modifying-user-permissions). Contact the AutoPi sales team at **sales@autopi.io** to get more information.
 
 2. **Docker is enabled in Advanced Settings** - in the AutoPi Cloud, navigate to **Advanced Settings → Docker** and confirm that Docker is enabled for each device you intend to use.
 
@@ -583,7 +583,7 @@ After successful deployment, the container will:
 3. Initialize the BLE interface.
 4. Begin broadcasting vehicle data to BLE clients.
 
-**Verification:** Check **device's logs** to confirm the container started successfully and is broadcasting data. Check out this guide: [AutoPi Logs](https://docs.autopi.io/developer_guides/autopi-logs/). 
+**Verification:** Check **device's logs** to confirm the container started successfully and is broadcasting data. Check out this guide: [AutoPi Logs](/developer_guides/autopi-logs/). 
 
 ---
 
@@ -594,7 +594,7 @@ After successful deployment, the container will:
 **Problem:** The container exits immediately after deployment.
 
 **Solutions:**
-- Check container logs in **device's logs** to identify the error message. Check out this guide to retrieve logs: [AutoPi Logs](https://docs.autopi.io/developer_guides/autopi-logs/).
+- Check container logs in **device's logs** to identify the error message. Check out this guide to retrieve logs: [AutoPi Logs](/developer_guides/autopi-logs/).
 - Verify the container image and tag exist in your registry and are spelled correctly.
 - Confirm the image is built for ARM64 architecture (not x86/x64).
 - Check that `network_mode` configuration does not conflict with other running services.
@@ -645,8 +645,8 @@ After successful deployment, the container will:
 
 Now that you understand Docker fundamentals on AutoPi, explore these additional resources:
 
-- **[Setting Up Docker on Your Device](https://docs.autopi.io/developer_guides/setting-up-docker/)** — a complete step-by-step walkthrough with UI screenshots for registry, project, and release creation.
-- **[AutoPi Cloud Documentation](https://docs.autopi.io/)** — learn more about device management, logging, and monitoring.
+- **[Setting Up Docker on Your Device](/developer_guides/setting-up-docker/)** — a complete step-by-step walkthrough with UI screenshots for registry, project, and release creation.
+- **[AutoPi Cloud Documentation](/)** — learn more about device management, logging, and monitoring.
 - **[Docker Best Practices](https://docs.docker.com/develop/dev-best-practices/)** — industry-standard guidance for building production-ready containers.
 
 For questions or assistance, contact the AutoPi support team at [support@autopi.io](mailto:support@autopi.io).

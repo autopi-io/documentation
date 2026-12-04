@@ -1,4 +1,4 @@
-# Tracking
+# Tracking Advanced Settings
 
 > Configure AutoPi TMU CM4 Tracking advanced settings in AutoPi Cloud, including Gnss, Logger parameters, data types, and default values.
 

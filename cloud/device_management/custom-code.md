@@ -47,7 +47,7 @@ Choose a type based on how the module will be used:
 | **Returner** | Functions that send results to a destination, such as the AutoPi Cloud or an external system. |
 | **Service** | A long-running Salt engine for background processing. |
 
-When you create an Execution, Utility, or Returner module, the editor provides a working example. Creating a Service module also creates a corresponding entry under **[Services](https://docs.autopi.io/cloud/device_management/services/)**, where you can configure workers, hooks, and reactors. Deleting the module also deletes that service entry.
+When you create an Execution, Utility, or Returner module, the editor provides a working example. Creating a Service module also creates a corresponding entry under **[Services](/cloud/device_management/services/)**, where you can configure workers, hooks, and reactors. Deleting the module also deletes that service entry.
 
 ---
 
@@ -120,10 +120,10 @@ Avoid tight loops in a service. Always include an appropriate delay or another b
 
 Custom modules can extend several parts of the AutoPi platform:
 
-* **Services and workers:** process messages or perform background tasks. See [Create Custom Services](./services/create_custom_services.md) and [Create Custom Workers](https://docs.autopi.io/cloud/device_management/services/create-custom-workers/).
-* **Hooks:** receive, modify, filter, and return data within a service workflow. See [Creating Custom Hooks](https://docs.autopi.io/cloud/device_management/services/create-custom-services/).
-* **Triggers:** react to data conditions, such as a speed threshold or a changed value. See [Triggers](https://docs.autopi.io/cloud/device_management/services/create-custom-triggers/).
-* **Returners:** send the result of a workflow to the cloud or another destination. See [Create Custom Returners](https://docs.autopi.io/cloud/device_management/services/create-custom-returners/).
+* **Services and workers:** process messages or perform background tasks. See [Create Custom Services](./services/create_custom_services.md) and [Create Custom Workers](/cloud/device_management/services/create-custom-workers/).
+* **Hooks:** receive, modify, filter, and return data within a service workflow. See [Creating Custom Hooks](/cloud/device_management/services/create-custom-services/).
+* **Triggers:** react to data conditions, such as a speed threshold or a changed value. See [Triggers](/cloud/device_management/services/create-custom-triggers/).
+* **Returners:** send the result of a workflow to the cloud or another destination. See [Create Custom Returners](/cloud/device_management/services/create-custom-returners/).
 * **Terminal and jobs:** call an Execution module directly by using its `module.function` name. 
 
 ---
@@ -331,7 +331,7 @@ For example, a reactor action can call `$salt["file.mkdir"](path)` or use `$cont
 
 ## Manager context reference
 
-Each manager adds its configuration under `context["settings"]` and registers its hooks, workers, and reactors from the service settings. For more information about configuring services, see the [Services guide](https://docs.autopi.io/cloud/device_management/services/). Worker state can include `state`, `state_reason`, `loop_count`, `first_run_at`, and `last_run_at`.
+Each manager adds its configuration under `context["settings"]` and registers its hooks, workers, and reactors from the service settings. For more information about configuring services, see the [Services guide](/cloud/device_management/services/). Worker state can include `state`, `state_reason`, `loop_count`, `first_run_at`, and `last_run_at`.
 
 The following tables list the manager-specific keys available before the manager performs any work. Managers marked as empty add their keys at runtime.
 

@@ -20,11 +20,11 @@ This guide shows you how to manage and view your fleet vehicles using the Vehicl
 The filter panel, located between the world map and the vehicle list, helps you quickly find specific vehicles and gain clearer visibility into your fleet. Use filters to narrow down vehicles by various criteria.
 
 **Available filters:**
-- **Open [Alerts](https://docs.autopi.io/cloud/fleet_management/vehicles/vehicle-details/#alerts)** — display only vehicles with active alerts requiring attention.
+- **Open [Alerts](/cloud/fleet_management/vehicles/vehicle-details/#alerts)** — display only vehicles with active alerts requiring attention.
 - **Last Communication** — filter by when the vehicle last communicated with the system (e.g., last 15 minutes, last 1 hour, today, last 30 days, etc.).
-- **[Fleet State](https://docs.autopi.io/cloud/fleet_management/configurations/vehicle-states/)** — show vehicles filtered by their fleet assignment state. 
-- **[Vehicle State](https://docs.autopi.io/cloud/fleet_management/configurations/vehicle-states/)** — filter by operational status (active, inactive, maintenance, etc.). 
-- **[Location](https://docs.autopi.io/cloud/fleet_management/locations/)** — filter vehicles by assigned location. 
+- **[Fleet State](/cloud/fleet_management/configurations/vehicle-states/)** — show vehicles filtered by their fleet assignment state. 
+- **[Vehicle State](/cloud/fleet_management/configurations/vehicle-states/)** — filter by operational status (active, inactive, maintenance, etc.). 
+- **[Location](/cloud/fleet_management/locations/)** — filter vehicles by assigned location. 
 - **[Groups](/cloud/fleet_management/vehicles/fleet-groups/)** — display vehicles belonging to specific groups. 
 - **Connections** — filter by device connection name. 
 - **Assigned Drivers** — show vehicles filtered by assigned driver. 
@@ -48,13 +48,13 @@ The vehicle list displays comprehensive information about each vehicle, includin
 **Available columns:**
 
 - **Status** — current operational status of the vehicle (online, offline).
-- **Open [Alerts](https://docs.autopi.io/cloud/fleet_management/vehicles/vehicle-details/#alerts)** — number of active alerts requiring attention for the vehicle.
+- **Open [Alerts](/cloud/fleet_management/vehicles/vehicle-details/#alerts)** — number of active alerts requiring attention for the vehicle.
 - **Last Communication** — timestamp of the most recent communication from the device.
-- **[Vehicle State](https://docs.autopi.io/cloud/fleet_management/configurations/vehicle-states/)** — operational state (active, inactive, maintenance, etc.).
- **[Fleet State](https://docs.autopi.io/cloud/fleet_management/configurations/vehicle-states/)** — fleet state (rental, service). 
-- **[Groups](https://docs.autopi.io/cloud/fleet_management/vehicles/fleet-groups/)** — vehicle group assignments.
-- **[Locations](https://docs.autopi.io/cloud/fleet_management/locations/)** — assigned location(s) for the vehicle.
-- **[Geofences](https://docs.autopi.io/cloud/fleet_management/vehicles/fleet-geofences/)** — geofence zone assignments.
+- **[Vehicle State](/cloud/fleet_management/configurations/vehicle-states/)** — operational state (active, inactive, maintenance, etc.).
+ **[Fleet State](/cloud/fleet_management/configurations/vehicle-states/)** — fleet state (rental, service). 
+- **[Groups](/cloud/fleet_management/vehicles/fleet-groups/)** — vehicle group assignments.
+- **[Locations](/cloud/fleet_management/locations/)** — assigned location(s) for the vehicle.
+- **[Geofences](/cloud/fleet_management/vehicles/fleet-geofences/)** — geofence zone assignments.
 - **License Plate** — vehicle registration plate number.
 - **Connections** — device connection status and type.
 - **Make** — vehicle manufacturer.
@@ -110,7 +110,7 @@ Each vehicle in the list has an **Actions** menu (three dots) with quick access 
 ---
 
 **Accessing full vehicle details:**
-Click anywhere on a vehicle row to open the [Vehicle Details page](https://docs.autopi.io/cloud/fleet_management/vehicles/vehicle-details/), where you can view comprehensive information and manage all aspects of the vehicle.
+Click anywhere on a vehicle row to open the [Vehicle Details page](/cloud/fleet_management/vehicles/vehicle-details/), where you can view comprehensive information and manage all aspects of the vehicle.
 
 :::info
 **Vehicle Details Page**
@@ -122,5 +122,5 @@ From the Vehicle Details page, you have access to:
 - **Diagnostics** — Review diagnostic error codes and vehicle health status
 - **Edit Vehicle** — Update all vehicle settings and configurations
 
-Learn more about the Vehicle Details page: [Vehicle Details Guide](https://docs.autopi.io/cloud/fleet_management/vehicles/vehicle-details/)
+Learn more about the Vehicle Details page: [Vehicle Details Guide](/cloud/fleet_management/vehicles/vehicle-details/)
 :::

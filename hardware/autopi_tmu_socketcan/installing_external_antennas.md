@@ -1,6 +1,6 @@
-# Install External Antennas
+# TMU SocketCAN External Antennas
 
-> Please read the whole guide in order to have a good understanding of how all the components fit together. You need to be careful not to tear or damange...
+> Step-by-step guide to installing external 4G/LTE and GPS antennas on the AutoPi TMU SocketCAN device for stronger signal quality.
 
 :::caution Before proceeding with the upgrade
 Please read the **whole guide** in order to have a good understanding of how all the components fit together.

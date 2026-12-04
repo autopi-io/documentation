@@ -1,6 +1,6 @@
-# Introduction
+# AutoPi Dongle Gen 3 (Legacy)
 
-> This section has a few guides written out that are specifically for third generation (TMU) devices. Some of the knowledge may be transferrable...
+> Hardware reference for the legacy AutoPi Dongle Gen 3, covering OBD-II pinouts, external antenna installation, and DIY setup guides.
 
 This section has a few guides written out that are specifically for third generation (TMU) devices.
 Some of the knowledge may be transferrable to second generation devices.

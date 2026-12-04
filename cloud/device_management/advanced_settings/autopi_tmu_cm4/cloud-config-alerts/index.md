@@ -1,4 +1,4 @@
-# Alerts
+# Alerts Advanced Settings
 
 > Reference for AutoPi TMU CM4 Alerts advanced settings in AutoPi Cloud, detailing configuration options, data types, and default values.
 

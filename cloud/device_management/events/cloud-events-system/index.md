@@ -1,4 +1,4 @@
-# System
+# System Events
 
 > System events relate to the running system of the device. These events apply depending on which peripherals are installed inside the dongle.
 

@@ -1,4 +1,4 @@
-# Introduction
+# AutoPi Core Services
 
 > This guide provides a comprehensive reference for the services running on your AutoPi device. Understand how services are structured and configured.
 
@@ -25,20 +25,20 @@ The following services are available by device type:
 
 | Service | Description | Available On | Core Specs |
 |:---:|:---:|:---:|:---:|
-| `acc_manager` | Manages the accelerometer hardware and provides access to motion and orientation data. | AutoPi TMU CM4, AutoPi CAN-FD Pro | [acc_manager](https://docs.autopi.io/core/services/core-services-acc-manager/) |
-| `audio_manager` | Controls audio output on the device, such as playing sounds or alerts. | AutoPi TMU CM4, AutoPi CAN-FD Pro | [audio_manager](https://docs.autopi.io/core/services/core-services-audio-manager/) |
-| `cloud_manager` | Handles buffering of data, and sending data in batches to the cloud server. | AutoPi TMU CM4, AutoPi CAN-FD Pro | [cloud_manager](https://docs.autopi.io/core/services/core-services-cloud-manager/) |
-| `modem_manager` | Manages the cellular modem, including connectivity, signal monitoring, and data sessions. | AutoPi TMU CM4, AutoPi CAN-FD Pro | [modem_manager](https://docs.autopi.io/core/services/core-services-modem-manager/) |
-| `event_reactor` | Listens for internal events fired by other services and triggers configured reactions in response. | AutoPi TMU CM4, AutoPi CAN-FD Pro | [event_reactor](https://docs.autopi.io/core/services/core-services-event-reactor/) |
-| `obd_manager` | Communicates directly with the STN chip to query vehicle data over the OBD-II interface. | AutoPi TMU CM4 | [obd_manager](https://docs.autopi.io/core/services/core-services-obd-manager/) |
-| `spm_manager` | Interfaces with the Smart Power Manager (SPM) to handle power states and wake-up logic. | AutoPi TMU CM4, AutoPi CAN-FD Pro | [spm_manager](https://docs.autopi.io/core/services/core-services-spm-manager/) |
-| `gnss_manager` | Manages the GNSS/GPS module and provides location and positioning data. | AutoPi TMU CM4, AutoPi CAN-FD Pro | [gnss_manager](https://docs.autopi.io/core/services/core-services-gnss-manager/) |
-| `crypto_manager` | Controls and holds the connection to the secure element. | AutoPi TMU CM4, AutoPi CAN-FD Pro | [crypto_manager](https://docs.autopi.io/core/services/core-services-crypto-manager/) |
-| `can0_manager` | Handles communication to and from the vehicle via the SocketCAN `channel_1` interface. | AutoPi CAN-FD Pro | [can_manager](https://docs.autopi.io/core/services/core-services-can-manager/) |
-| `can1_manager` | Handles communication to and from the vehicle via the SocketCAN `channel_2` interface.  | AutoPi CAN-FD Pro | [can_manager](https://docs.autopi.io/core/services/core-services-can-manager/) |
-| `disk_housekeeper` | Performs file deletion to avoid the disks running full. | AutoPi CAN-FD Pro | [disk_housekeeper](https://docs.autopi.io/core/commands/core-commands-disk-housekeeper/) |
+| `acc_manager` | Manages the accelerometer hardware and provides access to motion and orientation data. | AutoPi TMU CM4, AutoPi CAN-FD Pro | [acc_manager](/core/services/core-services-acc-manager/) |
+| `audio_manager` | Controls audio output on the device, such as playing sounds or alerts. | AutoPi TMU CM4, AutoPi CAN-FD Pro | [audio_manager](/core/services/core-services-audio-manager/) |
+| `cloud_manager` | Handles buffering of data, and sending data in batches to the cloud server. | AutoPi TMU CM4, AutoPi CAN-FD Pro | [cloud_manager](/core/services/core-services-cloud-manager/) |
+| `modem_manager` | Manages the cellular modem, including connectivity, signal monitoring, and data sessions. | AutoPi TMU CM4, AutoPi CAN-FD Pro | [modem_manager](/core/services/core-services-modem-manager/) |
+| `event_reactor` | Listens for internal events fired by other services and triggers configured reactions in response. | AutoPi TMU CM4, AutoPi CAN-FD Pro | [event_reactor](/core/services/core-services-event-reactor/) |
+| `obd_manager` | Communicates directly with the STN chip to query vehicle data over the OBD-II interface. | AutoPi TMU CM4 | [obd_manager](/core/services/core-services-obd-manager/) |
+| `spm_manager` | Interfaces with the Smart Power Manager (SPM) to handle power states and wake-up logic. | AutoPi TMU CM4, AutoPi CAN-FD Pro | [spm_manager](/core/services/core-services-spm-manager/) |
+| `gnss_manager` | Manages the GNSS/GPS module and provides location and positioning data. | AutoPi TMU CM4, AutoPi CAN-FD Pro | [gnss_manager](/core/services/core-services-gnss-manager/) |
+| `crypto_manager` | Controls and holds the connection to the secure element. | AutoPi TMU CM4, AutoPi CAN-FD Pro | [crypto_manager](/core/services/core-services-crypto-manager/) |
+| `can0_manager` | Handles communication to and from the vehicle via the SocketCAN `channel_1` interface. | AutoPi CAN-FD Pro | [can_manager](/core/services/core-services-can-manager/) |
+| `can1_manager` | Handles communication to and from the vehicle via the SocketCAN `channel_2` interface.  | AutoPi CAN-FD Pro | [can_manager](/core/services/core-services-can-manager/) |
+| `disk_housekeeper` | Performs file deletion to avoid the disks running full. | AutoPi CAN-FD Pro | [disk_housekeeper](/core/commands/core-commands-disk-housekeeper/) |
 
-In addition to these built-in services, it is also possible to create fully custom services that run alongside the defaults on device boot, you can read more here: [Create Custom Service](https://docs.autopi.io/cloud/device_management/services/create-custom-services/). Custom services support PIP package requirements, giving you the flexibility to integrate third-party Python libraries as needed.
+In addition to these built-in services, it is also possible to create fully custom services that run alongside the defaults on device boot, you can read more here: [Create Custom Service](/cloud/device_management/services/create-custom-services/). Custom services support PIP package requirements, giving you the flexibility to integrate third-party Python libraries as needed.
 
 ---
 
@@ -123,8 +123,8 @@ Steps to create a custom hook:
 * Hooks are ideal for data validation, transformation, or conditional processing within the workflow.
 
 We have a guides on how to create a custom returners and triggers to fit into your use case, check them out: 
-* [Create Custom Returners](https://docs.autopi.io/cloud/device_management/services/create-custom-returners/)
-* [Create Custom Trigger](https://docs.autopi.io/cloud/device_management/services/create-custom-triggers/).
+* [Create Custom Returners](/cloud/device_management/services/create-custom-returners/)
+* [Create Custom Trigger](/cloud/device_management/services/create-custom-triggers/).
 
 ### Settings
 
@@ -155,9 +155,9 @@ Each step in a workflow has a defined area of responsibility:
 | Step | Description | Example |
 | ------ | ------ | ------ |
 | _`validator`_ | Validates the request and decide whether or not to proceed to the handler. | - |
-| __`handler`__ | Produces a result typically by interacting with an external device or system. | [See](https://docs.autopi.io/core/services/core-services-obd-manager/#handlers) |
-| _`converter`_ | Converts the result returned from the handler into a more usable format. | [See](https://docs.autopi.io/core/services/core-services-obd-manager/#converters) |
-| _`trigger`_ | Decides whether to trigger an event based on the result. | [See](https://docs.autopi.io/core/services/core-services-obd-manager/#triggers) |
-| _`filter`_ | Filters out result if insignificant. | [See](https://docs.autopi.io/core/services/core-services-obd-manager/#filters) |
-| _`enricher`_ | Enriches result with additional information. Could for example be calculations. | [See](https://docs.autopi.io/core/services/core-services-acc-manager/#enrichers) |
-| _`returner`_ | Returns the final result to an external system or service. | [See](https://docs.autopi.io/core/returners/) |
+| __`handler`__ | Produces a result typically by interacting with an external device or system. | [See](/core/services/core-services-obd-manager/#handlers) |
+| _`converter`_ | Converts the result returned from the handler into a more usable format. | [See](/core/services/core-services-obd-manager/#converters) |
+| _`trigger`_ | Decides whether to trigger an event based on the result. | [See](/core/services/core-services-obd-manager/#triggers) |
+| _`filter`_ | Filters out result if insignificant. | [See](/core/services/core-services-obd-manager/#filters) |
+| _`enricher`_ | Enriches result with additional information. Could for example be calculations. | [See](/core/services/core-services-acc-manager/#enrichers) |
+| _`returner`_ | Returns the final result to an external system or service. | [See](/core/returners/) |

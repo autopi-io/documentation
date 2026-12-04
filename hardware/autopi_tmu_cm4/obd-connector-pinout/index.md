@@ -1,4 +1,4 @@
-# OBD Connector Pinout
+# AutoPi TMU CM4 OBD Connector Pinout
 
 > This is an image of the OBD connector pinout. It is valid for the AutoPi TMU CM4 editions generations of the AutoPi. Learn how to configure and use OBD...
 

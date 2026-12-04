@@ -1,4 +1,4 @@
-# Bluetooth
+# Bluetooth Core Commands
 
 > AutoPi Core Bluetooth commands reference covering bluetooth.help, bluetooth.scan with parameters and usage examples for managing your AutoPi device.
 

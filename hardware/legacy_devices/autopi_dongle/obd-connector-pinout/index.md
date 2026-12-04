@@ -1,6 +1,6 @@
-# OBD Connector Pinout
+# AutoPi Gen 2 OBD Connector Pinout
 
-> This is an image of the OBD connector pinout. It is valid for all generations of the AutoPi. In case you have any questions.
+> OBD-II connector pinout diagram and signal reference for the legacy AutoPi Dongle Gen 2 hardware, including power and CAN pins.
 
 This is an image of the OBD connector pinout. It is valid for all generations of the [AutoPi](https://www.autopi.io).
 

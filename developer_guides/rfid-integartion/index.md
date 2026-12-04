@@ -82,7 +82,7 @@ The core service for RFID handling is rfid_manager. It becomes available under S
 
 ![RFID_manager in Services](/img/guides/rfid_reader/rfid_manager_services.png)
 
-You can extend this service with workers, reactors, hooks, and custom settings. For full command coverage, see [RFID Manager documentation](https://docs.autopi.io/core/services/core-services-rfid-manager/).
+You can extend this service with workers, reactors, hooks, and custom settings. For full command coverage, see [RFID Manager documentation](/core/services/core-services-rfid-manager/).
 
 ---
 
@@ -181,7 +181,7 @@ You can also assign drivers to vehicles directly from this page. Also each vehic
 
 ## RFID Events
 
-Each card scan generates system events that you can review under [System Events](https://docs.autopi.io/cloud/device_management/events/cloud-events-system/#rfid-events).
+Each card scan generates system events that you can review under [System Events](/cloud/device_management/events/cloud-events-system/#rfid-events).
 
 Event topics:
 - `system/rfid/<rfid_token>/read`: a new RFID token was read.
@@ -200,8 +200,8 @@ Example from the Events tab in AutoPi Cloud:
 
 * If your account does not include one or more RFID features shown in this guide and you would like to enable them, please contact AutoPi [support@autopi.io](mailto:support@autopi.io).
 * If you need assistance selecting a compatible RFID reader, contact AutoPi support for recommendations on tested and supported RFID hardware.
-* You can create custom triggers based on RFID events. For example, when a token is rejected, AutoPi can automatically trigger actions such as sending an email notification, logging the event, activating an alert, or notifying a fleet administrator. This allows you to immediately detect and respond to unauthorized access attempts. Read more about custom triggers in this guide: [Custom Triggers](https://docs.autopi.io/cloud/device_management/a-guide-to-triggers/). 
-* Use the AutoPi template feature to save RFID-related configurations and quickly apply them to new devices across your fleet. This simplifies deployment and ensures consistent configuration management. Read more in this guide: [Templates](https://docs.autopi.io/cloud/device_management/templates/). 
+* You can create custom triggers based on RFID events. For example, when a token is rejected, AutoPi can automatically trigger actions such as sending an email notification, logging the event, activating an alert, or notifying a fleet administrator. This allows you to immediately detect and respond to unauthorized access attempts. Read more about custom triggers in this guide: [Custom Triggers](/cloud/device_management/a-guide-to-triggers/). 
+* Use the AutoPi template feature to save RFID-related configurations and quickly apply them to new devices across your fleet. This simplifies deployment and ensures consistent configuration management. Read more in this guide: [Templates](/cloud/device_management/templates/). 
 
 **Benefits of Using RFID Readers with AutoPi Devices**
 

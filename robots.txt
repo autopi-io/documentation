@@ -1,0 +1,26 @@
+User-agent: *
+Allow: /
+Disallow: /search/
+
+# Explicitly welcome AI search and indexing crawlers
+User-agent: GPTBot
+Allow: /
+Disallow: /search/
+
+User-agent: OAI-SearchBot
+Allow: /
+Disallow: /search/
+
+User-agent: ClaudeBot
+Allow: /
+Disallow: /search/
+
+User-agent: PerplexityBot
+Allow: /
+Disallow: /search/
+
+User-agent: Google-Extended
+Allow: /
+Disallow: /search/
+
+Sitemap: https://docs.autopi.io/sitemap.xml

@@ -1,4 +1,4 @@
-# Create Loggers
+# Create Loggers on AutoPi Mini
 
 > This guide will walk you through creating and configuring loggers for your AutoPi Mini device. Logging is a core feature that allows you...
 
@@ -17,7 +17,7 @@ This guide will walk you through creating and configuring loggers for your AutoP
 ## Default Set of Mini Loggers
 To ensure your AutoPi mini device works right out of the box, we preconfigure it with a set of commonly used loggers based on the most frequently requested data from our users. These default loggers are automatically installed on your device before delivery.
 
-During the device registration process (covered in Step 2: Registration of the device of [Getting started guide](https://docs.autopi.io/getting_started/autopi_mini/#2-register-your-device)), you’ll be asked to enter your vehicle’s make, model, year, and type. **Vehicle types** include: Internal Combustion Engine (ICE), Battery Electric Vehicle (BEV), Plug-in Hybrid Electric Vehicle (PHEV) or Hybrid Electric Vehicle (HEV).
+During the device registration process (covered in Step 2: Registration of the device of [Getting started guide](/getting_started/autopi_mini/#2-register-your-device)), you’ll be asked to enter your vehicle’s make, model, year, and type. **Vehicle types** include: Internal Combustion Engine (ICE), Battery Electric Vehicle (BEV), Plug-in Hybrid Electric Vehicle (PHEV) or Hybrid Electric Vehicle (HEV).
 
 Once you select your vehicle type, the system automatically adjusts the logger configuration to better match your vehicle’s requirements. Any loggers that are updated during this process will be marked with a "modified" status. After the changes are successfully applied to your device, this status will disappear.
 
@@ -152,7 +152,7 @@ To create a new widget:
 
 ![Add a Widget](/img/getting_started/autopi_mini/create_mini_loggers/add_new_widget.png)
 
-> **Note:** For a more detailed explanation of widget configuration, see this guide: [Configure the widget settings](https://docs.autopi.io/cloud/fleet_management/configurations/dashboards/#step-2-add-widgets-to-the-shared-dashboard).
+> **Note:** For a more detailed explanation of widget configuration, see this guide: [Configure the widget settings](/cloud/fleet_management/configurations/dashboards/#step-2-add-widgets-to-the-shared-dashboard).
 
 > **Note:** When choosing the **Field**, the list only shows data that has already been received from the device. If the logger you are looking for is not in the list, the device may not be reading it. In this case, go to **Loggers**, enable the logger, or update its settings.
 

@@ -1,6 +1,6 @@
 # Installing 3-in-1 External Antennas
 
-> Please read the whole guide in order to have a good understanding of how all the components fit together. You need to be careful not to tear or damange...
+> Learn how to install external 4G/LTE, GNSS, and Wi-Fi antennas on your AutoPi TMU CM4 device for improved cellular and GPS reception.
 
 ---
 

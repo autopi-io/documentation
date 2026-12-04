@@ -76,13 +76,13 @@ ssh pi@192.168.1.50
 ---
 
 ## Connect Using Tailscale
-You can also use Tailscale for secure remote access to your AutoPi device from anywhere. If you want to read about the whole setup, check out this guide: [How to connect to Tailscale on your Autopi device](https://docs.autopi.io/developer_guides/how_to_connect_to_tailscale/)
+You can also use Tailscale for secure remote access to your AutoPi device from anywhere. If you want to read about the whole setup, check out this guide: [How to connect to Tailscale on your Autopi device](/developer_guides/how_to_connect_to_tailscale/)
 
 ### Setup Steps:
 * Open Advanced Settings on your device.
 * Navigate to Tailscale.
 * Enable Tailscale and provide your Auth Key.
-* For a full setup guide, refer to the [Tailscale documentation](https://docs.autopi.io/developer_guides/how_to_connect_to_tailscale/#2-create-a-tailnet). 
+* For a full setup guide, refer to the [Tailscale documentation](/developer_guides/how_to_connect_to_tailscale/#2-create-a-tailnet). 
 * Once configured, connect using the device’s Tailscale IP address.
 
 ![Tailscale Advanced Settings](/img/guides/ssh_access/advanced_tailscale.png)
@@ -95,7 +95,7 @@ ssh pi@tailscale_IP
 ---
 
 ## Connect Using WireGuard
-If you operate your own VPN server, you can connect to the device using WireGuard. You can read more about specific settings here: [Wireguard settings](https://docs.autopi.io/cloud/device_management/advanced_settings/autopi_tmu_cm4/cloud-config-wireguard/)
+If you operate your own VPN server, you can connect to the device using WireGuard. You can read more about specific settings here: [Wireguard settings](/cloud/device_management/advanced_settings/autopi_tmu_cm4/cloud-config-wireguard/)
 
 ### Setup Steps:
 * Navigate to Device → Advanced Settings.
@@ -117,7 +117,7 @@ Example command:
 scp pi@192.168.0.100:/opt/autopi/can0/log.csv ~/Downloads
 ```
 
-For more details, see the guide: [Accessing files via SFTP/SCP on AutoPi](https://docs.autopi.io/getting_started/autopi_canfd_pro/accessing-files-via-sftp-on-autopi/#option-2-connect-via-command-line-scp)
+For more details, see the guide: [Accessing files via SFTP/SCP on AutoPi](/getting_started/autopi_canfd_pro/accessing-files-via-sftp-on-autopi/#option-2-connect-via-command-line-scp)
 
 ---
 
@@ -130,7 +130,7 @@ Example of `power.status` command:
 autopi power.status
 ```
 
-If you want to learn more about different commands you can use, check out this part of AutoPi documentation: [Commands](https://docs.autopi.io/core/commands/).
+If you want to learn more about different commands you can use, check out this part of AutoPi documentation: [Commands](/core/commands/).
 
 Running commands through SSH can be useful for:
 * Local development.

@@ -267,7 +267,7 @@ Here are some examples on how to use actions:
     * Payload: optional and custom based on the IFTTT applet.  
 
 :::tip
-Like all AutoPi's cloud functionality, triggers can be managed programmatically through the AutoPi REST API, here is how to start: [REST API](https://docs.autopi.io/getting_started/api/). For more information you can also check out this documentation: [API Automation](https://api.autopi.io/#/automation). 
+Like all AutoPi's cloud functionality, triggers can be managed programmatically through the AutoPi REST API, here is how to start: [REST API](/getting_started/api/). For more information you can also check out this documentation: [API Automation](https://api.autopi.io/#/automation). 
 :::
 
 ---

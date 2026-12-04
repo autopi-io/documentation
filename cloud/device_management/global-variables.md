@@ -7,12 +7,12 @@
 The Global Variables feature allows Account Administrators to define custom values that can be reused across templates. This makes it easy to apply consistent configurations (e.g. stream IDs, API keys, etc.) without having to manually update templates for each device.
 
 :::note
-This section is only available for users with **Account Administrator** permissions. You can read more at this guide about the different permissions on AutoPi Cloud: [Accounts permissions](https://docs.autopi.io/cloud/accounts/). 
+This section is only available for users with **Account Administrator** permissions. You can read more at this guide about the different permissions on AutoPi Cloud: [Accounts permissions](/cloud/accounts/). 
 :::
 ---
 
 ## What are Global Variables?  
-Global Variables are reusable key-value pairs that can be inserted into templates. They function as **keyword replacements**, allowing you to dynamically apply values when templates are used. You can also read more about Templates functionality in this guide: [Templates](https://docs.autopi.io/cloud/device_management/templates/). 
+Global Variables are reusable key-value pairs that can be inserted into templates. They function as **keyword replacements**, allowing you to dynamically apply values when templates are used. You can also read more about Templates functionality in this guide: [Templates](/cloud/device_management/templates/). 
 
 For example:  
 - An `API_KEY` for an external service, can be stored as a global variable and automatically applied across devices.  
@@ -67,7 +67,7 @@ This ensures flexibility when some devices require unique values.
 
 Global variables (and any device-level overrides) are **automatically injected as environment variables** when deploying Docker containers to a device. This means your containerized applications can access them directly at runtime without any extra configuration.  
 
-For more details on deploying Docker containers to your AutoPi device, see the [Setting Up Docker on Your Device](https://docs.autopi.io/developer_guides/setting-up-docker/) guide.  
+For more details on deploying Docker containers to your AutoPi device, see the [Setting Up Docker on Your Device](/developer_guides/setting-up-docker/) guide.  
 
 ### Best Practices  
 

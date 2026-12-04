@@ -22,7 +22,7 @@ While cloud-based workflows are ideal for reliable fleet management and final de
 
 Make sure you have the following:
 
-* SSH access to the device, see: [How to SSH to Your Device](https://docs.autopi.io/developer_guides/how-to-ssh-to-your-device/).
+* SSH access to the device, see: [How to SSH to Your Device](/developer_guides/how-to-ssh-to-your-device/).
 * A local development environment (recommended).
 * Basic familiarity with AutoPi modules and Salt structure.
 
@@ -48,10 +48,10 @@ This is the fastest setup for small fixes or quick validation.
 You can connect to your AutoPi device in several ways, depending on your setup:
 
 * Connect Screen and Keyboard to Device. 
-* Connect to the device hotspot: [Connect to the hotspot of your AutoPi device](https://docs.autopi.io/developer_guides/how-to-ssh-to-your-device/#step-1-connect-to-the-hotspot).
-* Connect through your local Wi-Fi network: [Connect through your home Wi-Fi to AutoPi device](https://docs.autopi.io/developer_guides/how-to-ssh-to-your-device/#connect-through-your-home-wi-fi).
-* Connect using Tailscale: [Connect to Tailscale on your AutoPi device](https://docs.autopi.io/developer_guides/how_to_connect_to_tailscale/).
-* Connect using WireGuard: [Connect to WireGuard on your AutoPi device](https://docs.autopi.io/developer_guides/how-to-ssh-to-your-device/#connect-using-wireguard).
+* Connect to the device hotspot: [Connect to the hotspot of your AutoPi device](/developer_guides/how-to-ssh-to-your-device/#step-1-connect-to-the-hotspot).
+* Connect through your local Wi-Fi network: [Connect through your home Wi-Fi to AutoPi device](/developer_guides/how-to-ssh-to-your-device/#connect-through-your-home-wi-fi).
+* Connect using Tailscale: [Connect to Tailscale on your AutoPi device](/developer_guides/how_to_connect_to_tailscale/).
+* Connect using WireGuard: [Connect to WireGuard on your AutoPi device](/developer_guides/how-to-ssh-to-your-device/#connect-using-wireguard).
 
 **Steps for development through SSH:**
 
@@ -112,7 +112,7 @@ You can extend this script to sync multiple files and run a smoke test command a
 * Use `autopi saltutil.refresh_modules` for faster reloads when changing simple module code.
 * Use `autopi minionutil.restart` when behavior is inconsistent or when changing deeper dependencies.
 
-If you are unsure, restart the minion service for a clean reload. You can also read more here: [Minionutil Commands](https://docs.autopi.io/core/commands/core-commands-minionutil/).
+If you are unsure, restart the minion service for a clean reload. You can also read more here: [Minionutil Commands](/core/commands/core-commands-minionutil/).
 
 **Common pitfalls:**
 1.  * **Issue:** Local changes disappear after cloud sync.

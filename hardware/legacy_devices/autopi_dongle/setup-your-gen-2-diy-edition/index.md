@@ -1,6 +1,6 @@
 # Setup Your Gen 2 DiY Edition
 
-> Congratulations on your AutoPi Device, DiY Edition! We're sure that you have some great plans on how to use the device to your liking, but of course.
+> Step-by-step hardware assembly guide for setting up the legacy AutoPi Gen 2 DIY Edition with your Raspberry Pi Zero board.
 
 Congratulations on your [AutoPi](https://www.autopi.io) Device, DiY Edition! We're sure that you have some great plans on how to use
 the device to your liking, but of course, first, you need to set it up. This is a guide that shows the

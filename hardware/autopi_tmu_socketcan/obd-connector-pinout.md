@@ -1,4 +1,4 @@
-# OBD Connector Pinout
+# TMU SocketCAN OBD Connector Pinout
 
 > This is an image of the OBD connector pinout. It is valid for the AutoPi TMU SocketCAN versions of the AutoPi. Learn how to configure and use OBD...
 

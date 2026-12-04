@@ -1,6 +1,6 @@
-# Device Dimensions
+# TMU SocketCAN Device Dimensions
 
-> Learn how to configure and use Device Dimensions with AutoPi devices and AutoPi Cloud in the official AutoPi hardware, Cloud, and Core documentation.
+> Physical enclosure dimensions and mechanical measurements for the AutoPi TMU SocketCAN device to help plan vehicle installation.
 
 ![Device dimensions](/img/hardware/autopi_tmu_socketcan/device_dimensions/device_dimensions_4.png)
 

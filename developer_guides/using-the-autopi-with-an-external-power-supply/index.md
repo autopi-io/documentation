@@ -49,12 +49,12 @@ A variable power supply is recommended so that you can simulate engine stopped v
 
 ## Useful Commands
 
-You can run AutoPi Core commands either locally on the device or over SSH, read more here: [How to SSH to Your Device](https://docs.autopi.io/developer_guides/how-to-ssh-to-your-device/).
+You can run AutoPi Core commands either locally on the device or over SSH, read more here: [How to SSH to Your Device](/developer_guides/how-to-ssh-to-your-device/).
 
 * Local terminal format: `power.status`.
 * SSH format: `autopi power.status`.
 
-The `autopi` prefix works for all AutoPi Core commands. See the [commands documentation](https://docs.autopi.io/core/commands/) for a full reference.
+The `autopi` prefix works for all AutoPi Core commands. See the [commands documentation](/core/commands/) for a full reference.
 
 ### Sleep Timer Commands
 
@@ -63,7 +63,7 @@ Sleep timers are power-management timers that can put the AutoPi into sleep mode
 * To inspect sleep timers, run `power.sleep_timer`.
 * To clear all timers, run `power.sleep_timer clear=*`.
 
-Read more in [Power Sleep Timer Commands](https://docs.autopi.io/core/commands/core-commands-power/#powersleep_timer) and the [Sleep Timers Guide](https://docs.autopi.io/core/power_management/core-power-sleep-timers/).
+Read more in [Power Sleep Timer Commands](/core/commands/core-commands-power/#powersleep_timer) and the [Sleep Timers Guide](/core/power_management/core-power-sleep-timers/).
 
 ## Recommended Cable
 

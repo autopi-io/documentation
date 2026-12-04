@@ -1,6 +1,6 @@
-# Install External Antennas
+# TMU CAN-FD External Antennas
 
-> Please read the whole guide in order to have a good understanding of how all the components fit together. You need to be careful not to tear or damange...
+> Step-by-step instructions for installing external 4G/LTE and GPS antennas on the legacy AutoPi TMU CAN-FD hardware enclosure.
 
 :::caution Before proceeding with the upgrade
 Please read the **whole guide** in order to have a good understanding of how all the components fit together.

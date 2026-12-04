@@ -1,4 +1,4 @@
-# Cloud
+# Cloud Core Commands
 
 > AutoPi Core Cloud commands reference covering cloud.cache, cloud.help, cloud.manage, cloud.status with parameters and usage examples for managing...
 

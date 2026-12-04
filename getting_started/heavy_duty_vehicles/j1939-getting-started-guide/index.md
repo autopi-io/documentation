@@ -1,4 +1,4 @@
-# Getting Started
+# Heavy Duty J1939 Getting Started
 
 > This guide will show how to retrieve data from a vehicle supporting the J1939 protocol. To read more background information about J1939 please see...
 

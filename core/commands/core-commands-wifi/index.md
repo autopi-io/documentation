@@ -1,4 +1,4 @@
-# Wifi
+# Wi-Fi Core Commands
 
 > AutoPi Core Wifi commands reference covering wifi.help, wifi.scan, wifi.status with parameters and usage examples for managing your AutoPi device.
 

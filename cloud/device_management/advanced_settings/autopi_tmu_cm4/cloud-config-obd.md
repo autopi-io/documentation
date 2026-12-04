@@ -1,4 +1,4 @@
-# Obd
+# OBD Advanced Settings
 
 > Configure AutoPi TMU CM4 Obd advanced settings in AutoPi Cloud, including Advanced, Can Database, Elm327 Proxy parameters, data types, and default values.
 

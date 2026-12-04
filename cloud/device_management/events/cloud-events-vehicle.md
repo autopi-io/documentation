@@ -1,4 +1,4 @@
-# Vehicle
+# Vehicle Events
 
 > These events are calculated from the voltage level measured via the OBD-II connector and are fired by the trigger batteryevent in the Obd Manager.
 

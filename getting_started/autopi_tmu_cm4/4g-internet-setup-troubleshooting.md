@@ -1,4 +1,4 @@
-# 4G Internet Setup Troubleshooting
+# TMU CM4 4G Setup Troubleshooting
 
 > If your AutoPi device is unable to connect to the internet, this guide provides a systematic troubleshooting approach to diagnose and resolve common 4G...
 
@@ -22,7 +22,7 @@ By following this guide, you will:
 
 ## Prerequisites
 
-Before starting, complete the initial [setup guide](https://docs.autopi.io/getting_started/autopi_tmu_cm4/).
+Before starting, complete the initial [setup guide](/getting_started/autopi_tmu_cm4/).
 
 :::tip Need Support?
 If you need assistance after following these steps, contact support@autopi.io and include all command outputs and logs collected during troubleshooting.
@@ -163,7 +163,7 @@ modem.connection execute AT#FWSWITCH=40,1
 Restart the device and verify again.
 
 :::tip
-For additional modem commands and examples, see [Core Commands - Modem](https://docs.autopi.io/core/commands/core-commands-modem/).
+For additional modem commands and examples, see [Core Commands - Modem](/core/commands/core-commands-modem/).
 :::
 
 ---
@@ -309,7 +309,7 @@ Then re-run ping and curl.
 
 ## Collect Logs for Support
 
-If the issue persists, collect diagnostic logs before opening a support request. Follow this guide to export relevant logs: [AutoPi Logs Guide](https://docs.autopi.io/developer_guides/autopi-logs/)
+If the issue persists, collect diagnostic logs before opening a support request. Follow this guide to export relevant logs: [AutoPi Logs Guide](/developer_guides/autopi-logs/)
 
 ## Summary
 
@@ -322,5 +322,5 @@ At this point, you should have verified:
 5. MTU tuning and DNS/cloud connectivity tests.
 
 :::note
-**When Opening a Support Case** - include the complete output from all commands run in this guide, along with the diagnostic logs collected using the [AutoPi Logs Guide](https://docs.autopi.io/developer_guides/autopi-logs/). This will help our support team diagnose the issue more quickly.
+**When Opening a Support Case** - include the complete output from all commands run in this guide, along with the diagnostic logs collected using the [AutoPi Logs Guide](/developer_guides/autopi-logs/). This will help our support team diagnose the issue more quickly.
 :::

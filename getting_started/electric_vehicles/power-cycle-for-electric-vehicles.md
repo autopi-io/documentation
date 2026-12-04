@@ -83,7 +83,7 @@ to another PID while active. The response value itself does not affect the trigg
 The PID must return data while the vehicle is active and stop responding while the vehicle is
 inactive. Unlike the RPM method, this PID does not require a specific name.
 
-To read more about communication events, click here: [Communication Events](https://docs.autopi.io/cloud/device_management/events/cloud-events-vehicle/#communication-events).
+To read more about communication events, click here: [Communication Events](/cloud/device_management/events/cloud-events-vehicle/#communication-events).
 
 ### Create the PID Logger
 

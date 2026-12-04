@@ -1,4 +1,4 @@
-# Bluetooth
+# Bluetooth Advanced Settings
 
 > Configure AutoPi TMU CM4 Bluetooth advanced settings in AutoPi Cloud, including Expansion parameters, data types, and default values.
 

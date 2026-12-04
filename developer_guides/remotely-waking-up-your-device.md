@@ -25,14 +25,14 @@ Depending on the hardware version of your AutoPi device, SMS messages can be lis
     ec2x.list_sms
     ```
 
-    This can be useful when using prepaid SIM plans or when checking message status. However, you can also browse other commands here: [Ec2X Manager](https://docs.autopi.io/core/services/core-services-ec2x-manager/). 
+    This can be useful when using prepaid SIM plans or when checking message status. However, you can also browse other commands here: [Ec2X Manager](/core/services/core-services-ec2x-manager/). 
 
 * **CM4 Devices (AutoPi CAN-FD Pro, AutoPi TMU CM4)** - SMS messages can be read using the `modem` module:
     ```python
     modem.read_sms
     ```
 
-    You can also browse other commands here: [Modem](https://docs.autopi.io/core/commands/core-commands-modem/).
+    You can also browse other commands here: [Modem](/core/commands/core-commands-modem/).
 ---
 
 ## Troubleshooting SMS Wake-Up Issues

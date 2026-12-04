@@ -1,4 +1,4 @@
-# Introduction
+# AutoPi Fleet Reports
 
 > The Reports feature in the AutoPi Cloud platform empowers fleet managers with actionable insights into fleet performance and driver behavior.
 
@@ -47,8 +47,8 @@ Use the **Schedules** tab to manage recurring reports. It gives you a clear over
 
 ## Available Report Types
 
-- [Geofence Summary Report](https://docs.autopi.io/cloud/fleet_management/reports/geofence-summary-reports/) — Available
-- [Utilization Report](https://docs.autopi.io/cloud/fleet_management/reports/utilization-reports/) — Available
+- [Geofence Summary Report](/cloud/fleet_management/reports/geofence-summary-reports/) — Available
+- [Utilization Report](/cloud/fleet_management/reports/utilization-reports/) — Available
 - Location Compliance — Coming soon
 - Connected Vehicles — Coming soon
 - Maintenance — Coming soon

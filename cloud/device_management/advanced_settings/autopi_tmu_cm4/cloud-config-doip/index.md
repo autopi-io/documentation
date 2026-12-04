@@ -1,4 +1,4 @@
-# Doip
+# DoIP Advanced Settings
 
 > Reference for AutoPi TMU CM4 Doip advanced settings in AutoPi Cloud, detailing configuration options, data types, and default values.
 

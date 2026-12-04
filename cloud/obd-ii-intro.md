@@ -1,6 +1,6 @@
-# Introduction
+# OBD-II & CAN Bus Logging
 
-> Working with the CAN bus is on your own risk. Playback and sending commands to the vehicle can be used to control functions in the vehicle affecting...
+> Overview of OBD-II and CAN bus data logging in AutoPi Cloud, covering PID loggers, CAN signal decoding, and diagnostic workflows.
 
 ---
 

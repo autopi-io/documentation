@@ -1,4 +1,4 @@
-# Introduction
+# AutoPi Core Power Management
 
 > AutoPi power management controls when the device is awake, sleeping, or hibernating. These states allow the device to collect and upload data while...
 
@@ -6,18 +6,18 @@
 
 AutoPi power management controls when the device is awake, sleeping, or hibernating. These states allow the device to collect and upload data while protecting the vehicle's battery.
 
-This guide explains each power state, what causes the device to change states, and how the status LEDs indicate its current state. To configure when the device sleeps, see [Sleep Timers](https://docs.autopi.io/core/power_management/core-power-sleep-timers/).
+This guide explains each power state, what causes the device to change states, and how the status LEDs indicate its current state. To configure when the device sleeps, see [Sleep Timers](/core/power_management/core-power-sleep-timers/).
 
 :::tip
-For device-specific power cycle, LED, and button behavior, see [LED and Button on AutoPi TMU CM4 Devices](https://docs.autopi.io/hardware/autopi_tmu_cm4/led-and-button/) or [LED and Button on AutoPi CAN-FD Pro Devices](https://docs.autopi.io/hardware/autopi_canfd_pro/pro-led-and-button/).
+For device-specific power cycle, LED, and button behavior, see [LED and Button on AutoPi TMU CM4 Devices](/hardware/autopi_tmu_cm4/led-and-button/) or [LED and Button on AutoPi CAN-FD Pro Devices](/hardware/autopi_canfd_pro/pro-led-and-button/).
 :::
 
 ## How Power Management Works
 
 Power management has two layers:
 
-- [Low-level power management](https://docs.autopi.io/core/power_management/core-power-low/) controls the hardware states and wake triggers through the Smart Power Management (SPM) system. To learn more about the underlying service, see [SPM Manager](https://docs.autopi.io/core/services/core-services-spm-manager/).
-- [High-level power management](https://docs.autopi.io/core/power_management/core-power-high/) uses AutoPi Core commands, settings, and events to decide when the device should sleep or hibernate.
+- [Low-level power management](/core/power_management/core-power-low/) controls the hardware states and wake triggers through the Smart Power Management (SPM) system. To learn more about the underlying service, see [SPM Manager](/core/services/core-services-spm-manager/).
+- [High-level power management](/core/power_management/core-power-high/) uses AutoPi Core commands, settings, and events to decide when the device should sleep or hibernate.
 
 ## Power Cycle
 
@@ -39,13 +39,13 @@ When you connect the device while the vehicle's engine is off, the typical cycle
 4. The device shuts down and enters the `Sleeping` state.
 5. When the wake interval expires, the device boots again. If the vehicle is still inactive, the device creates another sleep timer and repeats the cycle.
 
-This periodic wake-up allows the device to process tasks and upload data without remaining on continuously. See [Sleep Timers](https://docs.autopi.io/core/power_management/core-power-sleep-timers/) to configure the awake period and sleep interval.
+This periodic wake-up allows the device to process tasks and upload data without remaining on continuously. See [Sleep Timers](/core/power_management/core-power-sleep-timers/) to configure the awake period and sleep interval.
 
 ### When the Vehicle Starts
 
 If the device is sleeping when the engine of a standard internal combustion engine (ICE) vehicle starts, the typical sequence is:
 
-1. The STN chip detects that the vehicle's battery voltage has risen above the configured [wake threshold](https://docs.autopi.io/cloud/device_management/advanced_settings/autopi_tmu_cm4/cloud-config-power/#wake-trigger).
+1. The STN chip detects that the vehicle's battery voltage has risen above the configured [wake threshold](/cloud/device_management/advanced_settings/autopi_tmu_cm4/cloud-config-power/#wake-trigger).
 2. The STN chip sends a wake signal, and the device boots.
 3. The device detects CAN bus traffic and RPM data.
 4. The RPM data triggers the `vehicle/engine/running` event.
@@ -73,26 +73,26 @@ The device can report a critical-level shutdown to AutoPi Cloud only when it has
 The status LEDs provide a quick visual indication of the device's current power state and connection to AutoPi Cloud.
 
 :::note
-This guide and the LED states below apply only to AutoPi TMU CM4/CAN-FD Pro devices. For information about the LED indicators on AutoPi Mini devices, see [LED Lights of an AutoPi Mini Device](https://docs.autopi.io/hardware/autopi_mini/device_specifications/#led-lights-of-an-autopi-mini-device).
+This guide and the LED states below apply only to AutoPi TMU CM4/CAN-FD Pro devices. For information about the LED indicators on AutoPi Mini devices, see [LED Lights of an AutoPi Mini Device](/hardware/autopi_mini/device_specifications/#led-lights-of-an-autopi-mini-device).
 :::
 
   
 
 ### Blue LED
 
-The blue LED shows the state of the [low-level SPM system](https://docs.autopi.io/core/power_management/core-power-low/).
+The blue LED shows the state of the [low-level SPM system](/core/power_management/core-power-low/).
 
 | LED State | Description |
 | :---: | :---: |
-| Off | The SPM system is [off](https://docs.autopi.io/core/power_management/core-power-low/#off). |
-| Bright flashing | The SPM system is [booting](https://docs.autopi.io/core/power_management/core-power-low/#booting). |
-| Constant bright light | The SPM system is [on](https://docs.autopi.io/core/power_management/core-power-low/#on). |
-| Breathing effect | The SPM system is [sleeping](https://docs.autopi.io/core/power_management/core-power-low/#sleeping). |
-| Constant dim light | The SPM system is [hibernating](https://docs.autopi.io/core/power_management/core-power-low/#hibernating). |
+| Off | The SPM system is [off](/core/power_management/core-power-low/#off). |
+| Bright flashing | The SPM system is [booting](/core/power_management/core-power-low/#booting). |
+| Constant bright light | The SPM system is [on](/core/power_management/core-power-low/#on). |
+| Breathing effect | The SPM system is [sleeping](/core/power_management/core-power-low/#sleeping). |
+| Constant dim light | The SPM system is [hibernating](/core/power_management/core-power-low/#hibernating). |
 
 ### Green LED
 
-The green LED shows the state of the [high-level power management system](https://docs.autopi.io/core/power_management/core-power-high/) and its connection to AutoPi Cloud.
+The green LED shows the state of the [high-level power management system](/core/power_management/core-power-high/) and its connection to AutoPi Cloud.
 
 | LED State | Description |
 | :---: | :---: |

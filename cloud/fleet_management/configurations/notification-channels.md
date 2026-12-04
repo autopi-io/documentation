@@ -19,7 +19,7 @@ set for you:
 - Medium Alert - create medium alert under Alerts
 - High Alert - create high alert under Alerts
 - Critical Alert - create critical alert under Alerts
-- Email - send email to Customer's email; learn more about customers and users here: [Accounts](https://docs.autopi.io/cloud/accounts/#create-customer)
+- Email - send email to Customer's email; learn more about customers and users here: [Accounts](/cloud/accounts/#create-customer)
 
 ## Creating a Notification Channel
 
@@ -36,8 +36,8 @@ You can edit the default channels or create new ones to match your workflow.
 
 After a channel is created, it becomes available as a reusable notification option in:
 - [Fleet Geofences](/cloud/fleet_management/vehicles/fleet-geofences/)
-- [Locations](https://docs.autopi.io/cloud/fleet_management/locations/)
-- [Fault Codes](https://docs.autopi.io/cloud/fleet_management/configurations/fault-codes/)
+- [Locations](/cloud/fleet_management/locations/)
+- [Fault Codes](/cloud/fleet_management/configurations/fault-codes/)
 
 ## Types of notification channels
 We currently support several types of notification channels. You can set up one or multiple channels at the same time. This way, you can stay informed in the way that suits you best! Here’s a quick overview:

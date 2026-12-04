@@ -49,7 +49,7 @@ On AutoPi Mini, loggers are based on a predefined parameter catalog. The easiest
 * **Event on: Change** can create a high number of events for noisy values (for example voltage), which may increase data usage and affect sleep behavior.
 * **Restore default** removes current logger setup and reapplies default loggers for the selected vehicle type.
 
-For a full walkthrough, see: [Create Loggers (AutoPi Mini)](https://docs.autopi.io/getting_started/autopi_mini/create-mini-loggers/).
+For a full walkthrough, see: [Create Loggers (AutoPi Mini)](/getting_started/autopi_mini/create-mini-loggers/).
 
 ---
 
@@ -75,7 +75,7 @@ On AutoPi TMU CM4, logger creation depends on correct CAN bus configuration and 
 * Reuse Library items across devices to keep logger configuration consistent.
 * When custom formulas are used, verify the returned values before applying the logger broadly.
 
-For a complete guide, see: [Create Loggers (AutoPi TMU CM4)](https://docs.autopi.io/getting_started/autopi_tmu_cm4/create-loggers-cm4/).
+For a complete guide, see: [Create Loggers (AutoPi TMU CM4)](/getting_started/autopi_tmu_cm4/create-loggers-cm4/).
 
 ---
 
@@ -102,7 +102,7 @@ On AutoPi CAN-FD Pro, logging is managed through **CAN Logging** and is designed
 * Use filters and decoder-specific pass filters to reduce unnecessary traffic.
 * Monitor logger health with `logger.status` and verify disk/S3 output behavior.
 
-For full details, see: [User guide (AutoPi CAN-FD Pro)](https://docs.autopi.io/getting_started/autopi_canfd_pro/pro-user-guide/).
+For full details, see: [User guide (AutoPi CAN-FD Pro)](/getting_started/autopi_canfd_pro/pro-user-guide/).
 
 ---
 

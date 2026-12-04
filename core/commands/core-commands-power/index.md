@@ -1,4 +1,4 @@
-# Power
+# Power Core Commands
 
 > AutoPi Core Power commands reference covering power.help, power.hibernate, power.reboot, power.requestreboot with parameters and usage examples...
 

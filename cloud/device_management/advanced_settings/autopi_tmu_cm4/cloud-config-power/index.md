@@ -1,4 +1,4 @@
-# Power
+# Power Advanced Settings
 
 > Configure AutoPi TMU CM4 Power advanced settings in AutoPi Cloud, including Battery, Firmware, Modem parameters, data types, and default values.
 

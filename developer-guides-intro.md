@@ -9,21 +9,21 @@ Whether you are developing custom workflows, integrating with backend systems, o
 these guides provide clear, actionable steps to help you move from setup to production.
 
 ## Most Used Developer Guides
-- **Advanced diagnostics (DoIP):** Use the [DoIP hat](https://shop.autopi.io/products/doip-hat-v1-3) to expand diagnostic and maintenance capabilities. Start here: [How to set up DoIP](https://docs.autopi.io/developer_guides/setting-up-doip/)
-- **Remote access:** Connect directly with [SSH to your device](https://docs.autopi.io/developer_guides/how-to-ssh-to-your-device/) or use [Tailscale](https://docs.autopi.io/developer_guides/how_to_connect_to_tailscale/)
-- **Containerized workloads:** Run services on-device with [Setting up Docker on your device](https://docs.autopi.io/developer_guides/setting-up-docker/)
-- **Development setup:** Follow the [Local development workflow](https://docs.autopi.io/developer_guides/local-development-workflow/), power safely with an [external power supply](https://docs.autopi.io/developer_guides/using-the-autopi-with-an-external-power-supply/), and use the [AutoPi Local API overview](https://docs.autopi.io/getting_started/api/local-api-overview/)
-- **Data routing and broker integration:** Send data to your own infrastructure with [Configuring MQTT](https://docs.autopi.io/developer_guides/configuring-mqtt/)
-- **Power and wake control:** Access sleeping devices remotely with [Remotely waking up your device](https://docs.autopi.io/developer_guides/remotely-waking-up-your-device/)
-- **Troubleshooting and recovery:** Collect diagnostics with [AutoPi Logs](https://docs.autopi.io/developer_guides/autopi-logs/) and recover devices with [Reflashing your device](https://docs.autopi.io/developer_guides/reflashing-your-device/)
-- **Hardware extensions:** Add peripherals with [Installing a camera on your AutoPi](https://docs.autopi.io/developer_guides/installing-a-camera-on-your-autopi/) and configure BLE workflows via [How to use bluepy with AutoPi edge devices](https://docs.autopi.io/developer_guides/how-to-use-bluepy-with-autopi-edge-devices/)
+- **Advanced diagnostics (DoIP):** Use the [DoIP hat](https://shop.autopi.io/products/doip-hat-v1-3) to expand diagnostic and maintenance capabilities. Start here: [How to set up DoIP](/developer_guides/setting-up-doip/)
+- **Remote access:** Connect directly with [SSH to your device](/developer_guides/how-to-ssh-to-your-device/) or use [Tailscale](/developer_guides/how_to_connect_to_tailscale/)
+- **Containerized workloads:** Run services on-device with [Setting up Docker on your device](/developer_guides/setting-up-docker/)
+- **Development setup:** Follow the [Local development workflow](/developer_guides/local-development-workflow/), power safely with an [external power supply](/developer_guides/using-the-autopi-with-an-external-power-supply/), and use the [AutoPi Local API overview](/getting_started/api/local-api-overview/)
+- **Data routing and broker integration:** Send data to your own infrastructure with [Configuring MQTT](/developer_guides/configuring-mqtt/)
+- **Power and wake control:** Access sleeping devices remotely with [Remotely waking up your device](/developer_guides/remotely-waking-up-your-device/)
+- **Troubleshooting and recovery:** Collect diagnostics with [AutoPi Logs](/developer_guides/autopi-logs/) and recover devices with [Reflashing your device](/developer_guides/reflashing-your-device/)
+- **Hardware extensions:** Add peripherals with [Installing a camera on your AutoPi](/developer_guides/installing-a-camera-on-your-autopi/) and configure BLE workflows via [How to use bluepy with AutoPi edge devices](/developer_guides/how-to-use-bluepy-with-autopi-edge-devices/)
 
 ## New Developer Guides
-- [Accessing Raw GPS Data](https://docs.autopi.io/developer_guides/accessing-raw-gps-data/)
-- [Build Grafana Dashboard](https://docs.autopi.io/developer_guides/build-grafana-dashboard/)
-- [How to Create a Custom Event](https://docs.autopi.io/developer_guides/how-to-create-custom-event-for-custom-logger/)
-- [Remote CAN Access](https://docs.autopi.io/developer_guides/can-bridge/)
-- [RFID Integration](https://docs.autopi.io/developer_guides/rfid-integartion/)
+- [Accessing Raw GPS Data](/developer_guides/accessing-raw-gps-data/)
+- [Build Grafana Dashboard](/developer_guides/build-grafana-dashboard/)
+- [How to Create a Custom Event](/developer_guides/how-to-create-custom-event-for-custom-logger/)
+- [Remote CAN Access](/developer_guides/can-bridge/)
+- [RFID Integration](/developer_guides/rfid-integartion/)
 
 These and other guides are intended to help you unlock the full technical potential of your AutoPi deployment.
 If you have questions or feedback, contact us at support@autopi.io.

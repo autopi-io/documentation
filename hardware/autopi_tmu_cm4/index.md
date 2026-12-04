@@ -1,11 +1,11 @@
-# Introduction
+# AutoPi TMU CM4 Hardware
 
 > Hardware documentation for the AutoPi TMU CM4, covering dimensions, technical specifications, OBD-II pinouts, antennas, and expansion options.
 
 This section contains comprehensive documentation for the [AutoPi TMU CM4](https://www.autopi.io/hardware/autopi-tmu-cm4) device. While the content is tailored specifically for this device, many concepts may apply to earlier generation models.
 
 ## Quick Links
-[Getting started](https://docs.autopi.io/getting_started/autopi_tmu_cm4/) | [Dimensions](https://docs.autopi.io/hardware/autopi_tmu_cm4/device_dimensions/) | [Specifications](https://docs.autopi.io/hardware/autopi_tmu_cm4/device_specifications/) | [State of the device](https://docs.autopi.io/hardware/autopi_tmu_cm4/led-and-button/) | [OBD connector pinout](https://docs.autopi.io/hardware/autopi_tmu_cm4/obd-connector-pinout/) | [Missing data](https://docs.autopi.io/getting_started/autopi_tmu_cm4/cm4-data-troubleshooting/) | [4G Troubleshooting](https://docs.autopi.io/getting_started/autopi_tmu_cm4/4g-internet-setup-troubleshooting/) 
+[Getting started](/getting_started/autopi_tmu_cm4/) | [Dimensions](/hardware/autopi_tmu_cm4/device_dimensions/) | [Specifications](/hardware/autopi_tmu_cm4/device_specifications/) | [State of the device](/hardware/autopi_tmu_cm4/led-and-button/) | [OBD connector pinout](/hardware/autopi_tmu_cm4/obd-connector-pinout/) | [Missing data](/getting_started/autopi_tmu_cm4/cm4-data-troubleshooting/) | [4G Troubleshooting](/getting_started/autopi_tmu_cm4/4g-internet-setup-troubleshooting/) 
 
 ## Core Features
 

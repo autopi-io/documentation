@@ -1,6 +1,6 @@
 # Install Heatsink
 
-> Please read the whole guide in order to have a good understanding of how all the components fit together. You need to be careful not to tear or damange...
+> Step-by-step guide to opening your AutoPi TMU CM4 enclosure and installing a heatsink on the Raspberry Pi Compute Module 4.
 
 ---
 

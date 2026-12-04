@@ -1,4 +1,4 @@
-# Getting Started
+# AutoPi REST API Getting Started
 
 > This guide will walk you through accessing and using the AutoPi REST API. You'll learn how to authenticate using API tokens or JWT tokens.
 

@@ -1,6 +1,6 @@
 # Using the CAN Bus Commands
 
-> Working with the CAN bus is on your own risk. Playback and sending commands to the vehicle can be used to control functions in the vehicle affecting...
+> Learn how to use AutoPi CAN bus commands to inspect traffic, send frames, and replay CAN messages safely from the cloud or shell.
 
 ---
 

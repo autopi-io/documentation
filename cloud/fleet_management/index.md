@@ -1,4 +1,4 @@
-# Introduction
+# AutoPi Fleet Management
 
 > Welcome to our documentation page for the Fleet Management part of our AutoPi platform meant to help you streamline your fleet operations from one place.
 

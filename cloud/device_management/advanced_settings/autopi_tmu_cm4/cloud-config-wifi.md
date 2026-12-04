@@ -1,4 +1,4 @@
-# Wifi
+# Wi-Fi Advanced Settings
 
 > Configure AutoPi TMU CM4 Wifi advanced settings in AutoPi Cloud, including Antenna, Client, Hotspot parameters, data types, and default values.
 

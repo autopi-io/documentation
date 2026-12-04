@@ -1,6 +1,6 @@
-# Connection Overview
+# TMU SocketCAN Connection Overview
 
-> This diagram shows the 3.5 CAN-FD generation frontside connections possibilities Sim card slot USER EXT 1 ETH CONN GPIO pins for RPi and external...
+> Frontside connector and interface overview for the AutoPi TMU SocketCAN device, showing OBD-II, USB, antenna, and expansion ports.
 
 ## Connectivity
 

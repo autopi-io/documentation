@@ -1,4 +1,4 @@
-# LED and Button States
+# AutoPi TMU CM4 LED & Button States
 
 > The AutoPi TMU CM4 comes with an advanced smart power management (SPM) system, which will handle the lifecycle of the device.
 

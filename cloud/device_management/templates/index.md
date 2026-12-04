@@ -97,8 +97,8 @@ The configuration table shows all key/value pairs currently associated with the 
 ![Templates' Advanced Settings](/img/cloud/device_management/templates/templates_advanced_settings.png)
 
 To learn more about individual settings, refer to the relevant guides:
-* For AutoPi Mini devices: [Advanced settings for Mini](https://docs.autopi.io/cloud/device_management/advanced_settings/autopi_mini/)
-* For AutoPi TMU CM4 devices: [Advanced settings for TMU CM4](https://docs.autopi.io/cloud/device_management/advanced_settings/autopi_tmu_cm4/)
+* For AutoPi Mini devices: [Advanced settings for Mini](/cloud/device_management/advanced_settings/autopi_mini/)
+* For AutoPi TMU CM4 devices: [Advanced settings for TMU CM4](/cloud/device_management/advanced_settings/autopi_tmu_cm4/)
 
 #### Custom Code
 
@@ -110,7 +110,7 @@ When creating a custom module of type **Service**, a corresponding custom servic
 
 ![Example of the custom code](/img/cloud/device_management/templates/create_custom_code.png)
 
-To learn more about how to create a custom code, refer to the relevant guide: [Custom Code](https://docs.autopi.io/cloud/device_management/custom-code/). 
+To learn more about how to create a custom code, refer to the relevant guide: [Custom Code](/cloud/device_management/custom-code/). 
 
 #### Services
 
@@ -127,8 +127,8 @@ To override a default service (for example `obd_manager`) through a template, cr
 :::
 
 To learn more about individual services, refer to the relevant guides:
-* [Services](https://docs.autopi.io/cloud/device_management/services/).
-* [Creating Custom Services](https://docs.autopi.io/cloud/device_management/services/create-custom-services/). 
+* [Services](/cloud/device_management/services/).
+* [Creating Custom Services](/cloud/device_management/services/create-custom-services/). 
 
 #### Loggers 
 
@@ -146,17 +146,17 @@ Logging setup is device-specific. Use the correct flow for your device type.
   * Configure channels, filters, decoders, and outputs in the CAN Logging workflow.
   * See [Loggers](/cloud/device_management/device-loggers/) for the device-specific overview or [User Guide for Pro device](/getting_started/autopi_canfd_pro/pro-user-guide/). 
 
-If you want to learn more about about different device types flows and their comparison, check out this guide: [Loggers](https://docs.autopi.io/cloud/device_management/device-loggers/).
+If you want to learn more about about different device types flows and their comparison, check out this guide: [Loggers](/cloud/device_management/device-loggers/).
 
 ##### AutoPi TMU CM4 
 
 For TMU CM4 template loggers, you can create:
-* [Create CAN Signal Loggers](https://docs.autopi.io/cloud/obd-ii/create-can-signal-loggers/)
-* [Create PID Loggers](https://docs.autopi.io/cloud/obd-ii/create-pid-loggers/)
+* [Create CAN Signal Loggers](/cloud/obd-ii/create-can-signal-loggers/)
+* [Create PID Loggers](/cloud/obd-ii/create-pid-loggers/)
 
 ![Loggers table](/img/cloud/device_management/templates/loggers_table.png)
 
-Before creating template loggers, prepare CAN Messages, CAN Signals, or PIDs in OBD Library/My Library. If you want to learn more about the whole process check out this guide: [Create Loggers for AutoPi TMU CM4](https://docs.autopi.io/getting_started/autopi_tmu_cm4/create-loggers-cm4/).
+Before creating template loggers, prepare CAN Messages, CAN Signals, or PIDs in OBD Library/My Library. If you want to learn more about the whole process check out this guide: [Create Loggers for AutoPi TMU CM4](/getting_started/autopi_tmu_cm4/create-loggers-cm4/).
 
 ##### AutoPi Mini 
 
@@ -192,7 +192,7 @@ In the **CAN Logging** tab, you can configure:
 * **Event Reactors**: add or edit event reactors.
 * **Workflow Hooks**: add or edit workflow hooks.
 
-Because CAN-FD Pro logging includes many advanced capabilities, use the [User Guide](https://docs.autopi.io/getting_started/autopi_canfd_pro/pro-user-guide/) to ensure a correct end-to-end setup.
+Because CAN-FD Pro logging includes many advanced capabilities, use the [User Guide](/getting_started/autopi_canfd_pro/pro-user-guide/) to ensure a correct end-to-end setup.
 
 #### Triggers 
 
@@ -211,7 +211,7 @@ Example of setting up a new trigger:
 
 ![Example of trigger](/img/cloud/device_management/templates/create_trigger.png)
 
-To learn more about individual settings, refer to the relevant guide: [A Guide to Triggers](https://docs.autopi.io/cloud/device_management/a-guide-to-triggers/).
+To learn more about individual settings, refer to the relevant guide: [A Guide to Triggers](/cloud/device_management/a-guide-to-triggers/).
 
 #### Jobs 
 
@@ -223,19 +223,19 @@ Example of the Job for getting CPU core temperature:
 
 ![Example of Job](/img/cloud/device_management/templates/create_job.png)
 
-To learn more about individual settings, refer to the relevant guide: [A Guide to Jobs](https://docs.autopi.io/cloud/device_management/cloud-jobs/). 
+To learn more about individual settings, refer to the relevant guide: [A Guide to Jobs](/cloud/device_management/cloud-jobs/). 
 
 #### Geofences 
 
 :::note
-Templates currently support both device geofences and fleet geofences. Fleet geofences are included in the Settings under template, you can read more here: [Use Fleet Geofences with Templates](https://docs.autopi.io/cloud/fleet_management/vehicles/fleet-geofences/#use-fleet-geofences-with-templates).
+Templates currently support both device geofences and fleet geofences. Fleet geofences are included in the Settings under template, you can read more here: [Use Fleet Geofences with Templates](/cloud/fleet_management/vehicles/fleet-geofences/#integrating-geofences-with-templates).
 :::
 
 Device geofences allow you to define geographic areas and receive notifications when a vehicle enters or exits those areas. Geofences can be defined as a polygon shape, or a point with a radius.
 
 ![Creation of device geofence](/img/cloud/device_management/templates/create_device_geofence.png)
 
-To learn more about individual settings, refer to the relevant guide: [A Guide to Device Geofences](https://docs.autopi.io/cloud/device_management/geofences/).
+To learn more about individual settings, refer to the relevant guide: [A Guide to Device Geofences](/cloud/device_management/geofences/).
 
 ## Step 4: Assign Devices and Apply Template
 

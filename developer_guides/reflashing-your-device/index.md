@@ -123,7 +123,7 @@ You must:
 
 The device must be powered on from a vehicle or external power supply with adapter cable. Do not use the micro-USB port for power. 
 
-> Note: For button location and full state transition details, see [AutoPi TMU CM4 LED and button behavior](https://docs.autopi.io/hardware/autopi_tmu_cm4/led-and-button/).
+> Note: For button location and full state transition details, see [AutoPi TMU CM4 LED and button behavior](/hardware/autopi_tmu_cm4/led-and-button/).
 
 Quick sequence:
 
@@ -189,9 +189,9 @@ After reflashing, complete device connectivity and key acceptance in [AutoPi Clo
 
 ### 6.1. Bring the Device Online and Configure APN
 
-1. Power on the device and confirm internet connectivity. See **Verify Connectivity** in [Getting Started Guide](https://docs.autopi.io/getting_started/autopi_tmu_cm4/#8-verify-connectivity).
+1. Power on the device and confirm internet connectivity. See **Verify Connectivity** in [Getting Started Guide](/getting_started/autopi_tmu_cm4/#8-verify-connectivity).
 2. If you use an AutoPi-provided SIM, configure APN:
-   * Follow **Setup APN** in [Getting Started Guide](https://docs.autopi.io/getting_started/autopi_tmu_cm4/#7-connect-to-local-administration).
+   * Follow **Setup APN** in [Getting Started Guide](/getting_started/autopi_tmu_cm4/#7-configure-the-apn-in-local-administration).
    * Use APN string: `nxt20.net` (AutoPi SIM cards).
 3. Sign in to [my.autopi.io](https://my.autopi.io/#/login).
 
@@ -233,7 +233,7 @@ For security reasons, change the hotspot password immediately:
 
 ## 7. Finalize by Updating the Device
 
-After reflashing, update the device from AutoPi Cloud > [Software Updates](https://docs.autopi.io/cloud/device_management/software-updates/) page. This ensures all configuration values are reapplied (including Wi-Fi settings) and that the correct authentication token is in place for data upload.
+After reflashing, update the device from AutoPi Cloud > [Software Updates](/cloud/device_management/software-updates/) page. This ensures all configuration values are reapplied (including Wi-Fi settings) and that the correct authentication token is in place for data upload.
 
 To confirm the update completed successfully:
 
@@ -242,7 +242,7 @@ To confirm the update completed successfully:
 3. Verify that a **success** result is shown for that attempt, as in the example below:
     ![Software update release attempt status](/img/guides/reflashing/software_updates.png)
 
-For more information, see also: [How to update your device](https://docs.autopi.io/cloud/device_management/software-updates/).
+For more information, see also: [How to update your device](/cloud/device_management/software-updates/).
 
 :::note
 If the update initially fails after reflashing, let the device run for a few minutes. The device will retry the update automatically, and it can succeed after a short stabilization period.

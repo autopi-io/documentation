@@ -125,7 +125,7 @@ The AutoPi CAN-FD Pro device supports two types of data logging:
 By default, all data is logged and stored locally on the device. However, you can easily configure the device to upload your logged data directly to an AWS S3 bucket (both Raw data and Decoded data). Here’s how to do it:
 * On your Pro device, go to: CAN Logging → Loggers.
 * Create a new logger or edit an existing one.
-* Navigate to Step 4: Outputs. This is where you define where the logged data should be sent. You can also read more here: [Output handler configuration explained](https://docs.autopi.io/getting_started/autopi_canfd_pro/pro-user-guide/#step-4-outputs). 
+* Navigate to Step 4: Outputs. This is where you define where the logged data should be sent. You can also read more here: [Output handler configuration explained](/getting_started/autopi_canfd_pro/pro-user-guide/#step-4-outputs). 
 
 ![Output handler for S3](/img/getting_started/autopi_canfd_pro/aws_creation/channel_s3_bucket.png)
 
@@ -143,5 +143,5 @@ By default, all data is logged and stored locally on the device. However, you ca
 Once saved, your device will begin uploading data to the specified S3 bucket based on the configuration you've chosen.
 
 :::note 
-You can read more about advanced settings for S3 upload process here: [Advanced settings for Output Handler](https://docs.autopi.io/getting_started/autopi_canfd_pro/pro-user-guide/#advanced-settings-for-output-handler)
+You can read more about advanced settings for S3 upload process here: [Advanced settings for Output Handler](/getting_started/autopi_canfd_pro/pro-user-guide/#advanced-settings-for-output-handler)
 :::

@@ -48,7 +48,7 @@ There are three dashboard types:
 ![Dashboard Types](/img/cloud/device_management/dashboard/vehicle_dashboard_types.png)
 
 :::note
-With admin permissions, you can create shared dashboards and assign them to vehicles by type or make/model. For details, see [Creating a Shared Dashboard](https://docs.autopi.io/cloud/fleet_management/configurations/dashboards/#creating-a-shared-dashboard).
+With admin permissions, you can create shared dashboards and assign them to vehicles by type or make/model. For details, see [Creating a Shared Dashboard](/cloud/fleet_management/configurations/dashboards/#creating-a-shared-dashboard).
 :::
 
 ---

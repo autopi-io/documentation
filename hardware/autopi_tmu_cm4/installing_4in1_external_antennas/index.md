@@ -1,6 +1,6 @@
 # Installing 4-in-1 External Antennas
 
-> Please read the whole guide in order to have a good understanding of how all the components fit together. You need to be careful not to tear or damange...
+> Step-by-step guide for installing the 4-in-1 external antenna kit on AutoPi TMU CM4 and CAN-FD Pro devices, including cable routing.
 
 ---
 

@@ -28,7 +28,7 @@ If your SIM is already registered on Verizon's network, you can proceed directly
 
 ### Step 2: Insert SIM into AutoPi Device
 
-Follow the SIM insertion procedure documented in the [AutoPi Getting Started guide](https://docs.autopi.io/getting_started/autopi_tmu_cm4/).
+Follow the SIM insertion procedure documented in the [AutoPi Getting Started guide](/getting_started/autopi_tmu_cm4/).
 
 ### Step 3: Configure APN Settings
 

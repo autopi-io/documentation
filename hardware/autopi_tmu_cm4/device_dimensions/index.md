@@ -1,4 +1,4 @@
-# Device Dimensions
+# AutoPi TMU CM4 Device Dimensions
 
 > In this guide, you’ll find all the necessary device dimensions to make sure your device fits seamlessly into your vehicle.
 

@@ -1,4 +1,4 @@
-# OBD Connector Pinout
+# TMU CAN-FD OBD Connector Pinout
 
 > This is an image of the OBD connector pinout. It is valid for the AutoPi TMU CAN-FD versions of the AutoPi. In case you have any questions.
 

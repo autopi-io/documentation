@@ -29,8 +29,8 @@ For example, the regex `^vehicle/power/battery/low$` matches only an event named
 
 Before creating a reactor, identify:
 
-- The service that should respond to the event. Read more about specific services here: [Services](https://docs.autopi.io/cloud/device_management/services/). 
-- The exact event name or group of event names to match. Check the [Events tab](https://docs.autopi.io/cloud/device_management/events/) for events generated from the device. 
+- The service that should respond to the event. Read more about specific services here: [Services](/cloud/device_management/services/). 
+- The exact event name or group of event names to match. Check the [Events tab](/cloud/device_management/events/) for events generated from the device. 
 - The action the device should run when the event occurs.
 - Any additional requirements that must be met before the action runs.
 

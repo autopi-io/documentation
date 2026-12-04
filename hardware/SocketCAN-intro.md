@@ -1,6 +1,6 @@
-# Introduction
+# AutoPi TMU SocketCAN Hardware
 
-> This section has a few guides written out that are specifically for third generation (TMU) devices. Some of the knowledge may be transferrable...
+> Hardware reference for the AutoPi TMU SocketCAN device, covering dimensions, mounting holes, connector overview, and OBD-II pinout.
 
 This section has a few guides written out that are specifically for third generation (TMU) devices.
 Some of the knowledge may be transferrable to second generation devices.

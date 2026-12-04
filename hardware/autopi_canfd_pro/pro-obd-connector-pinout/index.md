@@ -1,4 +1,4 @@
-# OBD Connector Pinout
+# CAN-FD Pro OBD Connector Pinout
 
 > This is an image of the OBD connector pinout. It is valid for the different generations of AutoPi devices including the AutoPi CAN-FD Pro.
 

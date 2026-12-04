@@ -1,5 +1,5 @@
-# Mounting Holes
+# TMU SocketCAN Mounting Holes
 
-> Learn how to configure and use Mounting Holes with AutoPi devices and AutoPi Cloud in the official AutoPi hardware, Cloud, and Core documentation.
+> Mounting hole layout and dimensional drawing for securely fastening the AutoPi TMU SocketCAN enclosure in vehicles or equipment.
 
 ![Mounting holes](/img/hardware/autopi_tmu_socketcan/mounting_holes/mounting_holes.png)

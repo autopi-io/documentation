@@ -1,10 +1,10 @@
-# Create Loggers
+# Create Loggers on AutoPi TMU CM4
 
 > Logging data is one of the core features of the AutoPi TMU CM4, allowing you to automatically record key data from your device for analysis, monitoring.
 
 ---
 
-Logging data is one of the core features of the AutoPi TMU CM4, allowing you to automatically record key data from your device for analysis, monitoring, or integration with other systems. After completing the [Getting Started Guide](https://docs.autopi.io/getting_started/autopi_tmu_cm4/), this is the next step to help you get the most out of your AutoPi TMU CM4 device.
+Logging data is one of the core features of the AutoPi TMU CM4, allowing you to automatically record key data from your device for analysis, monitoring, or integration with other systems. After completing the [Getting Started Guide](/getting_started/autopi_tmu_cm4/), this is the next step to help you get the most out of your AutoPi TMU CM4 device.
 
 This guide walks you through:
 * Setting up CAN communication.
@@ -18,7 +18,7 @@ This guide walks you through:
 
 Before creating loggers, ensure your CAN Bus is configured correctly. There are three available methods to set up a CAN Bus protocol: Auto-detection, manual setup or using CAN Analyzer. All of the methods are described below. 
 
-> **Tip:** You can verify the protocol using the Cloud terminal command: `obd.protocol`. You can also read more in this guide: [OBD commands](https://docs.autopi.io/core/commands/core-commands-obd/#obdprotocol).
+> **Tip:** You can verify the protocol using the Cloud terminal command: `obd.protocol`. You can also read more in this guide: [OBD commands](/core/commands/core-commands-obd/#obdprotocol).
 
 ### Auto-detection of the CAN Bus Protocol 
   Automatically detects the correct protocol. If successful, it will appear in:
@@ -49,7 +49,7 @@ Use the sniffer to detect available CAN traffic and identify the correct protoco
 * Player - replays previously recorded CAN traffic.
 * PID Tester - sends request-response queries to ECUs.
 
-Using sniffer, helps you to find the correct CAN Bus Protocol, you can read more at this guide: [CAN Analyzer](https://docs.autopi.io/cloud/device_management/can-analyzer/). 
+Using sniffer, helps you to find the correct CAN Bus Protocol, you can read more at this guide: [CAN Analyzer](/cloud/device_management/can-analyzer/). 
 
 ---
 
@@ -68,7 +68,7 @@ In the Community Library, you can:
 
 > **Note:** Some PIDs may require adjustments depending on your vehicle.
 
-If you want to learn more about how to find and use PIDs and add them to your Library, check out this guide: [Community Library](https://docs.autopi.io/cloud/obd_library/community_library/).
+If you want to learn more about how to find and use PIDs and add them to your Library, check out this guide: [Community Library](/cloud/obd_library/community_library/).
 
 ### My Library
 
@@ -296,11 +296,11 @@ In order to create a PID Logger, you need to fill out these information:
   * **Enabled** - decide if you want this logger to be enabled or not. 
 
 * **Advanced:** 
-  * **[Converter](https://docs.autopi.io/core/services/core-services-obd-manager/#converters)** - alters the result of the Logger to give another output.
-  * **[Filter](https://docs.autopi.io/core/services/core-services-obd-manager/#filters)** - filter the output that is send to returner. There are two options: 
+  * **[Converter](/core/services/core-services-obd-manager/#converters)** - alters the result of the Logger to give another output.
+  * **[Filter](/core/services/core-services-obd-manager/#filters)** - filter the output that is send to returner. There are two options: 
     * `alternating_readout` - filter that only returns alternating/changed results.
     * `alternating_dtc` - filters out repeating Diagnostics Trouble Codes (DTCs).
-  * **[Trigger](https://docs.autopi.io/core/services/core-services-obd-manager/#triggers)** - choose a trigger that can send an event.
+  * **[Trigger](/core/services/core-services-obd-manager/#triggers)** - choose a trigger that can send an event.
   * **Returner** - choose a returner that sends data. We have a different default returners: 
     * `cloud_https`/ `cloud` - sending data to a http endpoint. 
         > **Note:** this setting defaults to AutoPi backend but can be changed in the advanced settings under Cloud storage. 
@@ -309,9 +309,9 @@ In order to create a PID Logger, you need to fill out these information:
   * **Name override** - override name of the PID. This functionality is useful for when you want to test different loggers with the same name.
   * **Verify** - if enabled, it verifies the protocol on each request.
 
-You can also read more about how to create PID loggers in depth in this guide: [Create PID Looggers](https://docs.autopi.io/cloud/obd-ii/create-pid-loggers/).
+You can also read more about how to create PID loggers in depth in this guide: [Create PID Looggers](/cloud/obd-ii/create-pid-loggers/).
 
-If you want to investigate the raw request and response messages of PID queries, you can read this guide: [Debug Raw PID Queries](https://docs.autopi.io/cloud/obd-ii/debug-raw-pid-queries/).
+If you want to investigate the raw request and response messages of PID queries, you can read this guide: [Debug Raw PID Queries](/cloud/obd-ii/debug-raw-pid-queries/).
 
 ##### Default OBD-II PID Loggers
 In the AutoPi Cloud, under the Loggers section, you will find a set of standard loggers preconfigured. These are particularly useful when working with a basic OBD-II vehicle and can help you get started with data logging quickly. If you have made changes to the loggers, you can always use the “Restore to Default” option to revert to the standard configuration.
@@ -339,9 +339,9 @@ In order to create a CAN Logger, you need to fill out these information:
 * Advanced: 
   * **Name override** - override name of the CAN signal. 
 
-You can also read more about how to create CAN Logger in depth in this guide: [Create CAN Signal Loggers](https://docs.autopi.io/cloud/obd-ii/create-can-signal-loggers/).
+You can also read more about how to create CAN Logger in depth in this guide: [Create CAN Signal Loggers](/cloud/obd-ii/create-can-signal-loggers/).
 
-There is also a possibility to listen for raw CAN data on the OBD port and log the RAW CAN messages, you can read more about that in this guide: [Log Raw CAN Messages](https://docs.autopi.io/cloud/obd-ii/log-raw-can-messages/).
+There is also a possibility to listen for raw CAN data on the OBD port and log the RAW CAN messages, you can read more about that in this guide: [Log Raw CAN Messages](/cloud/obd-ii/log-raw-can-messages/).
 
 ### Bulk Configuration via Importing a DBC File/JSON File
 
@@ -399,7 +399,7 @@ To create a new widget:
 
 ![Add a Widget](/img/getting_started/autopi_mini/create_mini_loggers/add_new_widget.png)
 
-> **Note:** For a more detailed explanation of widget configuration, see this guide: [Configure the widget settings](https://docs.autopi.io/cloud/fleet_management/configurations/dashboards/#step-2-add-widgets-to-the-shared-dashboard).
+> **Note:** For a more detailed explanation of widget configuration, see this guide: [Configure the widget settings](/cloud/fleet_management/configurations/dashboards/#step-2-add-widgets-to-the-shared-dashboard).
 
 > **Note:** When choosing the **Field**, the list only shows data that has already been received from the device. If the logger you are looking for is not in the list, the device may not be reading it. In this case, go to **Loggers**, enable the logger, or update its settings.
 

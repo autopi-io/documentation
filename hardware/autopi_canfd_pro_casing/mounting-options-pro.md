@@ -1,4 +1,4 @@
-# Mounting Options
+# CAN-FD Pro IP67 Mounting Options
 
 > Do you need more flexibility when installing your AutoPi CAN-FD Pro with the IP67 casing? No worries, there are several practical options to make...
 

@@ -1,4 +1,4 @@
-# 4G Internet Setup Troubleshooting
+# CAN-FD Pro 4G Setup Troubleshooting
 
 > This guide will help you diagnose and resolve common 4G connectivity issues with your AutoPi CAN-FD Pro device. It provides systematic troubleshooting...
 
@@ -11,7 +11,7 @@ If you need assistance, contact support@autopi.io.
 :::
 
 ### Prerequisites
-Before starting, complete the initial [setup guide](https://docs.autopi.io/getting_started/autopi_canfd_pro/).
+Before starting, complete the initial [setup guide](/getting_started/autopi_canfd_pro/).
 
 ---
 
@@ -134,7 +134,7 @@ modem.connection execute AT#FWSWITCH=40,1
 Restart the device and verify again.
 
 :::tip
-For additional modem commands and examples, see [Core Commands - Modem](https://docs.autopi.io/core/commands/core-commands-modem/).
+For additional modem commands and examples, see [Core Commands - Modem](/core/commands/core-commands-modem/).
 :::
 
 ---
@@ -281,7 +281,7 @@ Then re-run ping and curl.
 ### Collect Logs for Support
 
 If the issue persists, collect logs before opening a support request.
-Follow this guide to export relevant logs: [AutoPi Logs Guide](https://docs.autopi.io/developer_guides/autopi-logs/)
+Follow this guide to export relevant logs: [AutoPi Logs Guide](/developer_guides/autopi-logs/)
 
 ---
 
@@ -296,5 +296,5 @@ By this point, you should have verified:
 1. MTU tuning and DNS/cloud connectivity tests.
 
 :::note
-If you open a support case, include the full output from all commands used in this guide, along with the collected [Logs](https://docs.autopi.io/developer_guides/autopi-logs/).
+If you open a support case, include the full output from all commands used in this guide, along with the collected [Logs](/developer_guides/autopi-logs/).
 :::

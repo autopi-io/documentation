@@ -1,11 +1,11 @@
-# Introduction
+# AutoPi Mini Hardware
 
 > This section has a few guides written out that are specifically for the AutoPi Mini devices. Getting Started | Device Specifications | Create Loggers |...
 
 This section has a few guides written out that are specifically for the [AutoPi](https://www.autopi.io) [Mini](https://www.autopi.io/hardware/autopi-mini) devices. 
 
 ## Quick Links
-[Getting Started](https://docs.autopi.io/getting_started/autopi_mini/) | [Device Specifications](https://docs.autopi.io/hardware/autopi_mini/device_specifications/) | [Create Loggers](https://docs.autopi.io/getting_started/autopi_mini/create-mini-loggers/) | [Data Troubleshooting](https://docs.autopi.io/getting_started/autopi_mini/mini-data-troubleshooting/) | [Advanced settings](https://docs.autopi.io/cloud/device_management/advanced_settings/autopi_mini/)
+[Getting Started](/getting_started/autopi_mini/) | [Device Specifications](/hardware/autopi_mini/device_specifications/) | [Create Loggers](/getting_started/autopi_mini/create-mini-loggers/) | [Data Troubleshooting](/getting_started/autopi_mini/mini-data-troubleshooting/) | [Advanced settings](/cloud/device_management/advanced_settings/autopi_mini/)
 
 ## Key Benefits
 - **4G/LTE with global coverage:** The integrated modem with worldwide coverage.

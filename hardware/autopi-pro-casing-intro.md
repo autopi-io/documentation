@@ -1,4 +1,4 @@
-# Introduction
+# AutoPi CAN-FD Pro IP67 Hardware
 
 > Hardware documentation for the AutoPi CAN-FD Pro with IP67 casing, covering rugged enclosure mounting, antenna wiring, and dual CAN-FD specs.
 
@@ -51,7 +51,7 @@ Augment CAN data with additional sources such as onboard IMU and GPS, or integra
 
 ### Useful links
 
-- [Getting started](https://docs.autopi.io/getting_started/autopi_canfd_pro_casing/) — Steps to follow after receiving your device.
+- [Getting started](/getting_started/autopi_canfd_pro_casing/) — Steps to follow after receiving your device.
 
 **Accessories:**
 - [OBD-II Extension Cable](https://shop.autopi.io/products/obd-ii-extension-cable?pr_prod_strat=jac&pr_rec_id=f2111200b&pr_rec_pid=8619775328605&pr_ref_pid=14961336746333&pr_seq=uniform) — Extends reach for more flexible device placement.

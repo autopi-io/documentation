@@ -135,7 +135,7 @@ Permissions define what actions a user can perform. Users are assigned to permis
 ![Assigning locations to users](/img/cloud/accounts/create_new_user_location_access.png)
 
 If you use Locations, users can be assigned access to one or more locations. This ensures users only see relevant data to the associated location.
-Learn more about Locations here: [Locations](https://docs.autopi.io/cloud/fleet_management/locations/)
+Learn more about Locations here: [Locations](/cloud/fleet_management/locations/)
 
 ## Devices 
 The Devices section lists all devices associated with your account. Clicking a device name opens its overview page.
@@ -147,11 +147,11 @@ Key actions include:
 
 ## API Tokens
 API Token allows the user to access the [AutoPi's REST API](https://api.autopi.io). API tokens can be used in many ways, below are some examples: 
-* [Getting started with REST API](https://docs.autopi.io/getting_started/api/)
-* [Command webhook callbacks](https://docs.autopi.io/getting_started/api/command-webhook-callbacks/)
-* [Change device's settings from the REST API](https://docs.autopi.io/getting_started/api/change-device-settings-from-api/)
-* [Export data from API](https://docs.autopi.io/getting_started/api/export-data-from-api/)
-* [Forward device data to your own server](https://docs.autopi.io/getting_started/api/send-device-data-to-own-server/)
+* [Getting started with REST API](/getting_started/api/)
+* [Command webhook callbacks](/getting_started/api/command-webhook-callbacks/)
+* [Change device's settings from the REST API](/getting_started/api/change-device-settings-from-api/)
+* [Export data from API](/getting_started/api/export-data-from-api/)
+* [Forward device data to your own server](/getting_started/api/send-device-data-to-own-server/)
 
 ![API Token creation](/img/cloud/accounts/create_api_token.png)
 
