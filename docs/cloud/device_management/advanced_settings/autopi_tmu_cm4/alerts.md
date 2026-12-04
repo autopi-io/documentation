@@ -1,6 +1,7 @@
 ---
 id: cloud-config-alerts
-title: Alerts
+title: Alerts Advanced Settings
+sidebar_label: Alerts
 description: "Reference for AutoPi TMU CM4 Alerts advanced settings in AutoPi Cloud, detailing configuration options, data types, and default values."
 ---
 

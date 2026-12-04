@@ -78,7 +78,7 @@ Steps to get into advanced settings for DoIP:
 ![DoIP Advanced settings](/img/guides/doip_settings.png)
 
 If you want to enable DoIP on your Autopi device you will need to configure these fields: 
-* **Default Pin Setup** - this setting changes the setup of the pins. You can read more about [DoIP main pinout](https://docs.autopi.io/developer_guides/setting-up-doip/#doip-main-pinout) and [DoIP alternative pinout](https://docs.autopi.io/developer_guides/setting-up-doip/#doip-alternative-pinout) in this guide above. By default this setting is set to main pinout as that one is used more frequently. 
+* **Default Pin Setup** - this setting changes the setup of the pins. You can read more about [DoIP main pinout](/developer_guides/setting-up-doip/#doip-main-pinout) and [DoIP alternative pinout](/developer_guides/setting-up-doip/#doip-alternative-pinout) in this guide above. By default this setting is set to main pinout as that one is used more frequently. 
 * **Enabled** - this setting allow you to enable the DOIP UDS service. By default it is disabled but if you want to start using DoIP, enable it here. 
 * **Host** - specify the hostname or IP of the TCP endpoint of the vehicle to connect to.
 * **No Gateway** - do not use the "eth0" interface as a default gateway.
@@ -104,5 +104,5 @@ The DoIP HAT works in conjunction with specific software components on the AutoP
 4. Once you have found the UDS command you want to use, you can run the additional help command to receive more information, for example: `doip.uds help change_session`
 5. Finally you can run an UDS command like this: `doip.uds change_session 1`
 
-You can read about more commands in our [DoIP commands guide](https://docs.autopi.io/core/commands/core-commands-doip/).
-For DoIP manager service commands, see [Core services: DoIP manager](https://docs.autopi.io/core/services/core-services-doip-manager/).
+You can read about more commands in our [DoIP commands guide](/core/commands/core-commands-doip/).
+For DoIP manager service commands, see [Core services: DoIP manager](/core/services/core-services-doip-manager/).

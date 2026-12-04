@@ -18,7 +18,7 @@ Your AutoPi device includes built-in speakers that can be used to deliver spoken
 
 The following resources cover everything available for audio on your device:
 
-- **Audio Manager** — handles all requests to play audio through the connected speaker. Detailed documentation on the audio manager service, including its handlers and a description of how it works: [Audio Manager](https://docs.autopi.io/core/services/core-services-audio-manager/). 
+- **Audio Manager** — handles all requests to play audio through the connected speaker. Detailed documentation on the audio manager service, including its handlers and a description of how it works: [Audio Manager](/core/services/core-services-audio-manager/). 
 
     <p align="center">
         <img src="/img/cloud/device_management/advanced_settings/audio/audio_manager_services.png" alt="Audio Manager Service" width="95%" />
@@ -28,9 +28,9 @@ The following resources cover everything available for audio on your device:
   - `audio.aplay` — play a given audio file using the `aplay` command.
   - `audio.espeak` — speak a given text using the `espeak` command.
 
-  For a full reference of all audio commands: [Audio Commands](https://docs.autopi.io/core/commands/core-commands-audio/).
+  For a full reference of all audio commands: [Audio Commands](/core/commands/core-commands-audio/).
 
-- **Audio Settings** — the available audio configuration options in AutoPi Cloud: [Audio Settings](https://docs.autopi.io/cloud/device_management/advanced_settings/autopi_tmu_cm4/cloud-config-audio/). 
+- **Audio Settings** — the available audio configuration options in AutoPi Cloud: [Audio Settings](/cloud/device_management/advanced_settings/autopi_tmu_cm4/cloud-config-audio/). 
 
 
 
@@ -70,5 +70,5 @@ To disable the default speak alerts:
 Once saved, the device will no longer play spoken alerts.
 
 :::tip
-If you need to apply this change across multiple devices, use the **Templates** feature to configure the setting once and roll it out to all devices associated with that template. This avoids the need to update each device individually. Read more here: [Templates](https://docs.autopi.io/cloud/device_management/templates/)
+If you need to apply this change across multiple devices, use the **Templates** feature to configure the setting once and roll it out to all devices associated with that template. This avoids the need to update each device individually. Read more here: [Templates](/cloud/device_management/templates/)
 :::

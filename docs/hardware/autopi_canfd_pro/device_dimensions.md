@@ -32,6 +32,6 @@ If you need extra reach or want to place the device somewhere more convenient, w
 <br>
 </br>
 Want to dive deeper into setup details? Check out these guides:
-* OBD Connector Pinout: read more [here](https://docs.autopi.io/hardware/autopi_canfd_pro/pro-obd-connector-pinout/)   
-* Mounting holes for using mounts in the vehicle and examples of device mounts: read more [here](https://docs.autopi.io/hardware/autopi_canfd_pro/mounting_options/)
+* OBD Connector Pinout: read more [here](/hardware/autopi_canfd_pro/pro-obd-connector-pinout/)   
+* Mounting holes for using mounts in the vehicle and examples of device mounts: read more [here](/hardware/autopi_canfd_pro/mounting_options/)
 

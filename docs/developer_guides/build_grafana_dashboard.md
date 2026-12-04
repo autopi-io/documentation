@@ -79,7 +79,7 @@ Do not use it for:
 * Continuously reading high-rate CAN logs for dashboard ingestion.
 * Replacing the S3 upload path for bulk analytics data. That split keeps the pipeline simple, scalable, and aligned with the existing CAN-FD Pro setup documented by AutoPi.
 
-> **Note** If you want to learn more about how API works, check out this guide: [Getting started with API](https://docs.autopi.io/getting_started/api/). 
+> **Note** If you want to learn more about how API works, check out this guide: [Getting started with API](/getting_started/api/). 
 
 ---
 
@@ -101,7 +101,7 @@ The AutoPi CAN-FD Pro device supports two types of data logging:
 By default, all data is logged and stored locally on the device. However, you can easily configure the device to upload your logged data directly to an AWS S3 bucket (both Raw data and Decoded data). Here’s how to do it:
 * On your Pro device, go to: CAN Logging → Loggers.
 * Create a new logger or edit an existing one.
-* Navigate to Step 4: Outputs. This is where you define where the logged data should be sent. You can also read more here: [Output handler configuration explained](https://docs.autopi.io/getting_started/autopi_canfd_pro/pro-user-guide/#step-4-outputs). 
+* Navigate to Step 4: Outputs. This is where you define where the logged data should be sent. You can also read more here: [Output handler configuration explained](/getting_started/autopi_canfd_pro/pro-user-guide/#step-4-outputs). 
 
 ![Output handler for S3](/img/getting_started/autopi_canfd_pro/aws_creation/channel_s3_bucket.png)
 
@@ -118,13 +118,13 @@ By default, all data is logged and stored locally on the device. However, you ca
 
 Once saved, your device will begin uploading data to the specified S3 bucket based on the configuration you've chosen.
 
-> **Note:** You can read more about advanced settings for the S3 upload process here: [Advanced settings for Output Handler](https://docs.autopi.io/getting_started/autopi_canfd_pro/pro-user-guide/#advanced-settings-for-output-handler)
+> **Note:** You can read more about advanced settings for the S3 upload process here: [Advanced settings for Output Handler](/getting_started/autopi_canfd_pro/pro-user-guide/#advanced-settings-for-output-handler)
 
 
 
 ### 3.2 AWS account with access to S3, Lambda, IAM, Glue, and Athena
 Ensure that your AWS account is created and that you have access to the following services:
-* [Have an AWS account](https://aws.amazon.com/getting-started/) and ensure the [IAM (Identity and Access Management) console](https://docs.autopi.io/getting_started/autopi_canfd_pro/set_up_AWS_S3_bucket/#step-1-create-users-with-correct-permissions) is set up correctly.
+* [Have an AWS account](https://aws.amazon.com/getting-started/) and ensure the [IAM (Identity and Access Management) console](/getting_started/autopi_canfd_pro/set_up_AWS_S3_bucket/#step-1-create-users-with-correct-permissions) is set up correctly.
 * [Setup your Amazon S3](https://aws.amazon.com/s3/getting-started/)
 * [Setup your AWS Lambda](https://docs.aws.amazon.com/lambda/)
 * [Setup your AWS Glue](https://aws.amazon.com/glue/?nc2=type_a)
@@ -648,7 +648,7 @@ Check whether the query filters on partition columns such as device_id, channel,
 Check that Grafana's AWS identity can run Athena queries, access Glue metadata, and write to the Athena query result S3 path. Also verify the selected Athena workgroup and region match your dataset.
 
 **Input format does not match the Lambda parser**
-Download a real sample file from the raw bucket and adapt the parser to the exact structure. The provided Lambda code is a starting point, not a guarantee of a perfect match to every logger output format. Our [CAN logging guide](https://docs.autopi.io/getting_started/autopi_canfd_pro/pro-user-guide/) is the right reference point for understanding what the device produces.
+Download a real sample file from the raw bucket and adapt the parser to the exact structure. The provided Lambda code is a starting point, not a guarantee of a perfect match to every logger output format. Our [CAN logging guide](/getting_started/autopi_canfd_pro/pro-user-guide/) is the right reference point for understanding what the device produces.
 
 ---
 

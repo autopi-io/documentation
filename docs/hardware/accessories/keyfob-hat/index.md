@@ -1,6 +1,7 @@
 ---
 id: keyfob-intro
-title: Introduction
+title: AutoPi Keyfob HAT Overview
+sidebar_label: Introduction
 slug: /hardware/accessories/keyfob-hat/keyfob-intro
 description: "The keyless entry solution described here only works with the AutoPi TMU CM4 and newer editions This guide provides a general technical overview..."
 ---
@@ -13,7 +14,7 @@ The keyless entry solution described here only works with the [AutoPi](https://w
 This guide provides a general technical overview of the [AutoPi](https://www.autopi.io) Keyless solution. 
 
 :::note
-To learn more about managing key fobs, see [Key Fob Manager](https://docs.autopi.io/core/services/core-services-key-fob-manager/).
+To learn more about managing key fobs, see [Key Fob Manager](/core/services/core-services-key-fob-manager/).
 :::
 
 <p align="center">

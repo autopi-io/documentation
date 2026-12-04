@@ -1,6 +1,7 @@
 ---
 id: cloud-config-tracking
-title: Tracking
+title: Tracking Advanced Settings
+sidebar_label: Tracking
 description: "Configure AutoPi TMU CM4 Tracking advanced settings in AutoPi Cloud, including Gnss, Logger parameters, data types, and default values."
 ---
 

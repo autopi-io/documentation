@@ -1,6 +1,7 @@
 ---
 id: api-intro
-title: Getting Started 
+title: AutoPi REST API Getting Started
+sidebar_label: Getting Started
 supportedDevices: ['mini','cm4','pro','pro_case']
 description: "This guide will walk you through accessing and using the AutoPi REST API. You'll learn how to authenticate using API tokens or JWT tokens."
 ---

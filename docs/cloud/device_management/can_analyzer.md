@@ -90,8 +90,8 @@ This listens to all CAN frames being broadcast on the bus. This is required beca
 6. Create bus, if you are sure of a Vehicle Bus used by your vehicle. 
 
 This process is essential when:
-    * Vehicle protocol is unknown. You can read more here: [Setting up CAN Bus Protocol](https://docs.autopi.io/getting_started/autopi_tmu_cm4/create-loggers-cm4/#use-can-analyzer-sniffer).
-    * Working with heavy-duty (J1939) or proprietary buses. You can read more here: [Heavy Duty Vehicles/ J1939 Protocol](https://docs.autopi.io/getting_started/heavy_duty_vehicles/j1939-getting-started-guide/).
+    * Vehicle protocol is unknown. You can read more here: [Setting up CAN Bus Protocol](/getting_started/autopi_tmu_cm4/create-loggers-cm4/#use-can-analyzer-sniffer).
+    * Working with heavy-duty (J1939) or proprietary buses. You can read more here: [Heavy Duty Vehicles/ J1939 Protocol](/getting_started/heavy_duty_vehicles/j1939-getting-started-guide/).
 
 ---
 

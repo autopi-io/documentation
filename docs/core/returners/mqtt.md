@@ -1,6 +1,7 @@
 ---
 id: core-returners-mqtt
-title: Mqtt
+title: MQTT Returner
+sidebar_label: Mqtt
 description: "AutoPi Core Mqtt returner documentation. Return a result to MQTT. EXAMPLE salt test.ping --return mqtt --returnkwargs {'host': '127.0.0.1'."
 ---
 

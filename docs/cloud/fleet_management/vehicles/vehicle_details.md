@@ -93,7 +93,7 @@ Dashboards are grouped into three categories:
 3. **Shared** — dashboards shared by admin users in your organization
 
 :::note
-Users with Admin permissions can create dashboards and push them to specific vehicles based on vehicle type or Make/Model. Learn more: [Shared Dashboards](https://docs.autopi.io/cloud/fleet_management/configurations/dashboards/#creating-a-shared-dashboard).
+Users with Admin permissions can create dashboards and push them to specific vehicles based on vehicle type or Make/Model. Learn more: [Shared Dashboards](/cloud/fleet_management/configurations/dashboards/#creating-a-shared-dashboard).
 :::
 
 ![Vehicles dashboard](/img/cloud/fleet_management/vehicles/vehicle_details/vehicles_multiple_dashboards.png)
@@ -175,7 +175,7 @@ Click any trip to view its complete route on the map along with the distance tra
 - Average distance and duration per trip.
 
 :::info
-For more detailed information on trip management and analysis, see [Trips](https://docs.autopi.io/cloud/fleet_management/vehicles/trips/).
+For more detailed information on trip management and analysis, see [Trips](/cloud/fleet_management/vehicles/trips/).
 :::
 
 ---

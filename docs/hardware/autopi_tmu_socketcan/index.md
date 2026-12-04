@@ -1,7 +1,8 @@
 ---
 id: SocketCAN-intro
-title: Introduction
-description: "This section has a few guides written out that are specifically for third generation (TMU) devices. Some of the knowledge may be transferrable..."
+title: AutoPi TMU SocketCAN Hardware
+sidebar_label: Introduction
+description: "Hardware reference for the AutoPi TMU SocketCAN device, covering dimensions, mounting holes, connector overview, and OBD-II pinout."
 ---
 
 This section has a few guides written out that are specifically for third generation (TMU) devices.

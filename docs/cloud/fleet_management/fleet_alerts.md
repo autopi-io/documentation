@@ -1,6 +1,7 @@
 ---
 id: fleet-alerts
-title: Alerts
+title: Fleet Alerts
+sidebar_label: Alerts
 supportedDevices: ['mini','cm4','pro','pro_case']
 description: "The Fleet Alerts page is your centralized place for monitoring all active alerts across your entire fleet. No need to check each vehicle one by one..."
 ---

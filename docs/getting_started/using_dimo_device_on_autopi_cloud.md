@@ -31,7 +31,7 @@ though this can be done later. Click "Create account".
 
 ![Sign Up](/img/getting_started/dimo/sign_up.png)
 
-For more details, see: [Setting up a User Account](https://docs.autopi.io/getting_started/autopi_tmu_cm4/#1-setting-up-user-account)
+For more details, see: [Setting up a User Account](/getting_started/autopi_tmu_cm4/#1-set-up-your-user-account)
 
 Save your login email address; you will need it in the next step.
 
@@ -50,13 +50,13 @@ This allows AutoPi's team to configure the server connection and set up the nece
 You'll receive a response from AutoPi support containing:
 
 - Your device's board version.
-- A link to the reflashing guide: [Reflashing Your Device](https://docs.autopi.io/developer_guides/reflashing-your-device/).
+- A link to the reflashing guide: [Reflashing Your Device](/developer_guides/reflashing-your-device/).
 
 Keep this information handy for the next steps.
 
 ## Step 5: Reflash Your Device
 
-Reflashing migrates your device from the DIMO server to the AutoPi server. Follow the detailed instructions in the reflashing guide: **[Reflashing Your Device →](https://docs.autopi.io/developer_guides/reflashing-your-device/)**
+Reflashing migrates your device from the DIMO server to the AutoPi server. Follow the detailed instructions in the reflashing guide: **[Reflashing Your Device →](/developer_guides/reflashing-your-device/)**
 
 :::warning
 Reflashing erases the existing software on your device. Make sure you have backed up any critical local data before proceeding.
@@ -100,7 +100,7 @@ Please note that the text side of the SIM card must face up and the "triangle" e
 
 ![AutoPi.io - SIM card location](/img/getting_started/getting_started/sim_card.png)
 
-Connect to your device's local administration interface and update the APN (Access Point Name) to **nxt20.net**. This ensures your device connects to the AutoPi network: **[Local Administration Setup →](https://docs.autopi.io/getting_started/autopi_tmu_cm4/#7-connect-to-local-administration)**
+Connect to your device's local administration interface and update the APN (Access Point Name) to **nxt20.net**. This ensures your device connects to the AutoPi network: **[Local Administration Setup →](/getting_started/autopi_tmu_cm4/#7-configure-the-apn-in-local-administration)**
 
 Here's how you configure the APN settings:
 
@@ -138,9 +138,9 @@ Now that your device is up and running, here are a few suggestions to help you g
 - **Explore the AutoPi Cloud**: Dive into the AutoPi Cloud platform to explore all 
   the features available to you, such as real-time vehicle monitoring, 
   advanced analytics, and customizable alerts. 
-- **Check Out Our Documentation**: Our [documentation page](https://docs.autopi.io/) 
+- **Check Out Our Documentation**: Our [documentation page](/) 
   is a great resource for learning more about advanced features, troubleshooting, 
   and getting the most out of your device. 
-- **Build your Nested Accounts and Invite New Users**: AutoPi Cloud uses a multi-tenant architecture, which means multiple accounts (tenants) share the same platform and infrastructure, while all data, configurations, and user access remain securely isolated. You can read more here: [Account management](https://docs.autopi.io/cloud/accounts/). 
+- **Build your Nested Accounts and Invite New Users**: AutoPi Cloud uses a multi-tenant architecture, which means multiple accounts (tenants) share the same platform and infrastructure, while all data, configurations, and user access remain securely isolated. You can read more here: [Account management](/cloud/accounts/). 
 
 Start with the Cloud section to learn about device management, data logging, and advanced configurations. If you need additional support, our team is happy to help. Contact us at **support@autopi.io** or through the support form in the AutoPi Cloud platform.

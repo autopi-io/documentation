@@ -1,6 +1,7 @@
 ---
 id: geofences
-title: Geofences
+title: Device Geofences
+sidebar_label: Geofences
 supportedDevices: ['cm4']
 description: "> Note: This functionality is only available for devices that had Device Geofences set up in the past. > For new setups."
 ---
@@ -11,7 +12,7 @@ import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
 ---
 
 > **Note:** This functionality is only available for devices that had **Device Geofences** set up in the past.  
-> For new setups, we recommend using **[Fleet Geofences](https://docs.autopi.io/cloud/fleet_management/vehicles/fleet-geofences/)**, which provide improved functionality and easier management.
+> For new setups, we recommend using **[Fleet Geofences](/cloud/fleet_management/vehicles/fleet-geofences/)**, which provide improved functionality and easier management.
 
 
 
@@ -79,7 +80,7 @@ These events are sent to the AutoPi Cloud, where they can be used for monitoring
 
 ## Use Geofences with Templates
 
-Device geofences are typically assigned to a **single device**. To apply the same geofence to multiple devices, use **[Templates](https://docs.autopi.io/cloud/device_management/templates/)**.
+Device geofences are typically assigned to a **single device**. To apply the same geofence to multiple devices, use **[Templates](/cloud/device_management/templates/)**.
 
 ![Use geofences with Templates](/img/cloud/device_management/device_geofences/template_geofences.png)
 
@@ -98,7 +99,7 @@ This allows you to deploy geofences across multiple devices efficiently.
 
 ## Use Device Geofences with Triggers
 
-Geofence events can be used together with **[Triggers](https://docs.autopi.io/cloud/device_management/a-guide-to-triggers/)** to automate actions.
+Geofence events can be used together with **[Triggers](/cloud/device_management/a-guide-to-triggers/)** to automate actions.
 
 ### Example Use Case
 
@@ -120,5 +121,5 @@ Geofence events can be used together with **[Triggers](https://docs.autopi.io/cl
 
 ---
 
-> **Recommendation:** For improved usability and fleet-wide management, consider using **[Fleet Geofences](https://docs.autopi.io/cloud/fleet_management/vehicles/fleet-geofences/)**, which provide a more scalable and user-friendly approach.
+> **Recommendation:** For improved usability and fleet-wide management, consider using **[Fleet Geofences](/cloud/fleet_management/vehicles/fleet-geofences/)**, which provide a more scalable and user-friendly approach.
 

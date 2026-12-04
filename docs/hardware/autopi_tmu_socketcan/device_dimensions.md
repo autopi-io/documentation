@@ -1,7 +1,8 @@
 ---
 id: device_dimensions
-title: Device Dimensions
-description: "Learn how to configure and use Device Dimensions with AutoPi devices and AutoPi Cloud in the official AutoPi hardware, Cloud, and Core documentation."
+title: TMU SocketCAN Device Dimensions
+sidebar_label: Device Dimensions
+description: "Physical enclosure dimensions and mechanical measurements for the AutoPi TMU SocketCAN device to help plan vehicle installation."
 ---
 
 ![Device dimensions](/img/hardware/autopi_tmu_socketcan/device_dimensions/device_dimensions_4.png)

@@ -1,6 +1,7 @@
 ---
 id: mounting_options
-title: Mounting Options
+title: CAN-FD Pro Mounting Options
+sidebar_label: Mounting Options
 supportedDevices: ['pro']
 description: "This guide explores all available mounting options for your AutoPi CAN-FD Pro device, from permanent custom installations using built-in mounting holes..."
 ---

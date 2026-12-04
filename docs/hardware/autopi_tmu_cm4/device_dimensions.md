@@ -1,6 +1,7 @@
 ---
 id: device_dimensions
-title: Device Dimensions
+title: AutoPi TMU CM4 Device Dimensions
+sidebar_label: Device Dimensions
 supportedDevices: ['cm4']
 description: "In this guide, you’ll find all the necessary device dimensions to make sure your device fits seamlessly into your vehicle."
 ---

@@ -42,7 +42,7 @@ The table includes the following information for each asset type:
 * **Actions** – click the three-dot menu to edit or delete an asset type.
 
 :::note
-Asset type creation and editing are available only to users with **Account Administrator** permission. Refer to the [Accounts permissions](https://docs.autopi.io/cloud/accounts/) guide for more information.
+Asset type creation and editing are available only to users with **Account Administrator** permission. Refer to the [Accounts permissions](/cloud/accounts/) guide for more information.
 :::
 
 ---

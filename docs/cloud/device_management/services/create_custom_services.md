@@ -2,7 +2,7 @@
 id: create-custom-services
 title: Create Custom Services
 supportedDevices: ['cm4','pro','pro_case']
-description: "Services, also referred to as managers, are background processes that run independently on the device, each managed by the Salt minion parent process."
+description: "Step-by-step guide to creating custom background services in AutoPi Cloud to run your own Python workers and workflows on devices."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

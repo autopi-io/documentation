@@ -1,6 +1,7 @@
 ---
 id: hardware-intro
-title: Introduction
+title: AutoPi Hardware Documentation
+sidebar_label: Introduction
 description: "This section contains hardware documentation for current and legacy AutoPi devices, along with supported accessories and adapter cables."
 ---
 

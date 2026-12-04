@@ -1,6 +1,7 @@
 ---
 id: cloud-config-mqtt
-title: Mqtt
+title: MQTT Advanced Settings
+sidebar_label: Mqtt
 description: "Configure AutoPi TMU CM4 Mqtt advanced settings in AutoPi Cloud, including Broker, Returner parameters, data types, and default values."
 ---
 

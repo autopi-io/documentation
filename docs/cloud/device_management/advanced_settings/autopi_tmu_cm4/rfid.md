@@ -1,6 +1,7 @@
 ---
 id: cloud-config-rfid
-title: Rfid
+title: RFID Advanced Settings
+sidebar_label: Rfid
 description: "Reference for AutoPi TMU CM4 Rfid advanced settings in AutoPi Cloud, detailing configuration options, data types, and default values."
 ---
 

@@ -1,6 +1,7 @@
 ---
 id: core-commands-bluetooth
-title: Bluetooth
+title: Bluetooth Core Commands
+sidebar_label: Bluetooth
 description: "AutoPi Core Bluetooth commands reference covering bluetooth.help, bluetooth.scan with parameters and usage examples for managing your AutoPi device."
 ---
 

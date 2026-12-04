@@ -1,6 +1,7 @@
 ---
 id: introduction
-title: Introduction
+title: Vehicle Trips in AutoPi Cloud
+sidebar_label: Introduction
 supportedDevices: ['mini','cm4','pro','pro_case']
 description: "The Trips section provides comprehensive information about vehicle trips. Trips are automatically detected based on events sent from your device."
 ---

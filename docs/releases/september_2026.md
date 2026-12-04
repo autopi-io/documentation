@@ -1,7 +1,8 @@
 ---
 sidebar_position: 9960
 id: september-2026
-title: September 2026
+title: September 2026 Releases
+sidebar_label: September 2026
 supportedDevices: ['mini','cm4','pro','pro_case']
 description: "AutoPi September 2026 release notes highlighting key new features, UI improvements, bug fixes, and platform updates across Cloud and Core."
 ---
@@ -20,10 +21,10 @@ You can now create and manage Asset Types and associate vehicles with a specific
 ![Asset Types Table](/img/releases/september_2026/asset_types_preview2.png)
 
 :::note
-All asset type related changes (creating and editing) are available only to users with Account Administrator permission. Read more here: [User Permissions](https://docs.autopi.io/cloud/accounts/#modifying-user-permissions). 
+All asset type related changes (creating and editing) are available only to users with Account Administrator permission. Read more here: [User Permissions](/cloud/accounts/#modifying-user-permissions). 
 :::
 
-Read more about how to use this new functionality here: [Asset Types Guide](https://docs.autopi.io/cloud/fleet_management/configurations/asset-types/). 
+Read more about how to use this new functionality here: [Asset Types Guide](/cloud/fleet_management/configurations/asset-types/). 
 
 
 ### Terminology 

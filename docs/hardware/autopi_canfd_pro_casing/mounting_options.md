@@ -1,6 +1,7 @@
 ---
 id: mounting-options-pro
-title: Mounting Options
+title: CAN-FD Pro IP67 Mounting Options
+sidebar_label: Mounting Options
 supportedDevices: ['pro_case']
 description: "Do you need more flexibility when installing your AutoPi CAN-FD Pro with the IP67 casing? No worries, there are several practical options to make..."
 ---

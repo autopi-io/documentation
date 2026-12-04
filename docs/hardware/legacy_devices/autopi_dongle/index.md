@@ -1,6 +1,7 @@
 ---
 id: gen-2-intro
-title: Introduction
+title: AutoPi Dongle Gen 2 (Legacy)
+sidebar_label: Introduction
 description: "In this section, we will explore specifics about the generation 2 devices. On this page, you will find general information like the GPIO pinout..."
 ---
 

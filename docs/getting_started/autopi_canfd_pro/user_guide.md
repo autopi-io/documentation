@@ -32,9 +32,9 @@ CAN Logging captures traffic from your vehicle's CAN bus using two dedicated int
 This command is a great tool to see the current status of your data logger(s) in real time. You can run this command in 3 ways: 
 * If the device is connected to the internet it can be done through the cloud terminal on AutoPi cloud.
 * If you have direct SSH access to the device via LAN or VPN you can use the autopi terminal command.
-  * You can check out this guide: [How to SSH to your device](https://docs.autopi.io/developer_guides/how-to-ssh-to-your-device/)
-  * For using Tailscale, you can check out this guide: [How to connect to Tailscale](https://docs.autopi.io/developer_guides/how_to_connect_to_tailscale/)
-* If you are nearby the device and can connect to it's local WiFi hotspot you can do it from the local admin UI on local.autopi.io. Here is a guide: [Local development workflow](https://docs.autopi.io/developer_guides/local-development-workflow/)
+  * You can check out this guide: [How to SSH to your device](/developer_guides/how-to-ssh-to-your-device/)
+  * For using Tailscale, you can check out this guide: [How to connect to Tailscale](/developer_guides/how_to_connect_to_tailscale/)
+* If you are nearby the device and can connect to it's local WiFi hotspot you can do it from the local admin UI on local.autopi.io. Here is a guide: [Local development workflow](/developer_guides/local-development-workflow/)
 
 Below is an example of the output of the command:
 ```python
@@ -311,7 +311,7 @@ At the moment [AutoPi CAN-FD Pro](https://shop.autopi.io/products/autopi-can-fd-
     * **Max File Age Rollover Trigger** - The maximum allowed age before rollover of the output file.
 
   :::note
-  If you want to access the files through the wifi hotspot, you can follow this guide: [Accessing files via SFTP/SCP on AutoPi CAN-FD Pro device](https://docs.autopi.io/getting_started/autopi_canfd_pro/accessing-files-via-sftp-on-autopi/). 
+  If you want to access the files through the wifi hotspot, you can follow this guide: [Accessing files via SFTP/SCP on AutoPi CAN-FD Pro device](/getting_started/autopi_canfd_pro/accessing-files-via-sftp-on-autopi/). 
   :::
 
        
@@ -345,7 +345,7 @@ At the moment [AutoPi CAN-FD Pro](https://shop.autopi.io/products/autopi-can-fd-
     * **Include stacktrace in Error File** (advanced) - also include stackstrace in the error file when decoding of a CAN message fails?
 
   :::note
-  If you want to access the files through the wifi hotspot, you can follow this guide: [Accessing files via SFTP/SCP on AutoPi CAN-FD Pro device](https://docs.autopi.io/getting_started/autopi_canfd_pro/accessing-files-via-sftp-on-autopi/). 
+  If you want to access the files through the wifi hotspot, you can follow this guide: [Accessing files via SFTP/SCP on AutoPi CAN-FD Pro device](/getting_started/autopi_canfd_pro/accessing-files-via-sftp-on-autopi/). 
    :::
 
 
@@ -529,7 +529,7 @@ The Events functionality provides a historical overview of what has been happe
 To view events, navigate to your Device and open the **Events tab**. From there, you can see the full event history and easily filter the results by a specific timeframe or by event tags to focus on what matters most.
 
 :::note
-You can find a complete list of available events and detailed descriptions in our documentation: [AutoPi CAN-FD Pro events](https://docs.autopi.io/cloud/device_management/events/cloud-events-vehicle/#battery-events).
+You can find a complete list of available events and detailed descriptions in our documentation: [AutoPi CAN-FD Pro events](/cloud/device_management/events/cloud-events-vehicle/#battery-events).
 :::
 
 Some examples of commonly used events include:
@@ -597,7 +597,7 @@ Every time the Disk Housekeeper deletes anything, it triggers an event that coul
 * `system/disk_housekeeper/ordinary_purge` - this event is triggered when it reaches ordinary limits (customizable in the advanced settings).
 * `system/disk_housekeeper/critical_purge` - this event is triggered when it reaches critical limits (customizable in the advanced settings).
 
-For more details, see [Core Commands: Disk Housekeeper](https://docs.autopi.io/core/commands/core-commands-disk-housekeeper/). This handler automatically deletes the oldest files when disk space is running full.
+For more details, see [Core Commands: Disk Housekeeper](/core/commands/core-commands-disk-housekeeper/). This handler automatically deletes the oldest files when disk space is running full.
 
 ### Advanced settings for Output Handler 
 Steps to get into advanced settings for output handler: 
@@ -625,7 +625,7 @@ At the moment if you want to access your device remotely using [Tailscale](https
 * **Auth Key** - Specify the Tailscale auth key to be used by the device. Generate a new key on the Tailscale console below 'Settings' > 'Keys'.
 * **Enabled** - by default this setting is not enabled, but if you want to use Tailscale, you just have to enable it here. 
 
-For more information check out this guide: [How to connect to Tailscale on your AutoPi device](https://docs.autopi.io/developer_guides/how_to_connect_to_tailscale/)
+For more information check out this guide: [How to connect to Tailscale on your AutoPi device](/developer_guides/how_to_connect_to_tailscale/)
 
 
 ### Advanced settings for Trips

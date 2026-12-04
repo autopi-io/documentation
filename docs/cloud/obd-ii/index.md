@@ -1,8 +1,9 @@
 ---
 id: obd-ii-intro
-title: Introduction
+title: OBD-II & CAN Bus Logging
+sidebar_label: Introduction
 supportedDevices: ['cm4']
-description: "Working with the CAN bus is on your own risk. Playback and sending commands to the vehicle can be used to control functions in the vehicle affecting..."
+description: "Overview of OBD-II and CAN bus data logging in AutoPi Cloud, covering PID loggers, CAN signal decoding, and diagnostic workflows."
 ---
 import CardGrid from "/components/CardGrid";
 import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';

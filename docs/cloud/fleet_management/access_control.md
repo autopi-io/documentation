@@ -17,12 +17,12 @@ By linking RFID tokens to users and assigning authorized drivers to vehicles, yo
 
 Before using Access Control:
 
-1. [Enable and configure RFID on the AutoPi device](https://docs.autopi.io/developer_guides/rfid-integartion/). To learn more about the underlying service, see [RFID Manager](https://docs.autopi.io/core/services/core-services-rfid-manager/).
+1. [Enable and configure RFID on the AutoPi device](/developer_guides/rfid-integartion/). To learn more about the underlying service, see [RFID Manager](/core/services/core-services-rfid-manager/).
 2. [Add an RFID token to each user who needs vehicle access](#assign-rfid-tokens-to-users).
 3. [Assign each driver to the vehicles they are authorized to use](#assign-drivers-to-vehicles).
 
 :::note
-To see the **Access Control** tab, your user account must have the `Access Control Management` permission. You can read more here: [Permission Groups](https://docs.autopi.io/cloud/accounts/#modifying-user-permissions).
+To see the **Access Control** tab, your user account must have the `Access Control Management` permission. You can read more here: [Permission Groups](/cloud/accounts/#modifying-user-permissions).
 :::
 
 ---
@@ -59,7 +59,7 @@ A vehicle can have multiple assigned drivers, and a driver can be assigned to mu
 
 The **Assign Drivers** button becomes available after you select at least one vehicle. You can also manage driver assignments from the Access Control page or review a driver's vehicles from the **Assigned Vehicles** tab in their user profile.
 
-For more information about managing vehicles and driver assignments, see [Vehicles List](https://docs.autopi.io/cloud/fleet_management/vehicles/list/).
+For more information about managing vehicles and driver assignments, see [Vehicles List](/cloud/fleet_management/vehicles/list/).
 
 ---
 
@@ -89,6 +89,6 @@ Each RFID scan also generates a system event:
 - `system/rfid/<rfid_token>/authenticated`: the token was authenticated.
 - `system/rfid/<rfid_token>/rejected`: the token was rejected.
 
-If you do not know a card or chip's token ID, scan it and review the resulting event in the device's **Events** tab. For more information, see [RFID Events](https://docs.autopi.io/cloud/device_management/events/cloud-events-system/#rfid-events).
+If you do not know a card or chip's token ID, scan it and review the resulting event in the device's **Events** tab. For more information, see [RFID Events](/cloud/device_management/events/cloud-events-system/#rfid-events).
 
-You can use these events to create custom triggers for rejected tokens, including email notifications and fleet administrator alerts. See [Custom Triggers](https://docs.autopi.io/cloud/device_management/a-guide-to-triggers/) for configuration instructions.
+You can use these events to create custom triggers for rejected tokens, including email notifications and fleet administrator alerts. See [Custom Triggers](/cloud/device_management/a-guide-to-triggers/) for configuration instructions.

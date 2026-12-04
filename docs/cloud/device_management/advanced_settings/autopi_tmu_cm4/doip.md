@@ -1,6 +1,7 @@
 ---
 id: cloud-config-doip
-title: Doip
+title: DoIP Advanced Settings
+sidebar_label: Doip
 description: "Reference for AutoPi TMU CM4 Doip advanced settings in AutoPi Cloud, detailing configuration options, data types, and default values."
 ---
 

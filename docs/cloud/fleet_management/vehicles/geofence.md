@@ -1,6 +1,7 @@
 ---
 id: fleet-geofences 
-title: Geofences
+title: Fleet Geofences
+sidebar_label: Geofences
 supportedDevices: ['mini','cm4','pro','pro_case']
 description: "This guide will walk you through creating and managing geofences for your AutoPi fleet. Geofences are virtual boundaries that enable real-time vehicle..."
 ---
@@ -47,7 +48,7 @@ Click **Create** to open the configuration panel with three tabs: **Details**, *
 
 In the **Default Notification** section:
 - Select one or more notification channels to receive alerts when vehicles enter or exit the geofence.
-- Note: notification channels are configured once in [Notification Channels](https://docs.autopi.io/cloud/fleet_management/configurations/notification-channels/) and then reused here.
+- Note: notification channels are configured once in [Notification Channels](/cloud/fleet_management/configurations/notification-channels/) and then reused here.
 - Notifications will be sent through your chosen channels when geofence events occur.
 
 **Step 3: Draw the Geofence Boundary**
@@ -63,8 +64,8 @@ In the **Groups+Locations** tab:
 
 ![Vehicle Groups Tab](/img/cloud/fleet_management/vehicles/geofences/create_geofence_groups.png)
 
-- If you've created vehicle groups, add them to the geofence to automatically apply the geofence to all vehicles in those groups (see [Vehicle Groups](https://docs.autopi.io/cloud/fleet_management/vehicles/fleet-groups/)).
-- If you've created location, add it to the geofence to automatically apply the geofence to all vehicles in that location (see [Locations](https://docs.autopi.io/cloud/fleet_management/locations/)).
+- If you've created vehicle groups, add them to the geofence to automatically apply the geofence to all vehicles in those groups (see [Vehicle Groups](/cloud/fleet_management/vehicles/fleet-groups/)).
+- If you've created location, add it to the geofence to automatically apply the geofence to all vehicles in that location (see [Locations](/cloud/fleet_management/locations/)).
 - Use the search filter to find specific groups or locations.
 - Select groups/locations by checking the boxes next to them.
 - Once groups/locations are selected, use the **Actions** menu (top right) to bulk edit notifications, enable/disable groups, or reset notification channels.
@@ -102,7 +103,7 @@ These events are sent to the AutoPi Cloud, where they can be used for monitoring
 
 ### Monitoring Geofence Events
 
-You can view and filter all geofence events in the **Device → [Events](https://docs.autopi.io/cloud/device_management/events/)** tab:
+You can view and filter all geofence events in the **Device → [Events](/cloud/device_management/events/)** tab:
 1. Navigate to your device and go to the **Events** tab.
 2. Use the filter option to search for specific geofence events.
 3. Filter by geofence name (e.g., `vehicle/geofence/Downtown Zone/enter`) to see events for a specific geofence.
@@ -132,7 +133,7 @@ Once active, the reactor will respond to geofence events in real time, directly 
 
 ## Integrating Geofences with Templates
 
-Use **[Templates](https://docs.autopi.io/cloud/device_management/templates/)** to automatically apply geofences to multiple vehicles at once, ensuring consistent geofence coverage across your fleet without manual configuration for each device.
+Use **[Templates](/cloud/device_management/templates/)** to automatically apply geofences to multiple vehicles at once, ensuring consistent geofence coverage across your fleet without manual configuration for each device.
 
 ### How It Works
 
@@ -165,7 +166,7 @@ Create templates for different geofence scenarios (e.g., "Delivery Zones," "Rest
 
 ## Automating Actions with Geofence Events and Triggers
 
-Use **[Triggers](https://docs.autopi.io/cloud/device_management/a-guide-to-triggers/)** to automatically respond to geofence events. Triggers listen for specific geofence events (enter or exit) and perform defined actions such as sending notifications, firing webhooks, or creating alerts.
+Use **[Triggers](/cloud/device_management/a-guide-to-triggers/)** to automatically respond to geofence events. Triggers listen for specific geofence events (enter or exit) and perform defined actions such as sending notifications, firing webhooks, or creating alerts.
 
 ### Common Use Cases
 

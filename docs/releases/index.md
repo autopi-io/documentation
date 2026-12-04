@@ -1,6 +1,6 @@
 ---
 sidebar_position: 1
-id: introduction
+id: releases-intro
 title: Releases
 sidebar_label: Introduction
 supportedDevices: ['mini','cm4','pro','pro_case']

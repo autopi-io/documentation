@@ -1,7 +1,8 @@
 ---
 id: installing-external-antennas
-title: Install External Antennas
-description: "Please read the whole guide in order to have a good understanding of how all the components fit together. You need to be careful not to tear or damange..."
+title: TMU CAN-FD External Antennas
+sidebar_label: Install External Antennas
+description: "Step-by-step instructions for installing external 4G/LTE and GPS antennas on the legacy AutoPi TMU CAN-FD hardware enclosure."
 ---
 
 import useBaseUrl from '@docusaurus/useBaseUrl';

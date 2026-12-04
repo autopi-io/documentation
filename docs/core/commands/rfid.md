@@ -1,6 +1,7 @@
 ---
 id: core-commands-rfid
-title: Rfid
+title: RFID Core Commands
+sidebar_label: Rfid
 description: "AutoPi Core Rfid commands reference covering rfid.loadsettings, rfid.manage with parameters and usage examples for managing your AutoPi device."
 ---
 

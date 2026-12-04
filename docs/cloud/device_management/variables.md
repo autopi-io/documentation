@@ -18,7 +18,7 @@ When needed, global variables can be overridden on individual devices via the **
 
 :::note
 Global Variables are available only to users with **Account Administrator** permission. You can learn more about permissions in AutoPi Cloud here:  
-[Accounts permissions](https://docs.autopi.io/cloud/accounts/)  
+[Accounts permissions](/cloud/accounts/)  
 
 Even without administrator permissions, variables can always be viewed on a specific device under the **Variables** tab.
 :::
@@ -29,9 +29,9 @@ Even without administrator permissions, variables can always be viewed on a spec
 
 Variables are reusable **key-value pairs** that can be referenced inside templates. They function as **keyword replacements**, meaning their values are dynamically injected when a template is applied.
 
-You can read more about how to use: [Global Variables](https://docs.autopi.io/cloud/device_management/global-variables/).
+You can read more about how to use: [Global Variables](/cloud/device_management/global-variables/).
 
-You can read more about how to set up templates: [Templates](https://docs.autopi.io/cloud/device_management/templates/).
+You can read more about how to set up templates: [Templates](/cloud/device_management/templates/).
 
 ### Common Use Cases
 

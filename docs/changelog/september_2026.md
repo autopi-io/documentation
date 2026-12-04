@@ -1,7 +1,8 @@
 ---
 sidebar_position: 10000
 id: september-2026
-title: September 2026
+title: September 2026 Changelog
+sidebar_label: September 2026
 supportedDevices: ['mini','cm4','pro','pro_case']
 description: "AutoPi September 2026 technical changelog detailing Backend, Frontend, and Core platform updates, new features, bug fixes, and improvements."
 ---

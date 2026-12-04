@@ -1,6 +1,7 @@
 ---
 id: core-commands-audio
-title: Audio
+title: Audio Core Commands
+sidebar_label: Audio
 description: "AutoPi Core Audio commands reference covering audio.aplay, audio.espeak, audio.help, audio.manage with parameters and usage examples for managing..."
 ---
 

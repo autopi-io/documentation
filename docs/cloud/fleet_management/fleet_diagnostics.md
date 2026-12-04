@@ -12,7 +12,7 @@ import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
 
 The **Fleet Diagnostics** page provides a centralized overview of all diagnostic error codes currently reported across your entire fleet. It allows you to quickly identify issues, understand their impact, and monitor how frequently they occur across multiple vehicles.
 
-If you want to view diagnostic information for a **specific vehicle only**, you can do so under **Vehicle → Diagnostics**. You can read more about this functionality here: [Vehicle Diagnostics](https://docs.autopi.io/cloud/fleet_management/vehicles/vehicle-details/#diagnostics).
+If you want to view diagnostic information for a **specific vehicle only**, you can do so under **Vehicle → Diagnostics**. You can read more about this functionality here: [Vehicle Diagnostics](/cloud/fleet_management/vehicles/vehicle-details/#diagnostics).
 
 ---
 

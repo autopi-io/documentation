@@ -1,6 +1,7 @@
 ---
 id: cloud-intro
-title: Introduction
+title: AutoPi Cloud Documentation
+sidebar_label: Introduction
 description: "Learn how to use AutoPi Cloud to manage devices, configure data logging, monitor fleets, investigate diagnostics, and integrate with REST APIs."
 ---
 
@@ -26,11 +27,11 @@ AutoPi Cloud is organized around the operational tasks below.
 
 Use **Device Management** to monitor device connectivity, alerts, and software status. From an individual device, you can:
 
-- Configure [loggers](https://docs.autopi.io/cloud/device_management/device-loggers/), [services](https://docs.autopi.io/cloud/device_management/services/), [events](https://docs.autopi.io/cloud/device_management/events/), and [advanced device settings](https://docs.autopi.io/cloud/device_management/advanced_settings/autopi_tmu_cm4/).
-- Deploy [custom code](https://docs.autopi.io/cloud/device_management/custom-code/) and create [triggers](https://docs.autopi.io/cloud/device_management/a-guide-to-triggers/) for event-driven automation.
-- Run remote [commands](https://docs.autopi.io/core/commands/) and [jobs](https://docs.autopi.io/cloud/device_management/cloud-jobs/).
-- Deploy [software updates](https://docs.autopi.io/cloud/device_management/software-updates/) and review configuration changes.
-- Create [templates](https://docs.autopi.io/cloud/device_management/templates/) to apply consistent configurations across multiple devices.
+- Configure [loggers](/cloud/device_management/device-loggers/), [services](/cloud/device_management/services/), [events](/cloud/device_management/events/), and [advanced device settings](/cloud/device_management/advanced_settings/autopi_tmu_cm4/).
+- Deploy [custom code](/cloud/device_management/custom-code/) and create [triggers](/cloud/device_management/a-guide-to-triggers/) for event-driven automation.
+- Run remote [commands](/core/commands/) and [jobs](/cloud/device_management/cloud-jobs/).
+- Deploy [software updates](/cloud/device_management/software-updates/) and review configuration changes.
+- Create [templates](/cloud/device_management/templates/) to apply consistent configurations across multiple devices.
 - Inspect incoming data and troubleshoot device behavior.
 
 Start with the [Device Management overview](/cloud/device_management/).
@@ -40,10 +41,10 @@ Start with the [Device Management overview](/cloud/device_management/).
 Use **Fleet Management** to turn data from your devices into an operational view of your vehicles. You can:
 
 - View vehicle [locations](/cloud/fleet_management/locations/), status, telemetry, and [trips](/cloud/fleet_management/vehicles/trips/).
-- Organize vehicles into [groups](https://docs.autopi.io/cloud/fleet_management/vehicles/fleet-groups/) and [locations](https://docs.autopi.io/cloud/fleet_management/locations/).
-- Configure [geofences](https://docs.autopi.io/cloud/fleet_management/vehicles/fleet-geofences/), [alerts](https://docs.autopi.io/cloud/fleet_management/fleet-alerts/), [dashboards](https://docs.autopi.io/cloud/fleet_management/configurations/dashboards/), [fault codes](https://docs.autopi.io/cloud/fleet_management/configurations/fault-codes/), and [notification channels](https://docs.autopi.io/cloud/fleet_management/configurations/notification-channels/).
-- Define [asset types](https://docs.autopi.io/cloud/fleet_management/configurations/asset-types/) and review RFID activity through [Access Control](https://docs.autopi.io/cloud/fleet_management/access-control/).
-- Review [diagnostics](https://docs.autopi.io/cloud/fleet_management/fleet-diagnostics/) and generate [reports](https://docs.autopi.io/cloud/fleet_management/reports/) for fleet activity and utilization.
+- Organize vehicles into [groups](/cloud/fleet_management/vehicles/fleet-groups/) and [locations](/cloud/fleet_management/locations/).
+- Configure [geofences](/cloud/fleet_management/vehicles/fleet-geofences/), [alerts](/cloud/fleet_management/fleet-alerts/), [dashboards](/cloud/fleet_management/configurations/dashboards/), [fault codes](/cloud/fleet_management/configurations/fault-codes/), and [notification channels](/cloud/fleet_management/configurations/notification-channels/).
+- Define [asset types](/cloud/fleet_management/configurations/asset-types/) and review RFID activity through [Access Control](/cloud/fleet_management/access-control/).
+- Review [diagnostics](/cloud/fleet_management/fleet-diagnostics/) and generate [reports](/cloud/fleet_management/reports/) for fleet activity and utilization.
 
 Start with the [Fleet Management introduction](/cloud/fleet_management/).
 

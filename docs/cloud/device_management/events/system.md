@@ -1,6 +1,7 @@
 ---
 id: cloud-events-system
-title: System
+title: System Events
+sidebar_label: System
 description: "System events relate to the running system of the device. These events apply depending on which peripherals are installed inside the dongle."
 ---
 

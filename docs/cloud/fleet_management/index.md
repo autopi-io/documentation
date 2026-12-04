@@ -1,6 +1,7 @@
 ---
 id: fleet-intro
-title: Introduction
+title: AutoPi Fleet Management
+sidebar_label: Introduction
 description: "Welcome to our documentation page for the Fleet Management part of our AutoPi platform meant to help you streamline your fleet operations from one place."
 ---
 import CardGrid from "/components/CardGrid" ; import useBaseUrl from '@docusaurus/useBaseUrl';

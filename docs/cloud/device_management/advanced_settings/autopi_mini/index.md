@@ -1,6 +1,7 @@
 ---
 id: cloud-config-mini-intro
-title: Introduction
+title: AutoPi Mini Advanced Settings
+sidebar_label: Introduction
 description: "This guide provides detailed instructions for configuring advanced settings on your AutoPi Mini device. You will learn how to optimize communication..."
 ---
 

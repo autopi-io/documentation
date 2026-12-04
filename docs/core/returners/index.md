@@ -1,6 +1,7 @@
 ---
 id: core-returners-intro
-title: Introduction
+title: AutoPi Core Returners
+sidebar_label: Introduction
 supportedDevices: ['cm4', 'pro', 'pro_case']
 description: "This guide provides a comprehensive reference for returners, which are responsible for transferring command results, events."
 ---
@@ -20,12 +21,12 @@ Returner availability depends on the device model and the feature being configur
 
 The following returner types are available in this documentation:
 
-- **[Cloud Returner](https://docs.autopi.io/core/returners/core-returners-cloud/)** - sends data directly to AutoPi Cloud for storage and analysis.
-- **[Cloud JSONL Returner](https://docs.autopi.io/core/returners/core-returners-cloud-jsonl/)** - writes data to cloud storage in JSON Lines (JSONL) format.
-- **[Event Returner](https://docs.autopi.io/core/returners/core-returners-event/)** - sends events to the AutoPi Cloud event system for processing.
-- **[Event Result Returner](https://docs.autopi.io/core/returners/core-returners-event-result/)** - sends results produced by event-triggered actions.
-- **[JSONL Returner](https://docs.autopi.io/core/returners/core-returners-jsonl/)** - writes command results and other data in JSONL format for external processing.
-- **[MQTT Returner](https://docs.autopi.io/core/returners/core-returners-mqtt/)** - sends device data and events to an MQTT broker. See [Configuring MQTT](https://docs.autopi.io/developer_guides/configuring-mqtt/) for setup and usage instructions.
+- **[Cloud Returner](/core/returners/core-returners-cloud/)** - sends data directly to AutoPi Cloud for storage and analysis.
+- **[Cloud JSONL Returner](/core/returners/core-returners-cloud-jsonl/)** - writes data to cloud storage in JSON Lines (JSONL) format.
+- **[Event Returner](/core/returners/core-returners-event/)** - sends events to the AutoPi Cloud event system for processing.
+- **[Event Result Returner](/core/returners/core-returners-event-result/)** - sends results produced by event-triggered actions.
+- **[JSONL Returner](/core/returners/core-returners-jsonl/)** - writes command results and other data in JSONL format for external processing.
+- **[MQTT Returner](/core/returners/core-returners-mqtt/)** - sends device data and events to an MQTT broker. See [Configuring MQTT](/developer_guides/configuring-mqtt/) for setup and usage instructions.
 
 ---
 

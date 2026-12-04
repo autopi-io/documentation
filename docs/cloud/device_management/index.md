@@ -1,6 +1,7 @@
 ---
 id: device-management-intro
-title: Overview
+title: Device Management Overview
+sidebar_label: Overview
 supportedDevices: ['mini','cm4','pro','pro_case']
 description: "This guide will walk you through the Device Management Overview section in AutoPi Cloud, providing centralized visibility into your entire device fleet."
 ---

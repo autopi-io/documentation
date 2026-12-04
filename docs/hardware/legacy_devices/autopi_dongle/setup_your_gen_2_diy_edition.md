@@ -1,7 +1,7 @@
 ---
 id: setup-your-gen-2-diy-edition
 title: Setup Your Gen 2 DiY Edition
-description: "Congratulations on your AutoPi Device, DiY Edition! We're sure that you have some great plans on how to use the device to your liking, but of course."
+description: "Step-by-step hardware assembly guide for setting up the legacy AutoPi Gen 2 DIY Edition with your Raspberry Pi Zero board."
 ---
 
 Congratulations on your [AutoPi](https://www.autopi.io) Device, DiY Edition! We're sure that you have some great plans on how to use

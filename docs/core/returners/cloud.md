@@ -1,6 +1,7 @@
 ---
 id: core-returners-cloud
-title: Cloud
+title: Cloud Returner
+sidebar_label: Cloud
 description: "AutoPi Core Cloud returner documentation. Return a result to Cloud cache. Return any arbitrary data structure to Cloud cache."
 ---
 

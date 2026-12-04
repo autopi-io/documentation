@@ -1,6 +1,7 @@
 ---
 id: core-commands-power
-title: Power
+title: Power Core Commands
+sidebar_label: Power
 description: "AutoPi Core Power commands reference covering power.help, power.hibernate, power.reboot, power.requestreboot with parameters and usage examples..."
 ---
 

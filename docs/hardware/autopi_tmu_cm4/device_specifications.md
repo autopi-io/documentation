@@ -1,6 +1,7 @@
 ---
 id: device_specifications
-title: Technical Specifications
+title: AutoPi TMU CM4 Technical Specs
+sidebar_label: Technical Specifications
 supportedDevices: ['cm4']
 description: "This guide contains everything you need to know about the AutoPi TMU CM4 device's technical specifications. You can also read more on how to Get..."
 ---
@@ -10,7 +11,7 @@ import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
 <DeviceSupportBanner supported={frontMatter.supportedDevices} />
 ---
 
-This guide contains everything you need to know about the AutoPi TMU CM4 device's technical specifications. You can also read more on how to [Get started with AutoPi TMU CM4](https://docs.autopi.io/getting_started/autopi_tmu_cm4/). 
+This guide contains everything you need to know about the AutoPi TMU CM4 device's technical specifications. You can also read more on how to [Get started with AutoPi TMU CM4](/getting_started/autopi_tmu_cm4/). 
 
 Download the official datasheet here: <br/>
 [TMU CM4 Datasheet](https://www.autopi.io/static/pdf/autopi_TMU_CM4_datasheet.pdf)

@@ -1,7 +1,8 @@
 ---
 id: connection-overview
-title: Connection Overview
-description: "This diagram shows the 3.5 CAN-FD generation frontside connections possibilities Sim card slot USER EXT 1 ETH CONN GPIO pins for RPi and external..."
+title: TMU CAN-FD Connection Overview
+sidebar_label: Connection Overview
+description: "Frontside connector and interface diagram for the legacy AutoPi TMU CAN-FD (Gen 3.5) device, highlighting ports and expansion headers."
 ---
 
 ## Connectivity

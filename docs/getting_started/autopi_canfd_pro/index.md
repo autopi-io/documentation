@@ -1,6 +1,7 @@
 ---
 id: pro-guides-intro
-title: Getting started
+title: AutoPi CAN-FD Pro Getting Started
+sidebar_label: Getting Started
 supportedDevices: ['pro']
 description: "This guide walks you through setting up an AutoPi CAN-FD Pro, from creating an account to configuring data output and remote file access."
 ---
@@ -21,18 +22,18 @@ This guide walks you through setting up an AutoPi CAN-FD Pro, from creating an a
 
 Complete the steps in order. If your device includes an AutoPi Cloud subscription and a pre-installed SIM card, you can skip the SIM installation and APN configuration steps.
 
-* Step 1: Set up your account on [AutoPi Cloud](https://my.autopi.io/), you can read more [in this section](https://docs.autopi.io/getting_started/autopi_canfd_pro/#1-setting-up-user-account).
-* Step 2: Register your device on [AutoPi Cloud](https://my.autopi.io/), you can read more [in this section](https://docs.autopi.io/getting_started/autopi_canfd_pro/#2-register-your-device). 
-* Step 3: SIM card installation (if you did not purchased one from us), you can read more [in this section](https://docs.autopi.io/getting_started/autopi_canfd_pro/#3-ensure-sim-connectivity).
-* Step 4: Attach the External Antenna Kit to your AutoPi CAN-FD Pro device, you can read more [in this section](https://docs.autopi.io/getting_started/autopi_canfd_pro/#4-attach-the-external-antenna-kit).
-* Step 5: Locate an OBD port in your vehicle/equipment, you can read more about tips and tricks [in this section](https://docs.autopi.io/getting_started/autopi_canfd_pro/#5-locate-obd-port).
-* Step 6: Device installation to your vehicle's OBD-II port, you can read more [in this section](https://docs.autopi.io/getting_started/autopi_canfd_pro/#6-installation).
-* Step 7: Connect your device to the [AutoPi Cloud](https://my.autopi.io/), you can read more [in this section](https://docs.autopi.io/getting_started/autopi_canfd_pro/#7-connect-to-wifi). 
-* Step 8: Connect to Local Administration on your device, and set up APN User and MTU, you can read more [in this section](https://docs.autopi.io/getting_started/autopi_canfd_pro/#8-connect-to-local-administration). 
-* Step 9: Verify connectivity to ensure your APN setting is set properly, you can read more [in this section](https://docs.autopi.io/getting_started/autopi_canfd_pro/#9-verify-connectivity). This setting is only for users using their own SIM card, if you have purchased a device with AutoPi SIM, you can skip this step. 
-* Step 10: Change your password, you can read more [in this section](https://docs.autopi.io/getting_started/autopi_canfd_pro/#10-finalization).
-* Step 11: Set up output handlers for data (where do you want the captured data to be send to), you can read more [in this guide](https://docs.autopi.io/getting_started/autopi_canfd_pro/pro-user-guide/#step-4-outputs).
-* Step 12: Access the files remotely, you can read more [in this guide](https://docs.autopi.io/getting_started/autopi_canfd_pro/accessing-files-via-sftp-on-autopi/).
+* Step 1: Set up your account on [AutoPi Cloud](https://my.autopi.io/), you can read more [in this section](/getting_started/autopi_canfd_pro/#1-set-up-your-user-account).
+* Step 2: Register your device on [AutoPi Cloud](https://my.autopi.io/), you can read more [in this section](/getting_started/autopi_canfd_pro/#2-register-your-device). 
+* Step 3: SIM card installation (if you did not purchased one from us), you can read more [in this section](/getting_started/autopi_canfd_pro/#3-ensure-sim-connectivity).
+* Step 4: Attach the External Antenna Kit to your AutoPi CAN-FD Pro device, you can read more [in this section](/getting_started/autopi_canfd_pro/#4-attach-the-external-antenna-kit).
+* Step 5: Locate an OBD port in your vehicle/equipment, you can read more about tips and tricks [in this section](/getting_started/autopi_canfd_pro/#5-locate-the-obd-ii-port).
+* Step 6: Device installation to your vehicle's OBD-II port, you can read more [in this section](/getting_started/autopi_canfd_pro/#6-install-the-device).
+* Step 7: Connect your device to the [AutoPi Cloud](https://my.autopi.io/), you can read more [in this section](/getting_started/autopi_canfd_pro/#7-connect-to-the-devices-wi-fi-hotspot). 
+* Step 8: Connect to Local Administration on your device, and set up APN User and MTU, you can read more [in this section](/getting_started/autopi_canfd_pro/#8-configure-the-apn-in-local-administration). 
+* Step 9: Verify connectivity to ensure your APN setting is set properly, you can read more [in this section](/getting_started/autopi_canfd_pro/#9-verify-connectivity). This setting is only for users using their own SIM card, if you have purchased a device with AutoPi SIM, you can skip this step. 
+* Step 10: Change your password, you can read more [in this section](/getting_started/autopi_canfd_pro/#10-finalize-the-setup).
+* Step 11: Set up output handlers for data (where do you want the captured data to be send to), you can read more [in this guide](/getting_started/autopi_canfd_pro/pro-user-guide/#step-4-outputs).
+* Step 12: Access the files remotely, you can read more [in this guide](/getting_started/autopi_canfd_pro/accessing-files-via-sftp-on-autopi/).
 
 
 ## Important Safety and Setup Requirements
@@ -227,7 +228,7 @@ The pre-installed SIM card has a monthly data limit. Avoid using the AutoPi hots
 
 :::note
 If you use a **Verizon Wireless** SIM card, follow the dedicated setup guide:
-[Setting Up Your Device with Verizon Wireless](https://docs.autopi.io/developer_guides/setting-up-a-device-with-verizon-wireless/).
+[Setting Up Your Device with Verizon Wireless](/developer_guides/setting-up-a-device-with-verizon-wireless/).
 :::
 
 If you installed your own SIM card, ask your mobile provider for the correct APN string before continuing. APN settings vary by provider, and an incorrect value will prevent the device from establishing a cellular connection.
@@ -330,8 +331,8 @@ Now that the device is running, you can:
 
 - **Learn about CAN-FD Pro features:** read the [CAN-FD Pro User Guide](/getting_started/autopi_canfd_pro/pro-user-guide/).
 - **Explore the AutoPi Cloud:** try real-time monitoring, analytics, and configurable alerts in the [AutoPi Cloud](https://my.autopi.io/).
-- **Read more documentation:** learn about advanced features and troubleshooting on the [AutoPi documentation site](https://docs.autopi.io/).
-- **Create nested accounts and invite users:** learn how AutoPi Cloud securely separates data, configurations, and access for multiple accounts in [Account Management](https://docs.autopi.io/cloud/accounts/).
+- **Read more documentation:** learn about advanced features and troubleshooting on the [AutoPi documentation site](/).
+- **Create nested accounts and invite users:** learn how AutoPi Cloud securely separates data, configurations, and access for multiple accounts in [Account Management](/cloud/accounts/).
 
 
 

@@ -22,7 +22,7 @@ Docker support enables you to run containerized applications directly on your Au
 - Hardware bridge services for CAN, GPS, and sensor integration.
 
 :::tip New to Docker on AutoPi?
-For an introduction to Docker support, why to use it, and architectural overview, see [Docker on AutoPi](https://docs.autopi.io/cloud/docker-on-autopi/) before following this setup guide.
+For an introduction to Docker support, why to use it, and architectural overview, see [Docker on AutoPi](/cloud/docker-on-autopi/) before following this setup guide.
 :::
 
 :::note Prerequisites

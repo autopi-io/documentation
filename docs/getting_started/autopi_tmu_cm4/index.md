@@ -1,6 +1,7 @@
 ---
 id: guides-intro
-title: Getting Started
+title: AutoPi TMU CM4 Getting Started
+sidebar_label: Getting Started
 supportedDevices: ['cm4']
 description: "This guide walks you through setting up an AutoPi TMU CM4 4G/LTE Edition, from creating an account to connecting the device to the AutoPi Cloud."
 ---
@@ -21,15 +22,15 @@ This guide walks you through setting up an AutoPi TMU CM4 4G/LTE Edition, from c
 
 Complete the steps in order. If your device includes an AutoPi Cloud subscription and a pre-installed SIM card, you can skip the SIM installation and APN configuration steps.
 
-- Create and configure your [AutoPi Cloud account](https://docs.autopi.io/getting_started/autopi_tmu_cm4/#1-setting-up-user-account). 
-- [Register](https://docs.autopi.io/getting_started/autopi_tmu_cm4/#2-register-your-device) your device on the AutoPi platform. 
-- Verify [SIM connectivity](https://docs.autopi.io/getting_started/autopi_tmu_cm4/#3-ensure-sim-connectivity) (if required).
-- Locate and prepare your vehicle's [OBD port](https://docs.autopi.io/getting_started/autopi_tmu_cm4/#4-locate-obd-port). 
-- Physically [install the device](https://docs.autopi.io/getting_started/autopi_tmu_cm4/#5-installation) for optimal performance. 
-- [Connect to the device's Wi-Fi hotspot](https://docs.autopi.io/getting_started/autopi_tmu_cm4/#6-connect-to-device-wifi-hotspot).
-- [Open Local Administration and configure the APN](https://docs.autopi.io/getting_started/autopi_tmu_cm4/#7-connect-to-local-administration) (APN) for 4G/LTE connectivity.
-- [Verify the device's internet and cloud connectivity](https://docs.autopi.io/getting_started/autopi_tmu_cm4/#8-verify-connectivity).
-- [Change the default Wi-Fi password and finalize the setup](https://docs.autopi.io/getting_started/autopi_tmu_cm4/#9-finalization).
+- Create and configure your [AutoPi Cloud account](/getting_started/autopi_tmu_cm4/#1-set-up-your-user-account). 
+- [Register](/getting_started/autopi_tmu_cm4/#2-register-your-device) your device on the AutoPi platform. 
+- Verify [SIM connectivity](/getting_started/autopi_tmu_cm4/#3-ensure-sim-connectivity) (if required).
+- Locate and prepare your vehicle's [OBD port](/getting_started/autopi_tmu_cm4/#4-locate-obd-port). 
+- Physically [install the device](/getting_started/autopi_tmu_cm4/#5-installation) for optimal performance. 
+- [Connect to the device's Wi-Fi hotspot](/getting_started/autopi_tmu_cm4/#6-connect-to-the-devices-wi-fi-hotspot).
+- [Open Local Administration and configure the APN](/getting_started/autopi_tmu_cm4/#7-configure-the-apn-in-local-administration) (APN) for 4G/LTE connectivity.
+- [Verify the device's internet and cloud connectivity](/getting_started/autopi_tmu_cm4/#8-verify-connectivity).
+- [Change the default Wi-Fi password and finalize the setup](/getting_started/autopi_tmu_cm4/#9-finalize-the-setup).
 
 
 ## Important Safety and Setup Requirements
@@ -213,7 +214,7 @@ The pre-installed SIM card has a monthly data limit. Avoid using the AutoPi hots
 
 :::note
 If you use a **Verizon Wireless** SIM card, follow the dedicated setup guide:
-[Setting Up Your Device with Verizon Wireless](https://docs.autopi.io/developer_guides/setting-up-a-device-with-verizon-wireless/).
+[Setting Up Your Device with Verizon Wireless](/developer_guides/setting-up-a-device-with-verizon-wireless/).
 :::
 
 If you installed your own SIM card, ask your mobile provider for the correct APN string before continuing. APN settings vary by provider, and an incorrect value will prevent the device from establishing a cellular connection.
@@ -314,10 +315,10 @@ get the most out of your AutoPi experience:
 - **Explore the AutoPi Cloud**: dive into the AutoPi Cloud platform to explore all 
   the features available to you, such as real-time vehicle monitoring, 
   advanced analytics, and customizable alerts. 
-- **Check Out Our Documentation**: our [documentation page](https://docs.autopi.io/) 
+- **Check Out Our Documentation**: our [documentation page](/) 
   is a great resource for learning more about advanced features, troubleshooting, 
   and getting the most out of your device. 
-- **Build your Nested Accounts and Invite New Users**: AutoPi Cloud uses a multi-tenant architecture, which means multiple accounts (tenants) share the same platform and infrastructure, while all data, configurations, and user access remain securely isolated. You can read more here: [Account management](https://docs.autopi.io/cloud/accounts/). 
+- **Build your Nested Accounts and Invite New Users**: AutoPi Cloud uses a multi-tenant architecture, which means multiple accounts (tenants) share the same platform and infrastructure, while all data, configurations, and user access remain securely isolated. You can read more here: [Account management](/cloud/accounts/). 
 
 
 

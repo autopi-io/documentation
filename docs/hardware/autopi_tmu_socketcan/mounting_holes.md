@@ -1,7 +1,8 @@
 ---
 id: mounting_holes
-title: Mounting Holes
-description: "Learn how to configure and use Mounting Holes with AutoPi devices and AutoPi Cloud in the official AutoPi hardware, Cloud, and Core documentation."
+title: TMU SocketCAN Mounting Holes
+sidebar_label: Mounting Holes
+description: "Mounting hole layout and dimensional drawing for securely fastening the AutoPi TMU SocketCAN enclosure in vehicles or equipment."
 ---
 
 

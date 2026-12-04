@@ -1,6 +1,7 @@
 ---
 id: core-intro
-title: Introduction
+title: AutoPi Core Documentation
+sidebar_label: Introduction
 supportedDevices: ['cm4','pro','pro_case']
 description: "Explore AutoPi Core, the open-source Salt-based software running on AutoPi devices for managing services, commands, returners, and power."
 ---
@@ -18,13 +19,13 @@ This section explains how Core works and provides reference documentation for it
 
 ## What Is AutoPi Core?
 
-AutoPi Core connects the hardware in an [AutoPi](https://www.autopi.io) device with the rest of the AutoPi platform. Its background services manage device components and handle ongoing tasks. For example, the [OBD manager](https://docs.autopi.io/core/services/core-services-obd-manager/) manages communication with the vehicle's OBD-II port, while the [Tracking manager](https://docs.autopi.io/core/services/core-services-tracking-manager/) collects positioning data from the device's GNSS receiver.
+AutoPi Core connects the hardware in an [AutoPi](https://www.autopi.io) device with the rest of the AutoPi platform. Its background services manage device components and handle ongoing tasks. For example, the [OBD manager](/core/services/core-services-obd-manager/) manages communication with the vehicle's OBD-II port, while the [Tracking manager](/core/services/core-services-tracking-manager/) collects positioning data from the device's GNSS receiver.
 
 <p align="center">
   <img src={useBaseUrl('/img/core/power_management/low_level/autopi_core_overview.png')} alt="AutoPi Core Overview" width="800"/>
 </p>
 
-Core also includes execution modules that group commands by function. You can use these commands to interact with the device directly or as part of automated workflows. For example, the [OBD module](https://docs.autopi.io/core/commands/core-commands-obd/) provides commands for communicating with a vehicle through the OBD-II port, and the [EC2X module](https://docs.autopi.io/core/commands/core-commands-ec2x/) provides commands for managing the Quectel cellular and GNSS modem.
+Core also includes execution modules that group commands by function. You can use these commands to interact with the device directly or as part of automated workflows. For example, the [OBD module](/core/commands/core-commands-obd/) provides commands for communicating with a vehicle through the OBD-II port, and the [EC2X module](/core/commands/core-commands-ec2x/) provides commands for managing the Quectel cellular and GNSS modem.
 
 ## Supported Devices
 

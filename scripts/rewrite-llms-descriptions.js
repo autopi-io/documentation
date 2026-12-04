@@ -47,25 +47,74 @@ function main() {
   let rewrites = 0;
   let unresolved = 0;
   let mirrored = 0;
-  const rewritten = lines.map((line) => {
+  const headerLines = [];
+  const sections = new Map([
+    ['Getting Started', []],
+    ['Hardware', []],
+    ['AutoPi Cloud', []],
+    ['AutoPi Core', []],
+    ['Developer Guides', []],
+    ['Releases & Changelogs', []],
+    ['General', []],
+  ]);
+
+  let inToc = false;
+  for (const line of lines) {
+    if (/^##\s+Table of Contents\s*$/i.test(line)) {
+      inToc = true;
+      continue;
+    }
     const m = line.match(ENTRY_RE);
-    if (!m) return line;
+    if (!m) {
+      if (!inToc) headerLines.push(line);
+      continue;
+    }
+    inToc = true;
     const [, prefix, url, sep, oldDesc] = m;
     const sourceFile = resolveSource(url, urlIndex, idIndex);
+    let finalLine = line;
+    let sectionName = sectionForPath(normalizeUrlKey(url));
+
     if (!sourceFile) {
       unresolved += 1;
-      return line;
+    } else {
+      if (mirrorMarkdown(url, sourceFile, sourceToDirKey)) mirrored += 1;
+      const relSource = path.relative(DOCS_ROOT, sourceFile).split(path.sep).join('/');
+      sectionName = sectionForPath(relSource);
+
+      const dirKey = sourceToDirKey.get(sourceFile);
+      const canonicalMdUrl = dirKey
+        ? `${SITE_URL}/${dirKey}/index.md`
+        : `${SITE_URL}/index.md`;
+      const targetUrl = fs.existsSync(
+        dirKey ? path.join(BUILD_DIR, dirKey, 'index.md') : path.join(BUILD_DIR, 'index.md')
+      )
+        ? canonicalMdUrl
+        : url;
+
+      const desc = extractDescription(sourceFile);
+      if (desc) {
+        if (desc !== oldDesc) rewrites += 1;
+        finalLine = `${prefix}${targetUrl}${sep}${desc}`;
+      } else {
+        finalLine = `${prefix}${targetUrl}${sep}${oldDesc}`;
+      }
     }
 
-    if (mirrorMarkdown(url, sourceFile, sourceToDirKey)) mirrored += 1;
+    sections.get(sectionName).push(finalLine);
+  }
 
-    const desc = extractDescription(sourceFile);
-    if (!desc) return line;
-    if (desc !== oldDesc) rewrites += 1;
-    return `${prefix}${url}${sep}${desc}`;
-  });
+  const outLines = [...headerLines];
+  while (outLines.length && outLines[outLines.length - 1].trim() === '') {
+    outLines.pop();
+  }
+  for (const [secTitle, entries] of sections.entries()) {
+    if (!entries.length) continue;
+    outLines.push('', `## ${secTitle}`, '', ...entries);
+  }
+  outLines.push('');
 
-  const output = rewritten.join('\n');
+  const output = outLines.join('\n');
   console.log(
     `[rewrite-llms-descriptions] rewrote ${rewrites} description(s); ` +
     `mirrored ${mirrored} page(s) to <url>/index.md; ` +
@@ -75,6 +124,17 @@ function main() {
   if (output !== original) {
     fs.writeFileSync(LLMS_TXT, output, 'utf8');
   }
+}
+
+function sectionForPath(relPath) {
+  const p = String(relPath || '').replace(/^\/+/, '');
+  if (p.startsWith('getting_started/')) return 'Getting Started';
+  if (p.startsWith('hardware/')) return 'Hardware';
+  if (p.startsWith('cloud/')) return 'AutoPi Cloud';
+  if (p.startsWith('core/')) return 'AutoPi Core';
+  if (p.startsWith('developer_guides/')) return 'Developer Guides';
+  if (p.startsWith('releases/') || p.startsWith('changelog/')) return 'Releases & Changelogs';
+  return 'General';
 }
 
 // Copy the plugin-generated .md at the id-based URL (e.g. /cloud-intro.md) to

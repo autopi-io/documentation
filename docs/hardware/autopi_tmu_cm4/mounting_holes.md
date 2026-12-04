@@ -1,6 +1,7 @@
 ---
 id: mounting_holes
-title: Mounting Holes
+title: AutoPi TMU CM4 Mounting Holes
+sidebar_label: Mounting Holes
 supportedDevices: ['cm4']
 description: "This guide explains how to utilize the mounting holes on your AutoPi TMU CM4 device to create custom installation solutions."
 ---

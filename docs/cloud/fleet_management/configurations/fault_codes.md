@@ -67,7 +67,7 @@ To create an **OBD2 fault code**, fill in the following fields:
 * **Email Notifications** (optional):
   * Enable to receive an email when the fault occurs.
   * Email address – specify the recipient email address.
-* **Notification channel** (optional) – select a notification channel for fault-related updates. Channels are configured once in [Notification Channels](https://docs.autopi.io/cloud/fleet_management/configurations/notification-channels/) and then reused here.
+* **Notification channel** (optional) – select a notification channel for fault-related updates. Channels are configured once in [Notification Channels](/cloud/fleet_management/configurations/notification-channels/) and then reused here.
 
 ---
 
@@ -87,7 +87,7 @@ To create a **J1939 fault code**, provide the following information:
 * **Email Notifications** (optional):
   * Enable to receive email notifications.
   * Email address – specify the recipient email address.
-* **Notification channel** (optional) – select a notification channel for fault-related updates. Channels are configured once in [Notification Channels](https://docs.autopi.io/cloud/fleet_management/configurations/notification-channels/) and then reused here.
+* **Notification channel** (optional) – select a notification channel for fault-related updates. Channels are configured once in [Notification Channels](/cloud/fleet_management/configurations/notification-channels/) and then reused here.
 
 ---
 
@@ -106,7 +106,7 @@ To create a **Custom fault code**, fill in the following fields:
 * **Email Notifications** (optional):
   * Enable to receive email notifications.
   * Email address – specify the recipient email address.
-* **Notification channel** (optional) – select a notification channel for fault-related updates. Channels are configured once in [Notification Channels](https://docs.autopi.io/cloud/fleet_management/configurations/notification-channels/) and then reused here.
+* **Notification channel** (optional) – select a notification channel for fault-related updates. Channels are configured once in [Notification Channels](/cloud/fleet_management/configurations/notification-channels/) and then reused here.
 
 ---
 

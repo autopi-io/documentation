@@ -46,11 +46,11 @@ Together, they deliver an end-to-end workflow for connected vehicle products.
 - Faster development with open [APIs](https://api.autopi.io)
 - Scalable fleet operations in one cloud platform
 - Flexible hardware for multiple vehicle types
-- Developer-friendly [workflows](https://docs.autopi.io/cloud/device_management/custom-code/) for custom data pipelines and integrations
+- Developer-friendly [workflows](/cloud/device_management/custom-code/) for custom data pipelines and integrations
 - Log raw and decoded CAN/CAN-FD/J1939/OBD-II data
-- Integrate through [REST API](https://docs.autopi.io/getting_started/api/) and [MQTT](https://docs.autopi.io/developer_guides/configuring-mqtt/)
-- Run custom edge applications with [Docker](https://docs.autopi.io/cloud/docker-on-autopi/)
-- Manage [OTA updates](https://docs.autopi.io/cloud/device_management/software-updates/) and device [templates](https://docs.autopi.io/cloud/device_management/templates/) at fleet scale
+- Integrate through [REST API](/getting_started/api/) and [MQTT](/developer_guides/configuring-mqtt/)
+- Run custom edge applications with [Docker](/cloud/docker-on-autopi/)
+- Manage [OTA updates](/cloud/device_management/software-updates/) and device [templates](/cloud/device_management/templates/) at fleet scale
 
 Learn more about the platform at [autopi.io](https://autopi.io) and access the cloud at [my.autopi.io](https://my.autopi.io).
 
@@ -97,34 +97,34 @@ Use these quick links to jump into the guides most teams use first. We maintain 
 
 ### AutoPi TMU CM4
 
-- [TMU CM4 Getting Started](https://docs.autopi.io/getting_started/autopi_tmu_cm4/): start here for setup, key concepts, and essential workflows.
-- [Create Loggers](https://docs.autopi.io/getting_started/autopi_tmu_cm4/create-loggers-cm4/): configure logging to capture the data points you need.
-- [Data Troubleshooting](https://docs.autopi.io/getting_started/autopi_tmu_cm4/cm4-data-troubleshooting/): diagnose common issues with missing or unexpected data.
-- [4G Internet Setup Troubleshooting](https://docs.autopi.io/getting_started/autopi_tmu_cm4/4g-internet-setup-troubleshooting/): resolve connectivity issues on cellular deployments.
+- [TMU CM4 Getting Started](/getting_started/autopi_tmu_cm4/): start here for setup, key concepts, and essential workflows.
+- [Create Loggers](/getting_started/autopi_tmu_cm4/create-loggers-cm4/): configure logging to capture the data points you need.
+- [Data Troubleshooting](/getting_started/autopi_tmu_cm4/cm4-data-troubleshooting/): diagnose common issues with missing or unexpected data.
+- [4G Internet Setup Troubleshooting](/getting_started/autopi_tmu_cm4/4g-internet-setup-troubleshooting/): resolve connectivity issues on cellular deployments.
 
 ### AutoPi CAN-FD Pro
 
-- [CAN-FD Pro Getting Started](https://docs.autopi.io/getting_started/autopi_canfd_pro/): get your device online and ready for data collection.
-- [CAN-FD Pro User Guide](https://docs.autopi.io/getting_started/autopi_canfd_pro/pro-user-guide/): review the most important setup and usage steps in one place.
-- [Accessing Files via SFTP/SCP](https://docs.autopi.io/getting_started/autopi_canfd_pro/accessing-files-via-sftp-on-autopi/): transfer logs and files securely to and from the device.
-- [Set Up AWS S3 Bucket](https://docs.autopi.io/getting_started/autopi_canfd_pro/set_up_AWS_S3_bucket/): configure cloud storage for exporting and retaining data.
-- [Data Troubleshooting](https://docs.autopi.io/getting_started/autopi_canfd_pro/pro-data-troubleshooting/): diagnose common issues with missing or unexpected data.
-- [4G Internet Setup Troubleshooting](https://docs.autopi.io/getting_started/autopi_canfd_pro/pro-4g-internet-setup-troubleshooting/): resolve connectivity issues on cellular deployments.
+- [CAN-FD Pro Getting Started](/getting_started/autopi_canfd_pro/): get your device online and ready for data collection.
+- [CAN-FD Pro User Guide](/getting_started/autopi_canfd_pro/pro-user-guide/): review the most important setup and usage steps in one place.
+- [Accessing Files via SFTP/SCP](/getting_started/autopi_canfd_pro/accessing-files-via-sftp-on-autopi/): transfer logs and files securely to and from the device.
+- [Set Up AWS S3 Bucket](/getting_started/autopi_canfd_pro/set_up_AWS_S3_bucket/): configure cloud storage for exporting and retaining data.
+- [Data Troubleshooting](/getting_started/autopi_canfd_pro/pro-data-troubleshooting/): diagnose common issues with missing or unexpected data.
+- [4G Internet Setup Troubleshooting](/getting_started/autopi_canfd_pro/pro-4g-internet-setup-troubleshooting/): resolve connectivity issues on cellular deployments.
 
 ### AutoPi Mini
 
 - [AutoPi Mini Getting Started](/getting_started/autopi_mini/): learn the core setup flow for AutoPi Mini devices.
-- [Create Mini Logger](https://docs.autopi.io/getting_started/autopi_mini/create-mini-loggers/): build your first logger for Mini-specific use cases.
-- [Data Troubleshooting](https://docs.autopi.io/getting_started/autopi_mini/mini-data-troubleshooting/): troubleshoot common data and configuration issues.
+- [Create Mini Logger](/getting_started/autopi_mini/create-mini-loggers/): build your first logger for Mini-specific use cases.
+- [Data Troubleshooting](/getting_started/autopi_mini/mini-data-troubleshooting/): troubleshoot common data and configuration issues.
 
 ### Cloud Solution
 
-- [Cloud Overview](https://docs.autopi.io/cloud/fleet_management/): understand the structure and capabilities of the AutoPi Cloud.
-- [Devices](https://docs.autopi.io/cloud/device_management/): manage and monitor your devices from one place.
-- [Loggers](https://docs.autopi.io/cloud/device_management/device-loggers/): create and manage cloud-side loggers at scale.
-- [Custom Code](https://docs.autopi.io/cloud/device_management/custom-code/): add advanced cloud workflows with custom scripts.
-- [Diagnostics](https://docs.autopi.io/cloud/fleet_management/fleet-diagnostics/): investigate fleet health and identify device or data issues quickly.
-- [Reports](https://docs.autopi.io/cloud/fleet_management/reports/): generate operational summaries and performance insights for your fleet.
+- [Cloud Overview](/cloud/fleet_management/): understand the structure and capabilities of the AutoPi Cloud.
+- [Devices](/cloud/device_management/): manage and monitor your devices from one place.
+- [Loggers](/cloud/device_management/device-loggers/): create and manage cloud-side loggers at scale.
+- [Custom Code](/cloud/device_management/custom-code/): add advanced cloud workflows with custom scripts.
+- [Diagnostics](/cloud/fleet_management/fleet-diagnostics/): investigate fleet health and identify device or data issues quickly.
+- [Reports](/cloud/fleet_management/reports/): generate operational summaries and performance insights for your fleet.
 
 
 
@@ -143,19 +143,19 @@ Want to dig right into the source code? Get full access here:
 
 ### Developer Guides (Advanced)
 
-- **Advanced diagnostics (DoIP):** Use the [DoIP hat](https://shop.autopi.io/products/doip-hat-v1-3) to expand diagnostic and maintenance capabilities. Start here: [How to set up DoIP](https://docs.autopi.io/developer_guides/setting-up-doip/)
-- **Remote access:** Connect directly with [SSH to your device](https://docs.autopi.io/developer_guides/how-to-ssh-to-your-device/) or use [Tailscale](https://docs.autopi.io/developer_guides/how_to_connect_to_tailscale/)
-- **Containerized workloads:** Run services on-device with [Setting up Docker on your device](https://docs.autopi.io/developer_guides/setting-up-docker/)
-- **Development setup:** Follow the [Local development workflow](https://docs.autopi.io/developer_guides/local-development-workflow/), power safely with an [external power supply](https://docs.autopi.io/developer_guides/using-the-autopi-with-an-external-power-supply/), and use the [AutoPi Local API overview](https://docs.autopi.io/getting_started/api/local-api-overview/)
-- **Data routing and broker integration:** Send data to your own infrastructure with [Configuring MQTT](https://docs.autopi.io/developer_guides/configuring-mqtt/)
-- **Power and wake control:** Access sleeping devices remotely with [Remotely waking up your device](https://docs.autopi.io/developer_guides/remotely-waking-up-your-device/)
-- **Troubleshooting and recovery:** Collect diagnostics with [AutoPi Logs](https://docs.autopi.io/developer_guides/autopi-logs/) and recover devices with [Reflashing your device](https://docs.autopi.io/developer_guides/reflashing-your-device/)
-- **Hardware extensions:** Add peripherals with [Installing a camera on your AutoPi](https://docs.autopi.io/developer_guides/installing-a-camera-on-your-autopi/) and configure BLE workflows via [How to use bluepy with AutoPi edge devices](https://docs.autopi.io/developer_guides/how-to-use-bluepy-with-autopi-edge-devices/)
-- **Raw GPS data access:** Collect and inspect raw GNSS output for advanced location workflows with [Accessing Raw GPS Data](https://docs.autopi.io/developer_guides/accessing-raw-gps-data/)
-- **Data visualization for Pro devices:** Visualize telemetry with custom dashboards and real-time metrics using [Build Grafana Dashboard](https://docs.autopi.io/developer_guides/build-grafana-dashboard/)
-- **Custom event automation:** Define custom triggers and actions for specialized logger logic with [How to Create a Custom Event](https://docs.autopi.io/developer_guides/how-to-create-custom-event-for-custom-logger/)
-- **Remote CAN workflows:** Enable remote CAN bus access for diagnostics and development tasks with [Remote CAN Access](https://docs.autopi.io/developer_guides/can-bridge/)
-- **RFID workflows:** Integrate RFID-based identification workflows with your setup using [RFID Integration](https://docs.autopi.io/developer_guides/rfid-integartion/)
+- **Advanced diagnostics (DoIP):** Use the [DoIP hat](https://shop.autopi.io/products/doip-hat-v1-3) to expand diagnostic and maintenance capabilities. Start here: [How to set up DoIP](/developer_guides/setting-up-doip/)
+- **Remote access:** Connect directly with [SSH to your device](/developer_guides/how-to-ssh-to-your-device/) or use [Tailscale](/developer_guides/how_to_connect_to_tailscale/)
+- **Containerized workloads:** Run services on-device with [Setting up Docker on your device](/developer_guides/setting-up-docker/)
+- **Development setup:** Follow the [Local development workflow](/developer_guides/local-development-workflow/), power safely with an [external power supply](/developer_guides/using-the-autopi-with-an-external-power-supply/), and use the [AutoPi Local API overview](/getting_started/api/local-api-overview/)
+- **Data routing and broker integration:** Send data to your own infrastructure with [Configuring MQTT](/developer_guides/configuring-mqtt/)
+- **Power and wake control:** Access sleeping devices remotely with [Remotely waking up your device](/developer_guides/remotely-waking-up-your-device/)
+- **Troubleshooting and recovery:** Collect diagnostics with [AutoPi Logs](/developer_guides/autopi-logs/) and recover devices with [Reflashing your device](/developer_guides/reflashing-your-device/)
+- **Hardware extensions:** Add peripherals with [Installing a camera on your AutoPi](/developer_guides/installing-a-camera-on-your-autopi/) and configure BLE workflows via [How to use bluepy with AutoPi edge devices](/developer_guides/how-to-use-bluepy-with-autopi-edge-devices/)
+- **Raw GPS data access:** Collect and inspect raw GNSS output for advanced location workflows with [Accessing Raw GPS Data](/developer_guides/accessing-raw-gps-data/)
+- **Data visualization for Pro devices:** Visualize telemetry with custom dashboards and real-time metrics using [Build Grafana Dashboard](/developer_guides/build-grafana-dashboard/)
+- **Custom event automation:** Define custom triggers and actions for specialized logger logic with [How to Create a Custom Event](/developer_guides/how-to-create-custom-event-for-custom-logger/)
+- **Remote CAN workflows:** Enable remote CAN bus access for diagnostics and development tasks with [Remote CAN Access](/developer_guides/can-bridge/)
+- **RFID workflows:** Integrate RFID-based identification workflows with your setup using [RFID Integration](/developer_guides/rfid-integartion/)
 
 ## For AI Tools & RAG
 

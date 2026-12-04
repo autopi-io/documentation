@@ -15,8 +15,8 @@ import DeviceSupportBanner from '@site/src/components/DeviceSupportBanner';
 The **Device Alerts** page is a centralized view for monitoring all active alerts related to a specific device. It helps you quickly identify issues, understand their severity, and decide what action, if any, is required.
 
 In addition to Device Alerts, AutoPi also provides alerting at other levels:
-* [Vehicle Alerts](https://docs.autopi.io/cloud/fleet_management/vehicles/vehicle-details/#alerts)
-* [Fleet Alerts](https://docs.autopi.io/cloud/fleet_management/fleet-alerts/)
+* [Vehicle Alerts](/cloud/fleet_management/vehicles/vehicle-details/#alerts)
+* [Fleet Alerts](/cloud/fleet_management/fleet-alerts/)
 
 These can be used as complementary or alternative alerting mechanisms, depending on whether you want to monitor individual devices, vehicles, or your entire fleet.
 

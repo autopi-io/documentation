@@ -1,6 +1,7 @@
 ---
 id: cloud-events-intro
-title: Introduction
+title: Device Events in AutoPi Cloud
+sidebar_label: Introduction
 description: "View, filter, and manage system and vehicle events in AutoPi Cloud to power triggers, alerts, trip detection, and automated workflows."
 ---
 
@@ -20,7 +21,7 @@ What you'll learn:
 - How to integrate events with triggers, alerts, and operational reporting.
 
 :::note
-To learn more about how the Event Reactor works, see [Event Reactor](https://docs.autopi.io/core/services/core-services-event-reactor/).
+To learn more about how the Event Reactor works, see [Event Reactor](/core/services/core-services-event-reactor/).
 :::
 
 ---
@@ -49,8 +50,8 @@ When troubleshooting, start with a broader time range and then narrow results by
 
 Events are grouped into two types:
 
-- **System events**: device and platform-level events, such as connectivity, power, and service state changes. For a full overview of available system events, see [System Events](https://docs.autopi.io/cloud/device_management/events/cloud-events-system/).
-- **Vehicle events**: vehicle-related events, such as ignition state changes, movement, and CAN/OBD-based signals. For a full overview of available vehicle events, see [Vehicle Events](https://docs.autopi.io/cloud/device_management/events/cloud-events-vehicle/).
+- **System events**: device and platform-level events, such as connectivity, power, and service state changes. For a full overview of available system events, see [System Events](/cloud/device_management/events/cloud-events-system/).
+- **Vehicle events**: vehicle-related events, such as ignition state changes, movement, and CAN/OBD-based signals. For a full overview of available vehicle events, see [Vehicle Events](/cloud/device_management/events/cloud-events-vehicle/).
 
 In **Device Management** under Events, you can view both System and Vehicle events:
 
@@ -60,8 +61,8 @@ In **Device Management** under Events, you can view both System and Vehicle even
 
 For detailed information about event categories and settings, see:
 
-- [System](https://docs.autopi.io/cloud/device_management/events/cloud-events-system/)
-- [Vehicle](https://docs.autopi.io/cloud/device_management/events/cloud-events-vehicle/)
+- [System](/cloud/device_management/events/cloud-events-system/)
+- [Vehicle](/cloud/device_management/events/cloud-events-vehicle/)
 
 These guides list all available events, including each event tag and description, so you can understand what each event represents and how to use it.
 
@@ -71,7 +72,7 @@ These guides list all available events, including each event tag and description
 
 Events are often used as building blocks for automation and monitoring. Common examples include:
 
-- **Triggers and automations**: start an action when an event is received. For example, if the engine starts between 01:00 and 06:00 (when the vehicle is expected to be parked), you can use an engine-running event and configure a trigger to send an email notification. See more examples in [Example condition use cases](https://docs.autopi.io/cloud/device_management/a-guide-to-triggers/#example-condition-use-cases).
+- **Triggers and automations**: start an action when an event is received. For example, if the engine starts between 01:00 and 06:00 (when the vehicle is expected to be parked), you can use an engine-running event and configure a trigger to send an email notification. See more examples in [Example condition use cases](/cloud/device_management/a-guide-to-triggers/#example-condition-use-cases).
 - **Alerts and notifications**: send alerts when specific event conditions occur (for example, low battery, disconnect, or unexpected movement).
 - **Historical analysis**: each event includes a timestamp, name, event, and data row with more detail about what happened. This historical overview is especially useful for troubleshooting. If you know when an issue started, filter that time range and check whether any errors were present.
 - **Operational reporting**: use event streams for fleet activity tracking, uptime checks, and rule compliance monitoring.
@@ -82,7 +83,7 @@ Events are often used as building blocks for automation and monitoring. Common e
 ### Using events for Trips
 
 Trips are also built on events.
-Our devices include predefined trip start and trip stop events, with defaults selected based on whether the vehicle is EV or ICE.If you want to learn more about trips, see [Trips](https://docs.autopi.io/cloud/fleet_management/vehicles/trips/#trip-generation).
+Our devices include predefined trip start and trip stop events, with defaults selected based on whether the vehicle is EV or ICE. If you want to learn more about trips, see [Trips](/cloud/fleet_management/vehicles/trips/#configuring-trip-events).
 
 If trips are missing or look incorrect, you can tune the trip detection by changing which events are used.
 Navigate to **Device > Advanced settings > Trip > Primary Event** and set the start and end event tags.
@@ -99,7 +100,7 @@ Then verify the next few trips and adjust again if needed.
 
 ## Custom events
 
-You can also create your own custom events. Once emitted, they will appear in this Events section alongside standard events, making them available for the same trigger, alert, and history workflows. To learn more, see: [How to create custom event for custom logger](https://docs.autopi.io/developer_guides/how-to-create-custom-event-for-custom-logger/). 
+You can also create your own custom events. Once emitted, they will appear in this Events section alongside standard events, making them available for the same trigger, alert, and history workflows. To learn more, see: [How to create custom event for custom logger](/developer_guides/how-to-create-custom-event-for-custom-logger/). 
 
 > Note: Custom events are not available for AutoPi Mini devices.
 

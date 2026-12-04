@@ -1,6 +1,7 @@
 ---
 id: fleet-overview
-title: Overview
+title: Fleet Management Overview
+sidebar_label: Overview
 supportedDevices: ['mini','cm4','pro','pro_case']
 description: "This section will walk you through the AutoPi Fleet Management dashboard, providing comprehensive visibility into your entire vehicle fleet."
 ---

@@ -20,7 +20,7 @@ This guide will walk you through setting up complete MQTT connectivity between y
 
 **Before you start, ensure you have:**
 - A Linux server reachable by your AutoPi device (examples use Debian 11).
-- AutoPi Cloud permissions to edit Advanced Settings, Services, Loggers, and Jobs — see [Account Permissions](https://docs.autopi.io/cloud/accounts/#modifying-user-permissions).
+- AutoPi Cloud permissions to edit Advanced Settings, Services, Loggers, and Jobs — see [Account Permissions](/cloud/accounts/#modifying-user-permissions).
 - Network access from device to broker on MQTT ports (1883 for non-TLS, 8883 for TLS).
 - A connection mode choice: direct-connect (fast testing) or broker-bridge (resilient with buffering).
 

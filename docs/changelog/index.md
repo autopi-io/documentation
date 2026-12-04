@@ -1,6 +1,6 @@
 ---
 sidebar_position: 1
-id: introduction
+id: changelog-intro
 title: Changelog
 sidebar_label: Introduction
 supportedDevices: ['mini','cm4','pro','pro_case']

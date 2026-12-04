@@ -154,9 +154,9 @@ Proceed to the software configuration guide to:
 - Configure network parameters.
 - Verify ECU discovery and bidirectional communication.
 
-For full overview oh setting up DoIP, read this guide: [Setting up DoIP on AutoPi](https://docs.autopi.io/developer_guides/setting-up-doip/). 
+For full overview oh setting up DoIP, read this guide: [Setting up DoIP on AutoPi](/developer_guides/setting-up-doip/). 
 
-For available DoIP commands and operations: [DoIP Commands Reference](https://docs.autopi.io/core/commands/core-commands-doip/). 
+For available DoIP commands and operations: [DoIP Commands Reference](/core/commands/core-commands-doip/). 
 
 ## Troubleshooting
 

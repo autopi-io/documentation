@@ -22,7 +22,7 @@ Make sure that:
 - Your device is assigned to a vehicle with a vehicle bus configured.
 - The configured vehicle bus matches the bus on which the CAN message is transmitted.
 
-If you need help configuring the CAN bus, follow [Step 1: Setting Up CAN Bus Protocol](https://docs.autopi.io/getting_started/autopi_tmu_cm4/create-loggers-cm4/#step-1-setting-up-can-bus-protocol).
+If you need help configuring the CAN bus, follow [Step 1: Setting Up CAN Bus Protocol](/getting_started/autopi_tmu_cm4/create-loggers-cm4/#step-1-setting-up-can-bus-protocol).
 
 ## Step 1: Create a CAN Message and Signal
 
@@ -49,7 +49,7 @@ First, create a CAN message that defines the header the device should listen for
 
 
 :::note
-If the correct vehicle bus is not available, configure it for the vehicle before continuing. The logger will only list messages associated with the selected vehicle bus. If you need help configuring the CAN bus, follow [Step 1: Setting Up CAN Bus Protocol](https://docs.autopi.io/getting_started/autopi_tmu_cm4/create-loggers-cm4/#step-1-setting-up-can-bus-protocol).
+If the correct vehicle bus is not available, configure it for the vehicle before continuing. The logger will only list messages associated with the selected vehicle bus. If you need help configuring the CAN bus, follow [Step 1: Setting Up CAN Bus Protocol](/getting_started/autopi_tmu_cm4/create-loggers-cm4/#step-1-setting-up-can-bus-protocol).
 :::
 
 ## Step 2: Create a CAN Signal Logger
@@ -114,5 +114,5 @@ You can test the setup by running a command that simulates the `can_logger` work
 obd.manage run handler='monitor' kwargs='{"filtering": "can"}'
 ```
 
-The command returns the CAN messages accepted by the configured filters. For optional arguments, such as the monitoring duration or maximum message count, refer to the [`obd.monitor` command documentation](https://docs.autopi.io/core/commands/core-commands-obd/#obdmonitor).
+The command returns the CAN messages accepted by the configured filters. For optional arguments, such as the monitoring duration or maximum message count, refer to the [`obd.monitor` command documentation](/core/commands/core-commands-obd/#obdmonitor).
 

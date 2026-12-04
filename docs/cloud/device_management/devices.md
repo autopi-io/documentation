@@ -168,13 +168,13 @@ The **Terminal** icon provides access to the cloud's real-time terminal, allowin
 - **Troubleshooting issues** — run diagnostic commands to identify and resolve problems quickly.
 - **Real-time vehicle information** — query the device for current vehicle data and status.
 - **Device configuration** — make quick adjustments and test settings without waiting for sync cycles.
-- **System monitoring** — check [device logs](https://docs.autopi.io/developer_guides/autopi-logs/), performance metrics, and system status.
+- **System monitoring** — check [device logs](/developer_guides/autopi-logs/), performance metrics, and system status.
 
 :::note
 The terminal works only when the device is online and provides instant feedback from your AutoPi device.
 :::
 
-For a complete list of available commands you can run, see the [Commands documentation](https://docs.autopi.io/core/commands/).
+For a complete list of available commands you can run, see the [Commands documentation](/core/commands/).
 
 ### Pending Syncs Icon
 The **Pending Syncs** icon shows any configuration changes awaiting application to your device. Here's how it works:
@@ -186,7 +186,7 @@ The **Pending Syncs** icon shows any configuration changes awaiting application 
 
 **Use pending syncs when:**
 - You've made multiple configuration changes and want to apply them right away.
-- You need to verify that changes have been successfully applied to the device by checking the empty list, while checking the [Change History](https://docs.autopi.io/cloud/device_management/change-history/) for complete overview of when the changes has been applied to a device. 
+- You need to verify that changes have been successfully applied to the device by checking the empty list, while checking the [Change History](/cloud/device_management/change-history/) for complete overview of when the changes has been applied to a device. 
 - The device is online and you want to push updates in real time. 
 
 ### Warnings Icon

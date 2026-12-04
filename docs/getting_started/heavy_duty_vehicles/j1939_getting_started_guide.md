@@ -1,6 +1,7 @@
 ---
 id: j1939-getting-started-guide
-title: Getting Started
+title: Heavy Duty J1939 Getting Started
+sidebar_label: Getting Started
 supportedDevices: ['cm4']
 description: "This guide will show how to retrieve data from a vehicle supporting the J1939 protocol. To read more background information about J1939 please see..."
 ---

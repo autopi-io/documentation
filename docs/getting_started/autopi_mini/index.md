@@ -1,6 +1,7 @@
 ---
 id: mini-guides-intro
-title: Getting Started
+title: AutoPi Mini Getting Started
+sidebar_label: Getting Started
 supportedDevices: ['mini']
 description: "This guide walks you through setting up an AutoPi Mini, from creating an account to verifying cloud connectivity and configuring the device..."
 ---
@@ -135,7 +136,7 @@ The first cellular connection may take a few minutes. If the device does not app
 
 Complete this step only if the Mini is installed in an electric vehicle (EV). For any other vehicle type, skip to [Step 7: Confirm the Setup](#7-confirm-the-setup).
 
-Some EVs do not support automatic VIN detection or standard OBD-II behavior, which can prevent the device from collecting data correctly. For more information, see [Electric Vehicle Setup](https://docs.autopi.io/getting_started/electric_vehicles/).
+Some EVs do not support automatic VIN detection or standard OBD-II behavior, which can prevent the device from collecting data correctly. For more information, see [Electric Vehicle Setup](/getting_started/electric_vehicles/).
 
 ### Set the OBD Feature
 

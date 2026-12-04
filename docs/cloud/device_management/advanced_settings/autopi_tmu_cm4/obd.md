@@ -1,6 +1,7 @@
 ---
 id: cloud-config-obd
-title: Obd
+title: OBD Advanced Settings
+sidebar_label: Obd
 description: "Configure AutoPi TMU CM4 Obd advanced settings in AutoPi Cloud, including Advanced, Can Database, Elm327 Proxy parameters, data types, and default values."
 ---
 

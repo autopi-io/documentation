@@ -162,7 +162,7 @@ This enables:
 * CI/CD integration.
 * Bulk job deployment across fleets.
 
-The Cloud UI and API provide the same functionality. You can read more about how to use API here: [Getting started with API](https://docs.autopi.io/getting_started/api/). 
+The Cloud UI and API provide the same functionality. You can read more about how to use API here: [Getting started with API](/getting_started/api/). 
 
 ---
 

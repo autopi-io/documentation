@@ -1,6 +1,7 @@
 ---
 id: pro-data-troubleshooting
-title: Data Troubleshooting
+title: CAN-FD Pro Data Troubleshooting
+sidebar_label: Data Troubleshooting
 supportedDevices: ['pro','pro_case']
 description: "This guide will help you identify and resolve common data logging issues with your AutoPi CAN-FD Pro device. It provides systematic troubleshooting..."
 ---
@@ -17,7 +18,7 @@ Get in touch here or send an email to support@autopi.io
 :::
 
 ### Prerequisites:
-Before following this guide, you must have completed the initial [Setup guide](https://docs.autopi.io/getting_started/autopi_canfd_pro/).  
+Before following this guide, you must have completed the initial [Setup guide](/getting_started/autopi_canfd_pro/).  
 
 ## Common causes and solutions for no data recorded
 
@@ -25,15 +26,15 @@ Before following this guide, you must have completed the initial [Setup guide](h
 
 Check the two LEDs on the side of the device. Both the green and blue LEDs should be lit. If the green LED is off and the blue LED is “breathing” or fully dimmed the device is either sleeping or hibernating. To resolve this re-plug or push the button on the side of the device to boot it up again.
 
-For more details on LED status meanings, refer to this guide: [LED and button states](https://docs.autopi.io/hardware/autopi_canfd_pro/pro-led-and-button/)
+For more details on LED status meanings, refer to this guide: [LED and button states](/hardware/autopi_canfd_pro/pro-led-and-button/)
 
 ### 2. Check the CAN loggers
 
 Run the `logger.status` command on the device to see the status of data logger(s).
 
 1. If the device is connected to the Internet it can be done through the cloud terminal on [AutoPi cloud](https://my.autopi.io/).
-2. Or alternatively if you have direct SSH access [How to SSH to your device](https://docs.autopi.io/developer_guides/how-to-ssh-to-your-device/) to the device via LAN or VPN (for Tailscale, you can read more at this guide: [How to connect to Tailscale](https://docs.autopi.io/developer_guides/how_to_connect_to_tailscale/)) you can use the `autopi` terminal command.
-3. Or if you are nearby the device and can connect to it's local WiFi hotspot you can do it from the local admin UI on local.autopi.io. Here is a guide: [Local development workflow](https://docs.autopi.io/developer_guides/local-development-workflow/). 
+2. Or alternatively if you have direct SSH access [How to SSH to your device](/developer_guides/how-to-ssh-to-your-device/) to the device via LAN or VPN (for Tailscale, you can read more at this guide: [How to connect to Tailscale](/developer_guides/how_to_connect_to_tailscale/)) you can use the `autopi` terminal command.
+3. Or if you are nearby the device and can connect to it's local WiFi hotspot you can do it from the local admin UI on local.autopi.io. Here is a guide: [Local development workflow](/developer_guides/local-development-workflow/). 
 
 Regardless of which of the above methods you use, you must run the command: 
 ```python 
@@ -127,11 +128,11 @@ If you want to double check if this feature is enabled, Go to Devices > Choose D
 ### 5. Internet connectivity issues 
 
 Ensure your device is connected to the internet. If there are connectivity issues,
-follow the steps outlined in our [4G Internet Setup and Troubleshooting Guide](https://docs.autopi.io/getting_started/autopi_canfd_pro/pro-4g-internet-setup-troubleshooting/).
+follow the steps outlined in our [4G Internet Setup and Troubleshooting Guide](/getting_started/autopi_canfd_pro/pro-4g-internet-setup-troubleshooting/).
 
 ### 6. Verify bitrates 
 
-Ensure the correct Bitrate is set for your vehicle, you can follow this guide: [Find the correct Bitrate for your vehicle](https://docs.autopi.io/getting_started/autopi_canfd_pro/pro-user-guide/#step-4-try-bitrates-or-use-fixed-bitrate). The default list for Try Bitrates includes some of the most common used bitrates to make this process easier for you. This step allows you to make sure that you can receive any data by listening to these settings. 
+Ensure the correct Bitrate is set for your vehicle, you can follow this guide: [Find the correct Bitrate for your vehicle](/getting_started/autopi_canfd_pro/pro-user-guide/#step-4-try-bitrates-or-use-fixed-bitrate). The default list for Try Bitrates includes some of the most common used bitrates to make this process easier for you. This step allows you to make sure that you can receive any data by listening to these settings. 
 * You have 2 options here: 
   * **1. Try bitrates (auto mode):**
       If you are unsure about your vehicle’s bitrate, this is the best choice.
@@ -139,7 +140,7 @@ Ensure the correct Bitrate is set for your vehicle, you can follow this guide: [
   * **2. Fixed bitrate (manual mode):**
     If you know the exact bitrate for your vehicle you can input it directly to skip scanning. 
 
-**Autodetect** feature under CAN Channel settings, is used to figure out how to find the correct bitrate using 3 different detection strategies to ensure there is data incoming. You can read more in this guide, on [How to find the correct bitrate](https://docs.autopi.io/getting_started/autopi_canfd_pro/pro-user-guide/#step-3-autodetect-how-to-find-the-correct-bitrate). Every time the autodetection is performed, it triggers an **event** that can be seen in the events section on [AutoPi cloud](https://my.autopi.io/) -> go to devices > pick the device > events. This should help you to understand a little better what is happening on a device. These are some of the examples for the events that can be used for verifying the bitrates: 
+**Autodetect** feature under CAN Channel settings, is used to figure out how to find the correct bitrate using 3 different detection strategies to ensure there is data incoming. You can read more in this guide, on [How to find the correct bitrate](/getting_started/autopi_canfd_pro/pro-user-guide/#step-3-autodetect-how-to-find-the-correct-bitrate). Every time the autodetection is performed, it triggers an **event** that can be seen in the events section on [AutoPi cloud](https://my.autopi.io/) -> go to devices > pick the device > events. This should help you to understand a little better what is happening on a device. These are some of the examples for the events that can be used for verifying the bitrates: 
 - `vehicle/bus/can0/autodetected`
 - `vehicle/bus/can0/autodetect/any_passive/successful` 
 - `vehicle/bus/can0/autodetect/any_passive/unsuccessful` 
@@ -149,10 +150,10 @@ Ensure the correct Bitrate is set for your vehicle, you can follow this guide: [
 
 **Step 1: Configure output handlers:**
 * To ensure your device sends data to the correct destination, you need to set up output handlers properly. This step is essential for reliable communication between your device and the receiving service.
-* Follow the instructions in the guide here: [How to set up Output Handlers](https://docs.autopi.io/getting_started/autopi_canfd_pro/pro-user-guide/#step-4-outputs). 
+* Follow the instructions in the guide here: [How to set up Output Handlers](/getting_started/autopi_canfd_pro/pro-user-guide/#step-4-outputs). 
 
 **Step 2: Verify file access via Wi-Fi hotspot:**
 * Once your output handlers are configured, verify that you can access the files from the device. This is important to confirm your setup is working correctly.
-* Follow the instructions in the guide here: [Accessing files via SFTP/SCP on AutoPi](https://docs.autopi.io/getting_started/autopi_canfd_pro/accessing-files-via-sftp-on-autopi/)
+* Follow the instructions in the guide here: [Accessing files via SFTP/SCP on AutoPi](/getting_started/autopi_canfd_pro/accessing-files-via-sftp-on-autopi/)
 
 

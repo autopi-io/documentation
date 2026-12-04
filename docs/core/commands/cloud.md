@@ -1,6 +1,7 @@
 ---
 id: core-commands-cloud
-title: Cloud
+title: Cloud Core Commands
+sidebar_label: Cloud
 description: "AutoPi Core Cloud commands reference covering cloud.cache, cloud.help, cloud.manage, cloud.status with parameters and usage examples for managing..."
 ---
 

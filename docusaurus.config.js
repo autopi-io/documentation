@@ -4,14 +4,16 @@ module.exports = {
   url: 'https://docs.autopi.io',
   baseUrl: '/',
   onBrokenLinks: 'throw',
+  onBrokenAnchors: 'throw',
   favicon: 'img/shared/favicon.ico',
   organizationName: 'autopi-io', // Usually your GitHub org/user name.
   projectName: 'documentation', // Usually your repo name.
   trailingSlash: true,
   themeConfig: {
-    image: 'img/shared/favicon-194x194.png',
+    image: 'img/shared/og-card.png',
     metadata: [
       { property: 'og:type', content: 'website' },
+      { name: 'twitter:card', content: 'summary_large_image' },
     ],
     algolia: {
       appId: '7BRH96O31B',
